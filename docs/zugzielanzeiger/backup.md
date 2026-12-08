@@ -2,7 +2,7 @@
 title: Sichern und wiederherstellen
 layout: anleitung
 parent: Zugzielanzeiger
-nav_order: 10
+nav_order: 11
 ---
 
 # Sichern und wiederherstellen
