@@ -19,6 +19,7 @@ Am besten der Reihe nach von oben nach unten:
 - [Wagenreihung darstellen](wagenreihung.md) — die Wagenstandsanzeige mit dem Editor zusammenstellen
 - [Echte Fahrplandaten anzeigen](live-daten.md) — den Anzeiger an den Fahrplan der Deutschen Bahn oder der SBB hängen
 - [Bilder statt Züge anzeigen](bilder-anzeigen.md) — Anzeigen im Stil anderer Bahnen als Bild einbinden
+- [Templates – Anzeigen im Stil anderer Bahnen](templates.md) — fertige Layouts von gen.yuv.de herunterladen und auf den Anzeiger spielen (ab Firmware 3.3.x)
 - [Über die Modellbahnzentrale steuern (DCC)](dcc-steuern.md) — Züge per Weichen- oder Lokfunktionsbefehl aufrufen
 - [Anbindung an TrainController, iTrain und Rocrail](steuerungsprogramme.md) — den Anzeiger aus deinem Steuerungsprogramm schalten
 - [Fernsteuerung über MQTT](mqtt.md) — für Home Assistant, ioBroker und Node-RED
