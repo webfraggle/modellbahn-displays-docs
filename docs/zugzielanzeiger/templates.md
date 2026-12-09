@@ -53,7 +53,11 @@ Die beiden anderen Knöpfe brauchst du hier nicht: **PNG herunterladen** speiche
 4. Der Anzeiger prüft die Datei sofort von selbst und zeigt das Ergebnis darunter an
 5. Ist die Prüfung in Ordnung, wird der Knopf **Installieren** anklickbar. Klicke darauf und warte, bis der Fortschrittsbalken durchgelaufen ist
 
-Das Template steht danach oben im Abschnitt **Installiert**. Dort siehst du auch, wie viel Platz auf dem Controller noch frei ist und welches Gleis welches Template zeigt.
+![Die Seite Templates nach der Prüfung: oben der Abschnitt Installiert mit dem freien Platz und einem bereits vorhandenen Template, darunter der Abschnitt Template installieren mit der gewählten ZIP-Datei, dem Ergebnis sbb-105-v1, Paket in Ordnung, 18 Dateien, 283 KB und dem orangefarbenen Knopf Installieren](templates-geprueft.png){: style="max-width: 80%;" }
+
+Das Template steht danach oben im Abschnitt **Installiert**. Dort siehst du auch, wie viel Platz auf dem Controller noch frei ist und ob ein Gleis das Template gerade benutzt.
+
+![Die Seite Templates nach dem Installieren: im Abschnitt Installiert stehen zwei Templates, jedes mit Größe, dem Vermerk nicht in Benutzung und einem Knopf Löschen; unten ist der Fortschrittsbalken durchgelaufen, darunter steht Installiert: sbb-105-v1](templates-installiert.png){: style="max-width: 80%;" }
 
 > **Tipp:** Gibt es auf gen.yuv.de eine neuere Fassung eines Templates, lade sie einfach noch einmal herunter und installiere sie erneut. Ein Template mit demselben Namen wird ersetzt. Gleise, die es zeigen, laden es danach von selbst neu.
 
@@ -66,7 +70,13 @@ Ein installiertes Template erscheint noch nicht auf dem Display. Du legst für j
 3. Wähle im Feld **Template** das installierte Template aus
 4. Speichere die Einstellungen
 
-Das Gleis zeigt deine Züge jetzt im Stil des Templates. Wie du die Einstellungen öffnest und was die übrigen Felder bedeuten, steht unter [Anzeigeart und Einstellungen](anzeigearten.md).
+![Die Einstellungen von Gleis A: unter den Feldern Gleis, Abschnitt, Folgezüge, Intervall-Zeit, Live-Bahnhof und Image-URL steht das Feld Template, ausgewählt ist sbb-105-v1; unten die Knöpfe Abbrechen und Speichern](templates-gleis-dialog.png){: style="max-width: 40%;" }
+
+Das Gleis zeigt deine Züge jetzt im Stil des Templates. Auch das kleine Bild in der Kachel des Gleises zeigt das Template.
+
+![Die Kachel von Gleis A: das Bild der beiden Displays zeigt den Zug nach Berlin Ostbahnhof als blaue Anzeige im Stil der SBB, darunter die Liste der Züge](templates-kachel.png){: style="max-width: 40%;" }
+
+Wie du die Einstellungen öffnest und was die übrigen Felder bedeuten, steht unter [Anzeigeart und Einstellungen](anzeigearten.md).
 
 Das Template gilt in den Anzeigearten, die Züge zeigen. Es tritt dort an die Stelle eines Bildes, das der Anzeiger sonst über die **Image-URL** aus dem Internet holt (siehe [Bilder statt Züge anzeigen](bilder-anzeigen.md)).
 

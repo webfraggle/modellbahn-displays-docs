@@ -100,7 +100,8 @@ Zum Abhaken beim Gegenlesen, in der Reihenfolge der Navigation.
       · **2026-10-25 neu** (Firmware 3.2.11): Screenshots an QUAD .107 (Master) und DUAL .97 (Client) · offen 28–32
 - [ ] **Templates – Anzeigen im Stil anderer Bahnen** — `templates.md`
       · **2026-12-08 neu** (ab Firmware 3.3.x, Stand 3.3.21-beta): Download über gen.yuv.de, Installieren, Gleis zuweisen · Status offen · nav_order 7 (hinter „Bilder statt Züge anzeigen“), die folgenden Seiten rücken auf 8–12
-      · Schritte am Anzeiger aus dem Quelltext der Weboberfläche abgeleitet, noch nicht am Gerät gegengeprüft; Screenshots vom Anzeiger fehlen noch
+      · Schritte am Anzeiger aus dem Quelltext der Weboberfläche abgeleitet, noch nicht am Gerät gegengeprüft
+      · **2026-12-09** vier Screenshots vom Anzeiger ergänzt (QUAD .82, Firmware 3.3.21-beta): Prüfung, Installiert, Gleis-Einstellungen, Kachel · im Bild heißt die Datei `sbb-105-v1.zip` (per `zza export`), der Download von gen.yuv.de heißt `sbb-105-v1-zza.zip`
 
 **Stand: 11 von 13 gegengelesen — offen: `anzeigearten.md` (Tabelle um Client-Arten ergänzt, 2026-10-25), `templates.md` (neu, 2026-12-08).**
 
