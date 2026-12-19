@@ -7,9 +7,9 @@ nav_order: 2
 
 # Dein erstes Template
 
-Mit dem Editor des ZZA Template Generators baust du dein eigenes Template für den Zugzielanzeiger, ganz ohne Programmieren. Du legst Bilder und Texte mit der Maus auf eine Vorschau und bestimmst, wann welches Teil erscheint. Ein Template ist ein Layout für die beiden Displays eines Gleises. Fertige Templates findest du unter [Templates – Anzeigen im Stil anderer Bahnen](../zugzielanzeiger/templates.md). Diese Seite führt dich Schritt für Schritt durch ein erstes Template: ein Gleis-Schild, das Ziel des Zuges, ein Logo nur für IC-Züge und ein Hinweis mit Warnzeichen.
+Auf dieser Seite erstellst du dein erstes Template neu, von einer leeren Leinwand bis zum Paket für den Anzeiger, ganz ohne Programmieren. Am Ende zeigt es links die Gleisnummer in einem grauen Feld und rechts auf einer weißen Tafel den nächsten Zug mit Zeit, Ziel, Zugnummer und Unterwegshalten. Eine Verspätung erscheint rot, aber nur, wenn es eine gibt. Oben steht der Hinweis mit Warnzeichen oder, ohne Hinweis, die Uhrzeit. Unten folgen die beiden nächsten Züge.
 
-![Das fertige Beispiel: oben und unten je eine blaue Anzeige mit Gleis-Schild 6, rotem IC-Logo, dem Ziel Sennhof-Kyburg und darunter einem gelben Warnzeichen mit dem Hinweis Abweichende Wagenreihung](ebenen-editor-ergebnis.png){: style="max-width: 40%;" }
+![Das fertige Template: oben und unten je ein Display mit der Gleisnummer 6 im dunkelgrauen Feld, daneben auf Weiß das Warnzeichen mit Ohne Bordrestaurant, die Zugnummer ICE 583, die Zeit 10:46 mit +5 in Rot, das Ziel München Hbf, die Unterwegshalte Würzburg Hbf - Nürnberg Hbf und darunter die Folgezüge 10:58 Hamburg-Altona und 11:04 Frankfurt(M) Hbf](erstes-template-ergebnis.png){: style="max-width: 40%;" }
 
 > **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
 {: .warnung }
@@ -26,164 +26,279 @@ Mit dem Editor des ZZA Template Generators baust du dein eigenes Template für d
 
 - einen Zugzielanzeiger mit **1,05"-Displays** und Firmware ab **3.3.x**. Mehr dazu unter [Templates – Anzeigen im Stil anderer Bahnen](../zugzielanzeiger/templates.md)
 - die App **ZZA Template Generator** auf deinem Computer. Wo es sie gibt und wie du sie startest, steht unter [Einstieg: die App herunterladen und starten](einstieg.md)
-- deine **Bilder** als PNG- oder JPG-Datei, zum Beispiel ein Logo
-- eine **Schriftdatei** mit der Endung `.ttf` oder `.otf`. Ohne Schrift kann der Editor keinen Text zeichnen
+- zwei **Schriftdateien** und ein **Warnzeichen**. Alles liegt im Ordner des mitgelieferten Templates, also in `templates/zza-default-105-v1` neben der App:
+  - `Roboto-Bold.ttf`, eine fette Schrift für die großen Texte
+  - `RobotoCondensed-Regular.ttf`, eine schmale Schrift für die kleinen Texte
+  - `achtung.png`, das gelbe Warnzeichen
 
-> **Tipp:** Freie Schriften gibt es zum Beispiel bei [Google Fonts](https://fonts.google.com). Das Beispiel benutzt die Schrift Roboto in fetter Ausführung.
+> **Tipp:** Andere Schriften gibt es zum Beispiel kostenlos bei [Google Fonts](https://fonts.google.com). Sie brauchen die Endung `.ttf` oder `.otf`.
 
-> **Hinweis:** Das Bild eines Templates ist 240 × 240 Bildpunkte groß. Die obere Hälfte ist das eine Display deines Anzeigers, die untere Hälfte das andere. Ein Logo ist darin nur wenige Bildpunkte hoch, im Beispiel 14. Bereite deine Bilder am besten schon in dieser Größe vor.
+> **Hinweis:** Das Bild eines Templates ist 240 × 240 Bildpunkte groß. Die obere Hälfte (240 × 120) ist das eine Display deines Anzeigers, die untere Hälfte das andere. Du baust nur die obere Hälfte, die untere entsteht am Schluss mit einem Handgriff.
+
+Für jede Ebene trägst du in dieser Anleitung genaue Zahlen für Position und Größe ein. So sieht dein Template am Ende genau so aus wie im Bild. Du kannst Ebenen auf der Leinwand auch mit der Maus ziehen, die Zahlen rechts ändern sich dann mit.
 
 ---
 
-## Ein neues Template anlegen
+## Ein leeres Template anlegen
 
 1. Starte die App. Sie zeigt die Galerie mit allen vorhandenen Templates
 2. Klicke oben rechts auf **+ Neues Template**
-3. Gib einen Namen ein, zum Beispiel `mein-anzeiger`. Erlaubt sind Kleinbuchstaben, Ziffern und Bindestriche, höchstens 24 Zeichen. Unter dem Feld zählt die App mit. Unter diesem Namen erscheint das Template später auf dem Anzeiger
-4. Klicke auf **Anlegen**
+3. Gib einen Namen ein, zum Beispiel `mein-anzeiger`. Erlaubt sind Kleinbuchstaben, Ziffern und Bindestriche, höchstens 24 Zeichen. Unter diesem Namen erscheint das Template später auf dem Anzeiger
+4. Wähle unter **Beginnen mit** den Eintrag **Leer**
+5. Klicke auf **Anlegen**
 
-![Die Galerie mit dem Fenster Name des neuen Templates: im Eingabefeld steht mein-anzeiger, darunter die Knöpfe Anlegen und Abbrechen](ebenen-editor-neues-template.png){: style="max-width: 80%;" }
+![Das Fenster Name des neuen Templates: im Eingabefeld steht mein-anzeiger, darunter Beginnen mit und die beiden Möglichkeiten Beispiel und Leer, Leer ist ausgewählt; unten die Knöpfe Anlegen und Abbrechen](erstes-template-neues-template.png){: style="max-width: 70%;" }
 
-Der Editor öffnet sich mit einem Grundgerüst: ein blauer Hintergrund und links ein weißes Feld für das Gleis. Den Ordner `mein-anzeiger` dafür legt die App im Ordner `templates` an.
+> **Hinweis:** **Beispiel** ist vorausgewählt. Damit beginnt dein Template als Kopie des mitgelieferten Templates **ZZA Standard hell 1.05"**, mit allen Ebenen und Schriften. Das ist praktisch, wenn du nur etwas abwandeln möchtest. Für diese Anleitung nimmst du **Leer**, damit du jeden Schritt selbst machst.
+
+Der Editor öffnet sich. Die Leinwand in der Mitte ist schwarz, links steht „Noch keine Ebene“. Den Ordner `mein-anzeiger` hat die App im Ordner `templates` angelegt.
 
 ---
 
 ## Der Editor im Überblick
 
-![Der Ebenen-Editor mit dem neuen Template: links die Liste der Ebenen, in der Mitte die Leinwand mit der blauen Anzeige oben und unten, rechts die Einstellungen des Templates](ebenen-editor-ueberblick.png)
+![Der Editor mit dem leeren Template: links die leere Liste der Ebenen mit dem Hinweis Noch keine Ebene, in der Mitte die schwarze Leinwand, rechts die Einstellungen des Templates mit dem Abschnitt Schriften](erstes-template-leer.png)
 
 Der Editor hat drei Bereiche:
 
-- **Links** steht die Liste der **Ebenen**. Eine Ebene ist ein Teil deines Bildes: ein Bild, ein Text oder eine farbige Fläche
+- **Links** steht die Liste der **Ebenen**. Eine Ebene ist ein Teil deines Bildes: eine Farbfläche, ein Text oder ein Bild. Darüber stehen die Knöpfe **+ Ebene** und **Template**
 - **In der Mitte** liegt die **Leinwand**. Sie zeigt dein Bild so, wie es später auf dem Anzeiger aussieht. Mit **1×** bis **4×** darüber stellst du die Vergrößerung ein
-- **Rechts** stehen die **Eigenschaften** der Ebene, die du gerade ausgewählt hast, zum Beispiel Größe und Farbe. Ist keine Ebene ausgewählt, stehen dort die Einstellungen des ganzen Templates, wie im Bild
+- **Rechts** stehen die **Eigenschaften** der Ebene, die du gerade ausgewählt hast, zum Beispiel Farbe, Position und Größe. Ist keine Ebene ausgewählt, stehen dort die Einstellungen des ganzen Templates, wie im Bild
 
-Den Schalter **YAML** und den Reiter **Dateien** brauchst du für diese Anleitung nicht. Was es damit auf sich hat, steht unter [Der Editor im Detail](editor.md).
+Die Leinwand zeichnet dein Template mit Beispielzügen, den **Testdaten**. Das neue Template bringt drei Züge ab Fulda mit: ICE 583 nach München Hbf um 10:46 mit 5 Minuten Verspätung und dem Hinweis „Ohne Bordrestaurant“, danach ICE 578 nach Hamburg-Altona und RE 50 nach Frankfurt(M) Hbf.
 
-Du baust nur die **obere Hälfte**. Die untere Hälfte ist das zweite Display. Der Editor kopiert alles von oben dorthin und setzt das Gleis-Feld dabei auf die andere Seite. Das erledigen die beiden obersten Ebenen in der Liste. Lass sie so, wie sie sind.
-
-> **Tipp:** Geht etwas daneben, nimmt **Strg+Z** (am Mac **⌘Z**) den letzten Schritt zurück.
+> **Tipp:** Geht etwas daneben, nimmt **Strg+Z** (am Mac **⌘Z**) den letzten Schritt zurück. Eine Ebene löschst du, indem du sie in der Liste anklickst und **Entf** drückst (am Mac die Löschtaste).
 
 ---
 
-## Ein Bild einfügen
+## Gleis-Feld und Tafel
 
-1. Klicke links auf **+ Ebene** und dann auf **Bild**
-2. Es öffnet sich das kleine Fenster **Bild wählen**. Klicke darin auf **Hochladen …** und wähle dein Bild aus, im Beispiel ein blaues Schild für die Gleisnummer. Bilder, die du schon hochgeladen hast, stehen dort später zur Auswahl. Die App legt eine Kopie des Bildes im Ordner des Templates ab
-3. Das Bild erscheint oben links auf der Leinwand und steht als neue Ebene in der Liste
-4. Ziehe das Bild mit gedrückter Maustaste an seinen Platz, hier in das weiße Gleis-Feld
+Zuerst kommen zwei Farbflächen: links das dunkelgraue Feld für das Gleis, rechts die weiße Tafel für die Züge.
 
-![Das Schild liegt im weißen Gleis-Feld und ist orange umrahmt; in der Liste links ist die Ebene schild.png markiert](ebenen-editor-bild.png)
+1. Klicke auf **+ Ebene** und dann auf **Rechteck**. Auf der Leinwand erscheint ein weißes Rechteck
+2. Rechts bei **Farbe** steht `#FFFFFF`, das ist Weiß. Klicke in dieses Feld, lösche den Inhalt, tippe `3c3c3c` ein und drücke **Enter**. Das Rechteck wird dunkelgrau
+3. Trag darunter bei **Position** ein: **X** `0` und **Y** `0`. Drücke nach jeder Zahl **Enter**
+4. Trag bei **Größe** ein: **B** (Breite) `46` und **H** (Höhe) `120`
 
-> **Tipp:** Für die letzten Bildpunkte nimmst du die Pfeiltasten. Jeder Druck verschiebt die ausgewählte Ebene um einen Bildpunkt.
+Jetzt die Tafel:
+
+1. Klicke noch einmal auf **+ Ebene** und **Rechteck**. Weiß ist schon eingestellt
+2. Trag ein: **X** `46`, **Y** `0`, **B** `194`, **H** `120`
+
+![Links in der Liste zwei Ebenen Rechteck; auf der Leinwand oben links das dunkelgraue Feld und daneben die weiße Tafel, die untere Hälfte ist noch schwarz; rechts die Eigenschaften des ausgewählten Rechtecks mit Farbe, Position und Größe](erstes-template-rechtecke.png)
+
+> **Hinweis:** **X** ist der Abstand von links, **Y** der Abstand von oben, beides in Bildpunkten. Ein Farbwert besteht aus sechs Zeichen, zum Beispiel `3c3c3c` für Dunkelgrau. Das Zeichen `#` davor kannst du weglassen, der Editor ergänzt es.
 
 ---
 
-## Einen Text einfügen
+## Die Schriften hinzufügen
 
-### Zuerst eine Schrift hinzufügen
+Ohne Schrift kann der Editor keinen Text zeichnen. Eine Schrift kommt in zwei Schritten ins Template: Du lädst die Datei hoch und trägst sie dann unter einem kurzen Namen ein.
 
-Beim ersten Text fehlt dem neuen Template noch die Schrift. Klickst du auf **+ Ebene** und dann auf **Text**, legt der Editor deshalb noch keinen Text an. Er meldet unten „Ein Text braucht eine Schrift“ und zeigt rechts den Abschnitt **Schriften**:
+**Hochladen:**
 
-1. Klicke neben **Datei** auf **Hochladen …** und wähle deine Schriftdatei aus. Danach steht sie im Feld **Datei**, und im Feld **Name** schlägt der Editor einen kurzen Namen vor, hier `roboto_bold`
-2. Klicke auf **Hinzufügen**
+1. Klicke links oben auf den Reiter **Dateien**
+2. Klicke auf **Hochladen …** und wähle `Roboto-Bold.ttf` aus dem Ordner `templates/zza-default-105-v1`
+3. Klicke noch einmal auf **Hochladen …** und wähle `RobotoCondensed-Regular.ttf`
+4. Klicke auf den Reiter **Ebenen**, um zur Liste zurückzukehren
 
-![Der Editor meldet unten, dass ein Text eine Schrift braucht; rechts der Abschnitt Schriften mit dem Feld Datei, dem Link Hochladen, dem Feld Name und dem Knopf Hinzufügen](ebenen-editor-schrift.png)
+**Eintragen:**
 
-Das brauchst du nur einmal. Die Schrift steht danach unter ihrem Namen für alle Texte dieses Templates bereit.
+1. Klicke über der Liste auf **Template**. Rechts erscheint unten der Abschnitt **Schriften**. Bei **Datei** steht schon `Roboto-Bold.ttf`
+2. Klicke in das Feld **Name**. Der Vorschlag `roboto_bold` ist dann markiert. Tippe einfach `bold`, das ersetzt den Vorschlag
+3. Klicke auf **Hinzufügen**
+4. Klicke auf **+ Schrift**, wähle bei **Datei** die Datei `RobotoCondensed-Regular.ttf`, klicke in **Name** und tippe `cond`
+5. Klicke auf **Hinzufügen**
 
-> **Tipp:** Eine weitere Schrift fügst du später genauso hinzu: Wähle bei einem Text in der Auswahlliste **Schrift** den letzten Eintrag **+ Schrift hinzufügen …**. Mehr dazu unter [Texte und Schriften](texte-und-schriften.md).
+![Rechts der Abschnitt Schriften: oben die eingetragene Schrift bold mit der Datei Roboto-Bold.ttf, darunter das Formular mit Datei RobotoCondensed-Regular.ttf, Name cond und den Knöpfen Hinzufügen und Abbrechen](erstes-template-schriften.png)
+
+Unter diesen Namen, `bold` und `cond`, stehen die Schriften jetzt bei jedem Text zur Auswahl.
+
+---
+
+## Die Gleisnummer
+
+1. Klicke auf **+ Ebene** und dann auf **Text**. Auf der Leinwand erscheint das Wort „Text“
+2. Klicke rechts in das Feld **Inhalt** hinter das Wort „Text“ und lösche es mit der Rücktaste
+3. Klicke darunter auf **+ Platzhalter** und wähle **Gleis**. Rechts neben **ergibt** steht jetzt `6`
+4. Stell die Größe ein: In der Zeile **Schrift** steht neben dem Zeichen **⌀** ein Zahlenfeld. Tippe `34` ein und drücke **Enter**
+5. Tippe bei **Farbe** `FFFFFF` ein (Weiß) und drücke **Enter**
+6. Trag die Position ein: **X** `23`, **Y** `72`
+7. Klicke bei **Ausrichtung** auf das mittlere Symbol (zentriert)
+
+![Die weiße Gleisnummer 6 steht mitten im dunkelgrauen Feld; rechts die Eigenschaften des Textes mit dem Platzhalter Gleis, Schrift bold, Größe 34, Farbe FFFFFF, Position 23 und 72, Ausrichtung zentriert und bei Text sitzt Grundlinie](erstes-template-gleis.png)
+
+Ein **Platzhalter** steht für eine Angabe deines Zuges. Auf dem Anzeiger setzt das Template an seiner Stelle die Gleisnummer ein, die du für das Gleis eingestellt hast.
+
+Weiter unten steht bei **Text sitzt** schon **Grundlinie**. Das heißt: **Y** ist die Linie, auf der die Ziffern stehen. Bei zentrierter Ausrichtung ist **X** die Mitte des Textes. So bleibt die Gleisnummer mittig, egal ob sie „6“ oder „12“ heißt.
+
+---
+
+## Zeit, Ziel, Zugnummer und Via
+
+### Die Abfahrtszeit
+
+1. Klicke auf **+ Ebene** und **Text** und lösche wieder das Wort „Text“ im Feld **Inhalt**
+2. Klicke auf **+ Platzhalter**. Oben stehen die Reiter **Zug 1**, **Zug 2** und **Zug 3**. Wähle bei **Zug 1** den Eintrag **Zeit**
+
+![Die geöffnete Liste der Platzhalter: oben die Reiter Zug 1, Zug 2 und Zug 3, darunter Zeit, Ziel, Nummer, Via, Verspätung, Hinweis und Reihung mit den Werten der Testdaten, darunter die Gruppen Gleis und Uhr/Datum](erstes-template-platzhalter.png)
+
+3. Stell die Größe auf `16`
+4. Tippe bei **Farbe** `1e1e1e` ein, ein sehr dunkles Grau
+5. Trag die Position ein: **X** `51`, **Y** `57`
+
+> **Hinweis:** Ein neuer Text übernimmt die Farbe des Textes, den du zuletzt ausgewählt hattest, hier also das Weiß der Gleisnummer. Auf der weißen Tafel wäre er unsichtbar. Deshalb stellst du die Farbe ein.
+
+### Duplizieren: das Ziel
+
+Für die nächsten Texte gibt es einen Trick: **Duplizieren**. Die Kopie behält Schrift, Größe, Farbe und Position. Du änderst nur, was anders ist.
+
+1. Die Zeit ist noch ausgewählt. Klicke über der Liste auf das Symbol **Duplizieren** (zwei übereinanderliegende Rechtecke) oder drücke **Strg+D** (am Mac **⌘D**)
+2. Klicke rechts im Feld **Inhalt** auf das Kästchen **Zug 1 › Zeit**. Es öffnet sich ein kleines Fenster
+3. Klicke auf **Feld ändern** und wähle **Ziel**
+4. Stell die Größe auf `20` und **X** auf `98`
+
+Das Ziel „München Hbf“ steht jetzt neben der Zeit, auf derselben Linie.
+
+### Zugnummer und Via
+
+1. Klicke noch einmal auf **Duplizieren**. Ändere das Feld auf **Nummer**
+2. Wähle bei **Schrift** die schmale Schrift `cond`, stell die Größe auf `13`, die **Farbe** auf `5a5a5a` (ein mittleres Grau) und **Y** auf `37`. Die Zugnummer steht jetzt über dem Ziel
+3. Klicke wieder auf **Duplizieren** und ändere das Feld auf **Via**
+4. Stell die Größe auf `14` und **Y** auf `74`
+
+![Auf der Tafel stehen ICE 583, darunter 10:46 und groß München Hbf, darunter in Grau Würzburg Hbf - Nürnberg Hbf; in der Liste links die Ebenen Zug 1 › Via, Zug 1 › Nr, Zug 1 › Ziel, Zug 1 › Zeit, Gleis und zwei Rechtecke](erstes-template-zug1.png)
+
+> **Tipp:** Was in der Liste oben steht, liegt im Bild vorn. Neue Ebenen landen über der Ebene, die gerade ausgewählt ist.
+
+---
+
+## Die Verspätung, nur wenn es eine gibt
+
+Die Verspätung soll rot unter der Zeit stehen, zum Beispiel „+5“. Ist der Zug pünktlich, soll dort nichts stehen.
 
 ### Den Text anlegen
 
-1. Klicke noch einmal auf **+ Ebene** und dann auf **Text**. Auf der Leinwand erscheint das Wort „Text“
-2. Klicke rechts in das Feld **Inhalt** und lösche das Wort „Text“
-3. Klicke darunter auf **+ Platzhalter** und wähle bei **Zug 1** den Eintrag **Ziel**
+1. Klicke in der Liste auf **Zug 1 › Zeit** und dann auf **Duplizieren**
+2. Klicke auf das Kästchen im Feld **Inhalt**, dann auf **Feld ändern**, und wähle **Verspätung**
+3. Klicke im Feld **Inhalt** ganz nach vorn, vor das Kästchen, und tippe ein Pluszeichen `+`. Neben **ergibt** steht jetzt `+5`
+4. Stell die **Farbe** auf `d40000` (Rot), die Größe auf `14` und **Y** auf `74`
 
-Ein **Platzhalter** steht für eine Angabe deines Zuges. Auf dem Anzeiger setzt das Template an seiner Stelle das Ziel des Zuges ein, der gerade angezeigt wird. Im Editor siehst du dafür ein Beispiel, hier „Sennhof-Kyburg“. Rechts neben jedem Eintrag der Liste steht, was er gerade enthält.
+### Die Bedingung
 
-![Die geöffnete Liste der Platzhalter mit den Reitern Zug 1, Zug 2 und Zug 3 und den Einträgen Zeit, Ziel, Nummer, Via, Verspätung, Hinweis und Reihung, daneben jeweils der Beispielwert](ebenen-editor-platzhalter.png)
+1. Klicke in der Liste mit der **rechten Maustaste** auf die neue Ebene und wähle **In Bedingung setzen**. Die Ebene steht jetzt in einer Klammer, die mit **Wenn** beginnt. Rechts siehst du die Regel dazu. Der Editor schlägt „Zug 1 › Hinweis ist nicht leer“ vor
+2. Klicke rechts auf das Kästchen **Zug 1 › Hinweis**, dann auf **Feld ändern**, und wähle **Verspätung**
+3. Wähle in der Auswahlliste darunter den Vergleich **ist größer als**. Im Feld daneben steht schon `0`
 
-Du kannst im Feld **Inhalt** auch festen Text eintippen oder beides mischen. Alles über Platzhalter steht unter [Platzhalter und Textumformungen](platzhalter.md).
+In der Liste heißt die Klammer jetzt **Wenn Zug 1 › Verspätung ist größer als 0**. Rechts steht **Trifft mit den Testdaten zu**, denn der Beispielzug hat 5 Minuten Verspätung.
 
-### Platz, Größe und Farbe
+![Rechts die Regel der Bedingung: Feld Zug 1 › Verspätung, Vergleich ist größer als, Wert 0, darunter Trifft mit den Testdaten zu; links umschließt die Klammer Wenn Zug 1 › Verspätung ist größer als 0 den Text mit der Verspätung, auf der Leinwand steht +5 in Rot unter 10:46](erstes-template-verspaetung.png)
 
-1. Ziehe den Text auf der Leinwand an seinen Platz im blauen Feld. Lass darüber etwas Raum für das Logo
-2. Die Größe steht rechts in der Zeile **Schrift**, im Zahlenfeld mit dem Zeichen **⌀**. Tippe dort zum Beispiel `24` ein und drücke **Enter**
-3. Ein neuer Text ist weiß. Eine andere Farbe wählst du darunter bei **Farbe**
+### Ausprobieren
 
-![Das Ziel Sennhof-Kyburg steht in weißer Schrift im blauen Feld; rechts die Eigenschaften des Textes mit Inhalt, Schrift, Farbe und Position](ebenen-editor-text.png)
-
-> **Hinweis:** Das längste Ziel deiner Züge muss in das Feld passen. Unter [Mit anderen Zugdaten ausprobieren](#mit-anderen-zugdaten-ausprobieren) steht, wie du ein anderes Ziel einträgst und das prüfst.
-
----
-
-## Einen Text auf ein Bild legen
-
-Die Gleisnummer soll auf dem Schild stehen:
-
-1. Klicke auf **+ Ebene** und dann auf **Text**
-2. Lösche im Feld **Inhalt** das Wort „Text“, klicke auf **+ Platzhalter** und wähle **Gleis**
-3. Ziehe die Zahl auf das Schild
-
-![Die Gleisnummer 6 steht auf dem blauen Schild; in der Liste links steht die Ebene Gleis über der Ebene schild.png](ebenen-editor-text-auf-bild.png)
-
-Schau in die Liste links: Der Text steht dort **über** dem Schild. Es gilt die Regel: **Was in der Liste oben steht, liegt im Bild vorn.**
-
-> **Tipp:** Verschwindet ein Text hinter einem Bild, ziehe seine Zeile in der Liste über die Zeile des Bildes.
-
----
-
-## Ein Bild nur unter einer Bedingung zeigen
-
-Das IC-Logo soll nur erscheinen, wenn die Zugnummer mit „IC“ beginnt.
-
-1. Füge das Logo ein wie oben: **+ Ebene**, **Bild**, **Hochladen …**. Ziehe es auf der Leinwand an seinen Platz, hier in die Zeile oberhalb des Ziels
-2. Klicke mit der **rechten Maustaste** auf die Ebene des Logos und wähle **In Bedingung setzen**
-3. Das Logo steht jetzt in der Liste in einer Klammer, die mit **Wenn** beginnt. Rechts siehst du die Regel dazu. Der Editor schlägt zunächst „Zug 1 › Hinweis ist nicht leer“ vor
-4. Klicke auf das Kästchen **Zug 1 › Hinweis**, dann auf **Feld ändern**, und wähle **Nummer**. Im Kästchen steht danach **Zug 1 › Nr**
-5. Wähle in der Auswahlliste darunter den Vergleich **beginnt mit**
-6. Tippe in das Feld daneben `IC` in Großbuchstaben und drücke **Enter**. In der Liste links heißt die Klammer jetzt **Wenn Zug 1 › Nr beginnt mit „IC“**
-
-![Rechts die Regel der Bedingung: Feld Zug 1 Nr, Vergleich beginnt mit, Wert IC, darunter in Grün Trifft mit den Testdaten zu; in der Liste links umschließt die Klammer Wenn Zug 1 Nr beginnt mit IC die Ebene ic.png](ebenen-editor-bedingung.png)
-
-Unter der Regel steht **Trifft mit den Testdaten zu**, denn der Beispielzug hat die Nummer IC23. Das Logo bleibt also sichtbar. Weitere Möglichkeiten stehen unter [Bedingungen](bedingungen.md).
-
----
-
-## Mit anderen Zugdaten ausprobieren
-
-Die Leinwand zeichnet dein Template mit einem Beispielzug. Dessen Angaben kannst du ändern und so prüfen, ob deine Bedingung stimmt.
-
-1. Klicke auf die graue Fläche neben der Leinwand, damit keine Ebene mehr ausgewählt ist
+1. Klicke auf die graue Fläche neben dem Bild, damit keine Ebene mehr ausgewählt ist
 2. Klicke rechts oben auf **Testdaten**
-3. Suche die Zeile `"nr": "IC23"`. Ersetze zwischen den Anführungszeichen `IC23` durch `S1`
+3. Suche die Zeile `"abw": 5,` und ersetze die `5` durch `0`
 
-![Rechts die Testdaten mit der Zeile nr S1; auf der Leinwand fehlt das IC-Logo, in der Liste links ist die Ebene ic.png blass und trägt ein durchgestrichenes Auge](ebenen-editor-testdaten.png)
+Das rote „+5“ verschwindet. In der Liste ist die Ebene blass und trägt ein durchgestrichenes Auge: Sie wird mit diesen Testdaten nicht gezeichnet. Trag wieder `5` ein, dann ist die Verspätung zurück.
 
-Das Logo verschwindet von der Leinwand. In der Liste ist seine Ebene blass und trägt ein durchgestrichenes Auge. So erkennst du Ebenen, die mit den aktuellen Testdaten nicht gezeichnet werden. Trägst du wieder `IC23` ein, ist das Logo zurück.
+![Rechts die Testdaten mit der Zeile abw 0; auf der Leinwand fehlt die rote Verspätung, in der Liste links sind die Klammer und die Ebene der Verspätung blass und tragen ein durchgestrichenes Auge](erstes-template-testdaten.png)
 
-> **Wichtig:** Ändere in den Testdaten nur den Text **zwischen** den Anführungszeichen. Die Anführungszeichen, Doppelpunkte und Kommas müssen stehen bleiben, sonst kann der Editor die Daten nicht lesen.
+> **Wichtig:** Ändere in den Testdaten nur den Wert. Anführungszeichen, Doppelpunkte und Kommas müssen stehen bleiben, sonst kann der Editor die Daten nicht lesen.
 
-> **Hinweis:** Die Testdaten gelten nur zum Ausprobieren im Editor. Auf dem Anzeiger zeigt das Template deine eigenen Züge. Änderungen an den Testdaten gelten, bis du den Editor verlässt und das Template erneut öffnest.
+> **Hinweis:** Die Testdaten gelten nur zum Ausprobieren im Editor. Auf dem Anzeiger zeigt das Template deine eigenen Züge. Änderungen an den Testdaten gelten, bis du den Editor verlässt.
 
-Solange du die Klammer oder eine Ebene darin ausgewählt hast, zeichnet die Leinwand sie trotzdem, damit du sie bearbeiten kannst. Über der Leinwand steht dann ein Hinweis mit dem Knopf **Echte Ansicht**. Deshalb der Klick neben die Leinwand im ersten Schritt.
+Solange du eine Klammer oder eine Ebene darin ausgewählt hast, zeichnet die Leinwand sie trotzdem, damit du sie bearbeiten kannst. Über der Leinwand steht dann ein Hinweis mit dem Knopf **Echte Ansicht**. Deshalb der Klick neben das Bild im ersten Schritt.
 
 ---
 
-## Ein Hinweis mit Bild und Text
+## Hinweis mit Warnzeichen, sonst die Uhrzeit
 
-Zum Schluss sollen ein Warnzeichen und der Hinweis des Zuges erscheinen, aber nur, wenn es einen Hinweis gibt. Dafür kommen ein Bild und ein Text gemeinsam in eine Bedingung.
+Ganz oben auf der Tafel soll der Hinweis des Zuges mit einem Warnzeichen stehen. Gibt es keinen Hinweis, steht dort rechts die Uhrzeit.
 
-1. Füge das Warnzeichen als Bild ein und ziehe es nach unten in das blaue Feld
-2. Klicke mit der rechten Maustaste auf seine Ebene und wähle **In Bedingung setzen**. Die vorgeschlagene Regel „Zug 1 › Hinweis ist nicht leer“ passt hier schon
-3. Klicke in der Liste auf die Ebene des Warnzeichens, dann auf **+ Ebene** und **Text**. Der neue Text kommt mit in die Klammer
-4. Lösche im Feld **Inhalt** das Wort „Text“, klicke auf **+ Platzhalter** und wähle **Hinweis**
-5. Stelle die Größe auf `12` und ziehe den Text neben das Warnzeichen
+### Das Warnzeichen
 
-![Unten im blauen Feld stehen das gelbe Warnzeichen und der Hinweis Abweichende Wagenreihung; in der Liste links umschließt die Klammer Wenn Zug 1 Hinweis ist nicht leer die beiden Ebenen](ebenen-editor-hinweis.png)
+1. Klicke rechts oben auf **Eigenschaften**, um von den Testdaten zurückzuwechseln
+2. Klicke auf **+ Ebene** und dann auf **Bild**. Es öffnet sich das kleine Fenster **Bild wählen**
+3. Klicke darin auf **Hochladen …** und wähle `achtung.png` aus dem Ordner `templates/zza-default-105-v1`. Die App legt eine Kopie davon im Ordner deines Templates ab. Bilder, die du schon hochgeladen hast, stehen im Fenster **Bild wählen** später zur Auswahl
+4. Trag die Position ein: **X** `51`, **Y** `2`
+5. Klicke in der Liste mit der rechten Maustaste auf **achtung.png** und wähle **In Bedingung setzen**. Die vorgeschlagene Regel „Zug 1 › Hinweis ist nicht leer“ passt hier genau
 
-Probiere es aus wie oben: Lösche in den **Testdaten** in der Zeile `"hinweis"` den Text zwischen den Anführungszeichen. Warnzeichen und Text verschwinden gemeinsam.
+### Der Hinweistext
+
+1. Klicke in der Liste auf **achtung.png**, dann auf **+ Ebene** und **Text**. Der neue Text kommt mit in die Klammer
+2. Lösche das Wort „Text“ und setze den Platzhalter **Hinweis** von **Zug 1** ein
+3. Wähle die Schrift `cond`, Größe `15`, **Farbe** `1e1e1e`, **X** `98`, **Y** `16`
+
+> **Tipp:** Unter dem Farbfeld stehen kleine Kästchen mit den Farben, die dein Template schon benutzt. Ein Klick darauf ist schneller als Tippen.
+
+### Sonst: die Uhrzeit
+
+1. Klicke in der Liste auf die Kopfzeile **Wenn Zug 1 › Hinweis ist nicht leer**
+2. Klicke am Fuß der Klammer auf **+ Fall** und wähle **Sonst**. In der Klammer erscheint ein zweiter, leerer Fall **Sonst**. Er gilt, wenn kein Hinweis da ist
+3. Der Fall **Sonst** ist ausgewählt. Klicke auf **+ Ebene** und **Text**. Der Text landet im Fall **Sonst**
+4. Lösche das Wort „Text“, klicke auf **+ Platzhalter** und wähle in der Gruppe **Uhr/Datum** den Eintrag **Uhrzeit HH:mm**
+5. Lass die Schrift auf `bold`. Stell die Größe auf `16`, die **Farbe** auf `1e1e1e`, **X** auf `51` und **Y** auf `16`
+6. Klicke bei **Ausrichtung** auf das rechte Symbol (rechtsbündig)
+7. Trag im Abschnitt **Textbox** bei **B** die Breite `184` ein
+
+Die Textbox ist ein Rahmen von 184 Bildpunkten Breite. Rechtsbündig steht die Uhrzeit an seinem rechten Rand, kurz vor dem rechten Rand der Tafel.
+
+![Links die Klammer mit Wenn Zug 1 › Hinweis ist nicht leer und den blassen Ebenen Zug 1 › Hinweis und achtung.png, darunter Sonst mit der ausgewählten Uhrzeit; über der Leinwand der Hinweis Zeigt Fall Sonst mit dem Knopf Echte Ansicht, auf der Leinwand steht oben rechts 10:09](erstes-template-hinweis.png)
+
+Solange die Uhrzeit ausgewählt ist, zeigt die Leinwand den Fall **Sonst**, obwohl der Beispielzug einen Hinweis hat. So kannst du die Uhrzeit bearbeiten. Über der Leinwand steht dazu ein Hinweis mit dem Knopf **Echte Ansicht**.
+
+### Ausprobieren
+
+Klicke neben das Bild und dann auf **Testdaten**. Lösche in der ersten Zeile `"hinweis"` den Text `Ohne Bordrestaurant` zwischen den Anführungszeichen. Warnzeichen und Hinweis verschwinden, rechts oben steht die Uhrzeit.
+
+![Ohne Hinweis steht oben rechts auf der Tafel die Uhrzeit 10:09; in der Liste sind das Warnzeichen und der Hinweistext blass, die Uhrzeit nicht](erstes-template-uhrzeit.png)
+
+Trag den Hinweis wieder ein, dann sind Warnzeichen und Text zurück. Klicke danach auf **Eigenschaften**.
+
+---
+
+## Die Folgezüge
+
+Unten auf der Tafel stehen die beiden nächsten Züge mit Zeit und Ziel.
+
+1. Klicke neben das Bild, damit keine Ebene ausgewählt ist
+2. Klicke auf **+ Ebene** und **Text**, lösche „Text“ und setze den Platzhalter **Zeit** ein, diesmal im Reiter **Zug 2**
+3. Wähle die Schrift `cond`, Größe `15`, **Farbe** `1e1e1e`, **X** `51`, **Y** `97`
+4. **Duplizieren**, Feld ändern auf **Zug 2** › **Ziel**, **X** `98`
+5. **Duplizieren**, Feld ändern auf **Zug 3** › **Ziel**, **Y** `114`
+6. **Duplizieren**, Feld ändern auf **Zug 3** › **Zeit**, **X** `51`
+
+![Unten auf der Tafel stehen 10:58 Hamburg-Altona und 11:04 Frankfurt(M) Hbf; in der Liste oben die vier neuen Ebenen Zug 3 › Zeit, Zug 3 › Ziel, Zug 2 › Ziel und Zug 2 › Zeit](erstes-template-folgezuege.png)
+
+---
+
+## Rand und Linien
+
+Ein sehr langes Ziel würde rechts über die Tafel hinaus bis an den Bildrand laufen. Ein schmales weißes Rechteck am rechten Rand schneidet es sauber ab. Dazu kommen drei dünne graue Linien.
+
+1. Klicke neben das Bild. Neue Ebenen kommen dann ganz nach oben in die Liste und liegen damit über allen Texten
+2. **+ Ebene**, **Rechteck**: **X** `235`, **Y** `0`, **B** `5`, **H** `120`. Weiß bleibt
+3. **+ Ebene**, **Rechteck**: **Farbe** `c8c8c8` (hellgrau), **X** `51`, **Y** `22`, **B** `184`, **H** `1`. Das ist die Linie unter dem Hinweis
+4. **Duplizieren**, **Y** `81`: die Linie über den Folgezügen
+5. **Duplizieren**, **X** `94`, **Y** `85`, **B** `1`, **H** `32`: der senkrechte Strich zwischen Zeiten und Zielen
+
+![Die obere Hälfte ist fertig: Gleisnummer, Hinweis mit Warnzeichen, Zug 1 mit Verspätung, zwei graue Linien, der senkrechte Strich und die Folgezüge; die untere Hälfte ist noch schwarz](erstes-template-linien.png)
+
+> **Tipp:** Ein Rechteck mit der Höhe `1` ist eine waagrechte Linie, eines mit der Breite `1` eine senkrechte.
+
+---
+
+## Die untere Hälfte
+
+Die untere Hälfte ist das zweite Display. Es soll dasselbe zeigen wie das obere.
+
+1. Klicke neben das Bild
+2. Klicke auf **+ Ebene** und **Spiegeln / Kopieren**
+
+Die neue Ebene heißt **Obere Hälfte nach unten** und steht ganz oben in der Liste. Sie kopiert alles, was in der Liste darunter liegt, in die untere Hälfte. Änderst du später etwas oben, folgt die untere Hälfte von selbst.
+
+![Beide Hälften sind gleich; in der Liste steht ganz oben die Ebene Obere Hälfte nach unten, rechts ihre Eigenschaften mit Quelle und Ziel](erstes-template-kopie.png)
 
 ---
 
@@ -191,13 +306,21 @@ Probiere es aus wie oben: Lösche in den **Testdaten** in der Zeile `"hinweis"` 
 
 Klicke oben rechts auf **Speichern**. Ein Punkt am Knopf zeigt, dass es ungespeicherte Änderungen gibt. Nach dem Speichern verschwindet er, und neben dem Knopf steht kurz **Gespeichert ✓**.
 
-Für den Anzeiger klickst du danach auf **Für ZZA exportieren**. Die App fragt, wo sie die Datei speichern soll. Wähle einen Ordner, zum Beispiel **Downloads**, und merke dir, wo die Datei liegt. Sie heißt im Beispiel `mein-anzeiger-zza.zip`. Wie du sie auf den Controller spielst und einem Gleis zuweist, steht unter [Templates – Anzeigen im Stil anderer Bahnen](../zugzielanzeiger/templates.md#das-template-auf-den-anzeiger-spielen). Mehr zum Export steht unter [Exportieren und auf den Anzeiger bringen](exportieren.md).
+Setze dann über der Leinwand den Haken bei **ZZA-Ansicht**. Die Leinwand zeigt jetzt, wie dein Zugzielanzeiger das Bild selbst zeichnet. Zum Weiterarbeiten nimmst du den Haken wieder heraus.
+
+Für den Anzeiger klickst du auf **Für ZZA exportieren**. Die App fragt, wo sie die Datei speichern soll. Wähle einen Ordner, zum Beispiel **Downloads**, und merke dir, wo die Datei liegt. Sie heißt `mein-anzeiger-zza.zip`. Wie du sie auf den Controller spielst und einem Gleis zuweist, steht unter [Templates – Anzeigen im Stil anderer Bahnen](../zugzielanzeiger/templates.md#das-template-auf-den-anzeiger-spielen). Mehr zum Export steht unter [Exportieren und auf den Anzeiger bringen](exportieren.md).
 
 > **Hinweis:** Exportiert wird der **gespeicherte** Stand. Speichere also zuerst.
 
 > **Hinweis:** Lass die Datei so, wie sie ist. Du brauchst sie **nicht zu entpacken**.
 
-{% comment %} OFFEN-39: Export und Installation des Beispiel-Templates sind am Gerät noch nicht gegengeprüft (nur der Export selbst über `zza export`). Auch prüfen: wie das Speichern-Fenster im App-Fenster aussieht, und der Weg ← Vorschau → Im Editor öffnen nach unlesbaren Testdaten. {% endcomment %}
+{% comment %} OFFEN-39: Export und Installation des Templates sind am Gerät noch nicht gegengeprüft (nur der Export selbst). Auch prüfen: wie das Speichern-Fenster im App-Fenster aussieht. {% endcomment %}
+
+---
+
+## Wie es weitergeht
+
+Du kennst jetzt die wichtigsten Handgriffe. In den weiteren Kapiteln steht mehr zu jedem Thema, zum Beispiel weitere [Platzhalter und Textumformungen](platzhalter.md), [Bedingungen](bedingungen.md) mit mehreren Fällen oder eine [Animation](animation.md), damit der Hinweis blinkt.
 
 ---
 
@@ -205,11 +328,13 @@ Für den Anzeiger klickst du danach auf **Für ZZA exportieren**. Die App fragt,
 
 | Problem | Lösung |
 |---|---|
-| **+ Ebene** → **Text** legt keinen Text an | Dem Template fehlt noch eine Schrift. Füge rechts unter **Schriften** eine Schriftdatei hinzu und klicke dann noch einmal auf **+ Ebene** und **Text** |
-| Die Schrift ist hochgeladen, steht aber nicht in der Liste **Schrift** | Hochladen allein genügt nicht, die Schrift muss auch hinzugefügt werden. Wähle in der Liste **Schrift** den Eintrag **+ Schrift hinzufügen …**, wähle bei **Datei** deine Schriftdatei und klicke auf **Hinzufügen** |
-| Ein Text ist nicht zu sehen | Er liegt hinter einem Bild oder einer Fläche. Ziehe seine Zeile in der Liste weiter nach oben |
-| Ein Text ragt über den Rand | Stelle rechts in der Zeile **Schrift** eine kleinere Größe ein |
-| Die untere Hälfte lässt sich nicht bearbeiten | Sie ist eine Kopie der oberen Hälfte. Ändere die Ebenen oben, die untere Hälfte folgt von selbst |
-| Das Logo bleibt sichtbar, obwohl die Bedingung nicht zutrifft | Die Klammer oder eine Ebene darin ist noch ausgewählt. Klicke auf **Echte Ansicht** über der Leinwand oder neben die Leinwand |
-| Unter den **Testdaten** steht „Das JSON ist gerade nicht lesbar“ und die Leinwand zeigt keine Zugdaten mehr | JSON heißt die Schreibweise der Testdaten. Vermutlich fehlt ein Anführungszeichen oder ein Komma. Nimm die Änderung mit **Strg+Z** (am Mac **⌘Z**) zurück. Hilft das nicht, klicke oben links auf **← Vorschau**, klappe dort unten rechts **Für Entwickler** auf und klicke auf **Im Editor öffnen** |
+| **+ Ebene** → **Text** legt keinen Text an | Dem Template fehlt noch eine Schrift. Füge sie wie unter [Die Schriften hinzufügen](#die-schriften-hinzufügen) hinzu und klicke dann noch einmal auf **+ Ebene** und **Text** |
+| Die Schrift ist hochgeladen, steht aber nicht in der Liste **Schrift** | Hochladen allein genügt nicht, die Schrift muss auch eingetragen werden. Wähle in der Liste **Schrift** den Eintrag **+ Schrift hinzufügen …**, wähle bei **Datei** deine Schriftdatei und klicke auf **Hinzufügen** |
+| Ein neuer Text ist nicht zu sehen | Er hat die Farbe des zuletzt gewählten Textes übernommen, zum Beispiel Weiß auf der weißen Tafel. Stell rechts bei **Farbe** eine andere Farbe ein |
+| Ein Text ist hinter einer Fläche verschwunden | Ziehe seine Zeile in der Liste über die Zeile des Rechtecks |
+| Die Farbe ändert sich nicht | Drücke nach dem Eintippen **Enter**. Ein Farbwert hat sechs Zeichen aus `0` bis `9` und `a` bis `f`, zum Beispiel `1e1e1e` |
+| Die Verspätung bleibt sichtbar, obwohl sie `0` ist | Die Klammer oder die Ebene darin ist noch ausgewählt. Klicke auf **Echte Ansicht** über der Leinwand oder neben das Bild |
+| Unter den **Testdaten** steht „Das JSON ist gerade nicht lesbar“ | Vermutlich fehlt ein Anführungszeichen oder ein Komma. Nimm die Änderung mit **Strg+Z** (am Mac **⌘Z**) zurück |
+| Die Uhrzeit landet nicht im Fall **Sonst** | Wähle vorher in der Liste die Kopfzeile **Sonst** aus, dann **+ Ebene**. Steht der Text schon woanders, ziehe ihn in der Liste in den Fall **Sonst** |
+| Etwas fehlt in der unteren Hälfte | Die Ebene steht in der Liste über **Obere Hälfte nach unten**. Ziehe sie darunter |
 | Eine Ebene ist verrutscht oder gelöscht | **Strg+Z** (am Mac **⌘Z**) nimmt den letzten Schritt zurück |

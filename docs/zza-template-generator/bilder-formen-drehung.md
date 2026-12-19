@@ -45,7 +45,7 @@ Ein neues Bild erscheint so groß, wie die Datei ist. Im Abschnitt **Größe** s
 
 Mit **+ Ebene** und **Rechteck** legst du eine Farbfläche an. Rechts stellst du ein:
 
-- **Farbe**: Klick auf das Farbfeld oder einen Farbwert wie `#142A9B` eintippen
+- **Farbe**: Klick auf das Farbfeld oder einen Farbwert wie `3c3c3c` eintippen und **Enter** drücken. Das `#` davor darfst du weglassen. Ein neues Rechteck ist weiß
 - **Position**: **X** und **Y** der linken oberen Ecke
 - **Größe**: **B** (Breite) und **H** (Höhe)
 
@@ -74,7 +74,7 @@ Ein Bild hat den Abschnitt **Drehung** mit diesen Möglichkeiten:
 | **Sekundenzeiger** | 1 Runde je Minute |
 | **Eigene Formel** | Für Fortgeschrittene: der Winkel wird berechnet |
 
-![Rechts die Eigenschaften eines Bildes: Datei mit drei Vorschaubildern, Drehpunkt mit X und Y und der Hinweis, dass die Position bei gedrehten Bildern die Bildmitte ist; im Abschnitt Drehung ist Fester Winkel gewählt, darunter das Feld Winkel](bilder-drehung.png){: style="max-width: 50%;" }
+![Rechts die Eigenschaften des Bildes achtung.png: Datei mit dem Vorschaubild und Hochladen, Drehpunkt mit X und Y und der Hinweis, dass die Position bei gedrehten Bildern die Bildmitte ist; im Abschnitt Drehung ist Fester Winkel gewählt, darunter das Feld Winkel](bilder-drehung.png){: style="max-width: 50%;" }
 
 Für alle Drehungen gilt:
 
@@ -107,7 +107,7 @@ Ohne Animation steht der Zeiger in der Vorschau still. Der Editor bietet deshalb
 
 Ein Template zeichnet beide Displays eines Gleises in einem Bild: oben das eine, unten das andere. Damit du nicht alles doppelt bauen musst, kopiert eine Ebene vom Typ **Spiegeln / Kopieren** einen Teil des Bildes an eine andere Stelle.
 
-Wählst du eine solche Ebene aus, zeigt die Leinwand zwei Rahmen: Der gestrichelte ist die **Quelle**, der feste das **Ziel**. Beide lassen sich auf der Leinwand ziehen. Rechts stehen:
+Eine neue Ebene **Spiegeln / Kopieren** (über **+ Ebene**) kopiert gleich die ganze obere Hälfte nach unten und heißt **Obere Hälfte nach unten**. Wählst du eine solche Ebene aus, zeigt die Leinwand zwei Rahmen: Der gestrichelte ist die **Quelle**, der feste das **Ziel**. Beide lassen sich auf der Leinwand ziehen. Rechts stehen:
 
 - **Vorgabe**: der Knopf **Obere Hälfte nach unten** stellt alles für eine einfache Kopie der oberen Hälfte ein
 - **Quelle**: **X**, **Y**, **B** und **H** des Bereichs, der kopiert wird
@@ -122,7 +122,7 @@ Wählst du eine solche Ebene aus, zeigt die Leinwand zwei Rahmen: Der gestrichel
 Ein Anzeiger am Bahnsteig hat zwei Seiten. Es gibt zwei übliche Aufteilungen:
 
 - **Beide gleich:** Das untere Display zeigt genau dasselbe wie das obere. Dafür genügt eine Kopie mit der Vorgabe **Obere Hälfte nach unten**. So ist das mitgelieferte Template **ZZA Standard hell 1.05"** gebaut, die Ebene heißt dort **Untere Hälfte**
-- **Gespiegelt:** Das Gleis-Feld steht auf beiden Seiten außen, oben also links und unten rechts. Dafür braucht es zwei Kopien: eine für das Inhaltsfeld und eine für das Gleis-Feld. So beginnt jedes neue Template, das du mit **+ Neues Template** anlegst
+- **Gespiegelt:** Das Gleis-Feld steht auf beiden Seiten außen, oben also links und unten rechts. Dafür braucht es zwei Kopien. Bei einem Gleis-Feld von 44 Bildpunkten Breite kopiert die eine das Inhaltsfeld (**Quelle** X `44`, Y `0`, B `196`, H `120`) nach links unten (**Ziel** X `0`, Y `120`), die andere das Gleis-Feld (**Quelle** X `0`, Y `0`, B `44`, H `120`) nach rechts unten (**Ziel** X `196`, Y `120`)
 
 ---
 

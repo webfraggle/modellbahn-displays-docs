@@ -105,7 +105,7 @@ Im Ordner eines Templates liegen alle Dateien, die es braucht, ohne Unterordner:
 
 ### Was mitgeliefert wird
 
-Die App bringt genau ein Template mit: `zza-default-105-v1` mit dem Titel **ZZA Standard hell 1.05"**. Es ist ein gutes Beispiel zum Ansehen und Ausprobieren. Alle weiteren Templates holst du dir selbst, siehe nächster Abschnitt.
+Die App bringt genau ein Template mit: `zza-default-105-v1` mit dem Titel **ZZA Standard hell 1.05"**. Es ist ein gutes Beispiel zum Ansehen und Ausprobieren. Legst du mit **+ Neues Template** ein Template mit **Beispiel** an, beginnt es als Kopie davon. Alle weiteren Templates holst du dir selbst, siehe nächster Abschnitt.
 
 ---
 
@@ -138,4 +138,4 @@ Am besten baust du als Nächstes [dein erstes Template](erstes-template.md). Die
 | Der Mac sagt, die App könne nicht geöffnet werden | Starte sie beim ersten Mal mit der rechten Maustaste und **Öffnen**, wie unter [Der erste Start am Mac](#der-erste-start-am-mac) beschrieben |
 | Windows zeigt „Der Computer wurde durch Windows geschützt“ | Klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen** |
 | Ein heruntergeladenes Template fehlt in der Galerie | Prüfe den Ordner: Er muss direkt in `templates` liegen, so heißen wie das Template (nur Kleinbuchstaben, Ziffern und Bindestriche) und die Datei `template.yaml` direkt enthalten |
-| Die Galerie zeigt statt **ZZA Standard hell 1.05"** nur ein **Neues Template** | Die App hat neben sich keinen Ordner `templates` mit Templates gefunden und deshalb einen neuen angelegt, mit einem leeren Template im Ordner `default`. Lege den mitgelieferten Ordner `templates` direkt neben die App |
+| Die Galerie zeigt statt **ZZA Standard hell 1.05"** nur ein Template namens **default** | Die App hat neben sich keinen Ordner `templates` mit Templates gefunden. Sie hat deshalb einen neuen angelegt, mit einer Kopie des Beispiel-Templates im Ordner `default`. Lege den mitgelieferten Ordner `templates` direkt neben die App |
