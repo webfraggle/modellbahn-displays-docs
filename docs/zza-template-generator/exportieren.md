@@ -45,7 +45,7 @@ Die Datei heißt wie das Template mit `-zza.zip` am Ende, zum Beispiel `mein-anz
 
 > **Hinweis:** Lass die Datei so, wie sie ist. Du brauchst sie **nicht zu entpacken**. Der Anzeiger nimmt nur die unveränderte ZIP-Datei an.
 
-> **Hinweis:** Das Paket enthält das Template in einer Form, die nur der Anzeiger lesen kann. Zum Weitergeben an andere, die es bearbeiten möchten, nimmst du auf der Vorschauseite **Template-Source herunterladen**.
+> **Hinweis:** Das Paket enthält das Template in einer Form, die nur der Anzeiger lesen kann. Zum Weitergeben an andere, die es bearbeiten möchten, nimmst du auf der Vorschauseite **Source herunterladen**.
 
 {% comment %} OFFEN-39 (Fortsetzung): Im App-Fenster das Speichern-Fenster beim Export prüfen (Beschriftungen) und ein exportiertes Template am Gerät installieren. {% endcomment %}
 

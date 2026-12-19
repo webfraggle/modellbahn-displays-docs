@@ -28,7 +28,7 @@ Hier stehen die häufigsten Stolperstellen mit dem ZZA Template Generator auf ei
 | Windows zeigt „Der Computer wurde durch Windows geschützt“ | Klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen** |
 | Ein heruntergeladenes Template fehlt in der Galerie | Der Ordner muss direkt in `templates` liegen, so heißen wie das Template (nur Kleinbuchstaben, Ziffern und Bindestriche) und die Datei `template.yaml` direkt enthalten. Ordnernamen wie `sbb-105-v1 (1)` oder ein Ordner im Ordner werden übergangen |
 | Die Galerie zeigt statt **ZZA Standard hell 1.05"** nur ein Template namens **default** | Neben der App lag kein Ordner `templates` mit Templates. Die App hat deshalb eine Kopie des Beispiels im Ordner `default` angelegt. Lege den mitgelieferten Ordner `templates` direkt neben die App |
-| Der Editor lässt sich nicht finden | Klicke in der Galerie auf das Template und klappe auf der Vorschauseite unten rechts **Für Entwickler** auf. Dort steht **Im Editor öffnen** |
+| Der Editor lässt sich nicht finden | Klicke in der Galerie auf das Template und auf der Vorschauseite unter dem Bild auf **Bearbeiten** |
 
 ---
 

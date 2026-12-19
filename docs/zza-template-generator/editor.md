@@ -23,7 +23,7 @@ Diese Seite erklärt alle Bereiche des Editors und die Handgriffe, die überall 
 ## Den Editor öffnen
 
 - **Neues Template:** In der Galerie auf **+ Neues Template** klicken, einen Namen eingeben, unter **Beginnen mit** wählen und **Anlegen** klicken. Der Editor öffnet sich sofort, siehe [Ein neues Template anlegen](#ein-neues-template-anlegen)
-- **Vorhandenes Template:** In der Galerie auf das Template klicken. Auf der Vorschauseite unten rechts den Abschnitt **Für Entwickler** aufklappen und **Im Editor öffnen** klicken
+- **Vorhandenes Template:** In der Galerie auf das Template klicken. Auf der Vorschauseite unter dem Bild auf **Bearbeiten** klicken
 
 Zurück zur Vorschauseite kommst du oben links über **← Vorschau**.
 

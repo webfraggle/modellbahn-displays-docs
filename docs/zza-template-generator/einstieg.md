@@ -82,11 +82,11 @@ Nach dem Start öffnet sich das Fenster **ZZA Template Generator** mit der **Gal
 
 ![Die Galerie der App: oben links der Schriftzug ZZA Template Generator, rechts die Knöpfe Galerie und + Neues Template, darunter zwei Kacheln mit Vorschaubild, Titel und Beschreibung: SBB 1.05" und ZZA Standard hell 1.05"](einstieg-galerie.png)
 
-Ein Klick auf eine Kachel öffnet die **Vorschauseite** des Templates. Rechts kannst du Abfahrt, Ziel und Hinweis eintragen und siehst links sofort, wie das Template damit aussieht. Unter der Vorschau stehen die Knöpfe **PNG herunterladen**, **Template-Source herunterladen** und **Für ZZA exportieren**.
+Ein Klick auf eine Kachel öffnet die **Vorschauseite** des Templates. Rechts kannst du Abfahrt, Ziel und Hinweis eintragen und siehst links sofort, wie das Template damit aussieht. Unter der Vorschau stehen die Knöpfe **Bearbeiten**, **PNG herunterladen**, **Source herunterladen** und **Für ZZA exportieren**. **Bearbeiten** öffnet das Template im Editor.
 
-Ganz unten rechts steht der aufklappbare Abschnitt **Für Entwickler**. Klappst du ihn auf, findest du die Knöpfe **Im Editor öffnen** und **Umbenennen**.
+Ganz unten rechts steht der aufklappbare Abschnitt **Für Entwickler**. Darin findest du unter anderem den Knopf **Umbenennen**.
 
-![Die Vorschauseite des Templates ZZA Standard hell 1.05": links die beiden Displays mit dem ICE nach Stuttgart Hbf, darunter die drei Knöpfe; rechts unten der aufgeklappte Abschnitt Für Entwickler mit den Knöpfen Im Editor öffnen und Umbenennen](einstieg-vorschau.png)
+![Die Vorschauseite des Templates ZZA Standard hell 1.05": links die beiden Displays mit dem ICE nach Stuttgart Hbf, darunter die Knöpfe Bearbeiten, PNG herunterladen, Source herunterladen und Für ZZA exportieren; rechts die Felder für Gleis, Zug 1 und Zug 2](einstieg-vorschau.png)
 
 > **Tipp:** Über **Vorschau** oberhalb des Bildes schaltest du zwischen **PNG/GIF** und **ZZA** um. **ZZA** zeigt das Bild so, wie es der Anzeiger selbst zeichnet. Mehr dazu unter [Exportieren und auf den Anzeiger bringen](exportieren.md).
 
@@ -116,14 +116,14 @@ Die App bringt genau ein Template mit: `zza-default-105-v1` mit dem Titel **ZZA 
 Die Templates von [gen.yuv.de](https://gen.yuv.de) kannst du in die App holen, um sie anzusehen oder als Vorlage für ein eigenes Template zu nehmen:
 
 1. Öffne [gen.yuv.de](https://gen.yuv.de) im Browser und klicke auf das Template, das du haben möchtest
-2. Klicke auf der Seite des Templates auf **Template-Source herunterladen**. Dein Browser lädt eine ZIP-Datei herunter, die so heißt wie das Template, zum Beispiel `sbb-105-v1.zip`
+2. Klicke auf der Seite des Templates auf **Source herunterladen**. Dein Browser lädt eine ZIP-Datei herunter, die so heißt wie das Template, zum Beispiel `sbb-105-v1.zip`
 3. Entpacke die Datei. Es entsteht ein Ordner mit demselben Namen, zum Beispiel `sbb-105-v1`
 4. Lege diesen Ordner in den Ordner `templates` neben der App
 5. Wechsle in der App zur **Galerie** (oben rechts). Das neue Template erscheint dort, ein Neustart der App ist nicht nötig
 
 > **Wichtig:** Die Datei `template.yaml` muss **direkt** im Ordner des Templates liegen, also `templates/sbb-105-v1/template.yaml`. Ist beim Entpacken ein Ordner im Ordner entstanden oder hat der Ordner einen anderen Namen bekommen, zum Beispiel `sbb-105-v1 (1)`, zeigt die Galerie das Template nicht an. Benenne den Ordner dann um oder verschiebe die Dateien eine Ebene höher.
 
-> **Hinweis:** **Template-Source herunterladen** liefert die Bausteine eines Templates zum Bearbeiten. Für den Anzeiger brauchst du dagegen das Paket aus **Für ZZA exportieren**, siehe [Exportieren und auf den Anzeiger bringen](exportieren.md).
+> **Hinweis:** **Source herunterladen** liefert die Bausteine eines Templates zum Bearbeiten. Für den Anzeiger brauchst du dagegen das Paket aus **Für ZZA exportieren**, siehe [Exportieren und auf den Anzeiger bringen](exportieren.md).
 
 ---
 
