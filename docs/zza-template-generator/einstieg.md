@@ -39,9 +39,11 @@ Die App gibt es unter [www.modellbahn-displays.de/downloads](https://www.modellb
 
 | Dein Computer | Datei |
 |---|---|
-| Mac mit Apple-Chip (M1, M2 und neuer) | `zza-macos-arm64.zip` |
-| Mac mit Intel-Prozessor | `zza-macos-intel.zip` |
-| Windows-PC | `zza-windows-x64.zip` |
+| Mac mit Apple-Chip (M1, M2 und neuer) | `zza-macos-arm64-…zip` |
+| Mac mit Intel-Prozessor | `zza-macos-intel-…zip` |
+| Windows-PC | `zza-windows-x64-…zip` |
+
+Am Ende des Dateinamens steht die Version, zum Beispiel `zza-windows-x64-v1.0.42-beta.zip`. Nimm die neueste.
 
 > **Tipp:** Welchen Chip dein Mac hat, siehst du im Apple-Menü oben links unter **Über diesen Mac**. Steht dort „Chip“ mit Apple M…, nimm die Datei mit `arm64`, steht dort „Prozessor“ mit Intel, die Datei mit `intel`.
 
