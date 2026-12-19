@@ -32,10 +32,10 @@ Beides erledigst du in einem Zug:
 1. Wähle eine Text-Ebene aus und öffne rechts die Auswahlliste **Schrift**
 2. Wähle den letzten Eintrag **+ Schrift hinzufügen …**. Rechts erscheinen die Einstellungen des Templates mit dem Abschnitt **Schriften**
 3. Klicke neben **Datei** auf **Hochladen …** und wähle die Schriftdatei auf deinem Computer aus. Liegt sie schon im Ordner des Templates, wählst du sie stattdessen in der Auswahlliste **Datei**
-4. Im Feld **Name** schlägt der Editor einen Namen vor, zum Beispiel `roboto_bold`. Du kannst ihn ändern: Buchstaben, Ziffern, `_` und `-`, vorn ein Buchstabe
+4. Im Feld **Name** schlägt der Editor einen Namen vor, zum Beispiel `roboto_bold`. Du kannst ihn ändern: Klickst du in das Feld, ist der Vorschlag markiert, und was du tippst, ersetzt ihn. Erlaubt sind Buchstaben, Ziffern, `_` und `-`, vorn ein Buchstabe
 5. Klicke auf **Hinzufügen**
 
-![Rechts die Einstellungen des Templates, unten der Abschnitt Schriften: die vorhandene Schrift roboto_bold, darunter das Formular mit der Auswahl Datei, dem Link Hochladen, dem Feld Name und den Knöpfen Hinzufügen und Abbrechen](texte-schrift-hinzufuegen.png){: style="max-width: 50%;" }
+![Rechts die Einstellungen des Templates, unten der Abschnitt Schriften: die vorhandenen Schriften bold und cond, darunter das Formular mit der Auswahl Datei, dem Link Hochladen, dem Feld Name und den Knöpfen Hinzufügen und Abbrechen](texte-schrift-hinzufuegen.png){: style="max-width: 50%;" }
 
 Danach steht die Schrift bei jeder Text-Ebene in der Auswahlliste **Schrift**. Denselben Abschnitt erreichst du auch über **Template** über der Liste der Ebenen. Dort heißt der Knopf **+ Schrift**.
 
@@ -55,15 +55,25 @@ In der Liste unter **Schriften** steht hinter jeder Schrift ein Papierkorb. Er l
 
 Wähle eine Text-Ebene aus. Rechts stehen ihre Eigenschaften:
 
-![Rechts die Eigenschaften eines Textes: Inhalt mit dem Platzhalter Zug 1 › Ziel und dem Ergebnis Sennhof-Kyburg, Schrift roboto_bold mit Größe 24, Farbe, Position X und Y, Ausrichtung, darunter die Abschnitte Textbox, Animation und Erweitert](texte-eigenschaften.png){: style="max-width: 50%;" }
+![Rechts die Eigenschaften eines Textes: Inhalt mit dem Platzhalter Zug 1 › Ziel und dem Ergebnis München Hbf, Schrift bold mit Größe 20, Farbe #1e1e1e, Farbe, Position X und Y, Ausrichtung, darunter die Abschnitte Textbox, Animation und Erweitert](texte-eigenschaften.png){: style="max-width: 50%;" }
 
 - **Inhalt**: der Text. Du kannst festen Text tippen und über **+ Platzhalter** Angaben des Zuges einsetzen. Darunter steht neben **ergibt**, was mit den Testdaten herauskommt. Mehr dazu unter [Platzhalter und Textumformungen](platzhalter.md)
 - **Schrift**: links die Schrift, rechts neben dem Zeichen **⌀** die Größe. Kommazahlen sind erlaubt, zum Beispiel `13.5`
-- **Farbe**: Klick auf das Farbfeld öffnet die Farbauswahl. Du kannst auch einen Farbwert wie `#FFCC00` eintippen. Unter der Auswahl stehen die Farben, die das Template schon benutzt
+- **Farbe**: Klick auf das Farbfeld öffnet die Farbauswahl. Du kannst auch einen Farbwert wie `FFCC00` eintippen und **Enter** drücken. Das Zeichen `#` davor ist erlaubt, aber nicht nötig. Unter der Auswahl stehen die Farben, die das Template schon benutzt
 - **Position**: **X** ist der Abstand von links, **Y** der Abstand von oben, in Bildpunkten
 - **Ausrichtung**: linksbündig, zentriert oder rechtsbündig
 
 Ohne Textbox gilt für die Ausrichtung: Bei **links** ist **X** der linke Rand des Textes, bei **zentriert** seine Mitte, bei **rechts** sein rechter Rand. Ein rechtsbündiger Text wächst also nach links, wenn er länger wird. Das ist praktisch für Uhrzeiten am rechten Rand.
+
+### Was ein neuer Text mitbringt
+
+Ein neuer Text (**+ Ebene**, **Text**) heißt zunächst „Text“ und bringt diese Einstellungen mit:
+
+- **Schrift**: die erste Schrift aus den Einstellungen des Templates, Größe `20`
+- **Farbe**: die Farbe des Textes, den du zuletzt ausgewählt oder geändert hast. Gab es noch keinen, wählt der Editor Schwarz, oder Weiß, wenn der Text auf einer dunklen Fläche landet
+- **Text sitzt**: **Grundlinie**, siehe [Die Textbox](#die-textbox)
+
+> **Tipp:** Weil ein neuer Text die Farbe des zuletzt gewählten übernimmt, ist er manchmal kaum zu sehen, zum Beispiel weiß auf der weißen Tafel. Stell dann einfach die Farbe ein. Oder wähle vorher einen Text in der passenden Farbe aus oder nimm **Duplizieren**.
 
 > **Hinweis:** Feste Texte dürfen nur Zeichen enthalten, die der Anzeiger kennt: Buchstaben mit Umlauten, Ziffern und die üblichen Satzzeichen. Typografische Anführungszeichen „ “, der lange Gedankenstrich – und das Euro-Zeichen € gehören **nicht** dazu. Nimm stattdessen `"` und `-`. Sonst lässt sich das Template nicht für den Anzeiger exportieren, siehe [Exportieren und auf den Anzeiger bringen](exportieren.md#nicht-zza-kompatibel).
 
@@ -80,9 +90,9 @@ Im Abschnitt **Textbox** gibst du dem Text einen festen Rahmen. Das brauchst du 
 
 Mit einer Box richtet **Ausrichtung** den Text innerhalb der Box aus. So steht ein Gleis zum Beispiel immer genau in der Mitte seines Feldes, ob es „6“ oder „12“ heißt.
 
-![Das Ziel Sennhof-Kyburg in einer Textbox von 120 × 60 Bildpunkten, umgebrochen in die Zeilen Sennhof- und Kyburg; der orangefarbene Rahmen zeigt die Box, rechts im Abschnitt Textbox die Größe B 120 und H 60 und Text sitzt mittig](texte-textbox.png)
+![Das Ziel München Hbf in einer Textbox von 100 × 50 Bildpunkten, umgebrochen in die Zeilen München und Hbf; der orangefarbene Rahmen zeigt die Box, rechts im Abschnitt Textbox die Größe B 100 und H 50 und Text sitzt mittig](texte-textbox.png)
 
-Der Umbruch geschieht zuerst an Leerzeichen, dann nach einem Bindestrich. So wird aus „Sennhof-Kyburg“ in einer schmalen Box „Sennhof-“ und „Kyburg“. Passt ein einzelnes Wort gar nicht in die Box, bricht der Editor es mitten im Wort um.
+Der Umbruch geschieht zuerst an Leerzeichen, dann nach einem Bindestrich. So wird aus „München Hbf“ in einer Box von 100 Bildpunkten „München“ und „Hbf“, und aus „Hamburg-Altona“ in einer schmalen Box „Hamburg-“ und „Altona“. Passt ein einzelnes Wort gar nicht in die Box, bricht der Editor es mitten im Wort um.
 
 ---
 
@@ -116,7 +126,7 @@ Der zweite Text rückt jetzt mit, wenn der erste länger oder kürzer wird. In d
 
 ### Elemente einpassen
 
-Für Listen wie die Via-Stationen „Othmarsingen - Mägenwil - Mellingen“: Schalte **Elemente einpassen** ein und trag bei **Trennen bei** das Zeichen ein, das die Stationen trennt, hier `-`. Der Text wird dort geteilt und in einer Zeile nebeneinander gesetzt, mit **Abstand** Bildpunkten dazwischen. Hast du unter **Umbruch bei** eine Breite eingetragen, fallen die Stationen weg, die nicht mehr hineinpassen, statt abgeschnitten zu werden.
+Für Listen wie die Via-Stationen „Würzburg Hbf - Nürnberg Hbf“: Schalte **Elemente einpassen** ein und trag bei **Trennen bei** das Zeichen ein, das die Stationen trennt, hier `-`. Der Text wird dort geteilt und in einer Zeile nebeneinander gesetzt, mit **Abstand** Bildpunkten dazwischen. Hast du unter **Umbruch bei** eine Breite eingetragen, fallen die Stationen weg, die nicht mehr hineinpassen, statt abgeschnitten zu werden.
 
 ---
 
@@ -124,6 +134,7 @@ Für Listen wie die Via-Stationen „Othmarsingen - Mägenwil - Mellingen“: Sc
 
 | Problem | Lösung |
 |---|---|
+| Ein neuer Text ist nicht zu sehen | Er hat die Farbe des zuletzt gewählten Textes übernommen, zum Beispiel Weiß auf weißem Grund. Stell rechts bei **Farbe** eine andere ein |
 | Die Schrift ist hochgeladen, steht aber nicht in der Liste **Schrift** | Hochladen allein genügt nicht. Wähle in der Liste **Schrift** den Eintrag **+ Schrift hinzufügen …**, wähle bei **Datei** deine Schriftdatei und klicke auf **Hinzufügen** |
 | **+ Ebene** → **Text** legt keinen Text an | Das Template hat noch keine Schrift. Füge rechts unter **Schriften** eine hinzu und versuch es noch einmal |
 | Der Papierkorb hinter einer Schrift ist grau | Eine Text-Ebene benutzt die Schrift noch. Stell dort zuerst eine andere Schrift ein |

@@ -26,12 +26,12 @@ Der Anzeiger schickt dem Template für jedes Gleis die Angaben von bis zu drei Z
 
 | Platzhalter | Bedeutung | Beispiel |
 |---|---|---|
-| **Zeit** | Abfahrtszeit | `15:54` |
-| **Ziel** | Ziel oder Herkunft | `Sennhof-Kyburg` |
-| **Nummer** | Zugnummer oder Linie | `IC23` |
-| **Via** | Unterwegshalte | `Othmarsingen - Mägenwil - Mellingen` |
-| **Verspätung** | Verspätung in Minuten | `10` |
-| **Hinweis** | Hinweistext | `Abweichende Wagenreihung` |
+| **Zeit** | Abfahrtszeit | `10:46` |
+| **Ziel** | Ziel oder Herkunft | `München Hbf` |
+| **Nummer** | Zugnummer oder Linie | `ICE 583` |
+| **Via** | Unterwegshalte | `Würzburg Hbf - Nürnberg Hbf` |
+| **Verspätung** | Verspätung in Minuten | `5` |
+| **Hinweis** | Hinweistext | `Ohne Bordrestaurant` |
 | **Reihung** | Wagenreihung, meist leer | |
 | **Gleis** | Gleisnummer, einmal je Gleis | `6` |
 
@@ -71,7 +71,7 @@ Ein **Filter** verändert den Wert eines Platzhalters, bevor er angezeigt wird. 
 2. Klicke auf **+ Filter** und wähle einen Filter aus der Liste
 3. Braucht der Filter eine Angabe, zum Beispiel welches Zeichen er entfernen soll, trägst du sie im Fenster ein
 
-![Das Fenster eines Platzhalters: oben Zug 1 › Ziel mit dem Link Feld ändern, darunter Wert Sennhof-Kyburg, der Filter 1 Großbuchstaben und ergibt SENNHOF-KYBURG, unten der Link + Filter](platzhalter-filter.png){: style="max-width: 50%;" }
+![Das Fenster eines Platzhalters: oben Zug 1 › Ziel mit dem Link Feld ändern, darunter Wert München Hbf, der Filter 1 Großbuchstaben und ergibt MÜNCHEN HBF, unten der Link + Filter](platzhalter-filter.png){: style="max-width: 50%;" }
 
 Das Fenster zeigt jeden Schritt: oben den **Wert**, wie er vom Anzeiger kommt, darunter die Filter mit einer Nummer und ganz unten bei **ergibt** das Ergebnis. Im Kästchen des Platzhalters steht danach ein Kurzwort des Filters, zum Beispiel **groß**.
 
@@ -87,8 +87,8 @@ Die Liste der Filter ist in vier Gruppen geteilt.
 
 | Filter | Wirkung | Beispiel |
 |---|---|---|
-| **Großbuchstaben** | Alles groß | `Sennhof` → `SENNHOF` |
-| **Kleinbuchstaben** | Alles klein | `IC23` → `ic23` |
+| **Großbuchstaben** | Alles groß | `München Hbf` → `MÜNCHEN HBF` |
+| **Kleinbuchstaben** | Alles klein | `ICE 583` → `ice 583` |
 | **Leerzeichen außen entfernen** | Entfernt Leerzeichen am Anfang und am Ende | `␣6␣` → `6` |
 | **Ersetzen** | Ersetzt einen Text überall durch einen anderen | `Hbf` → `Hauptbahnhof` |
 | **Text davor** | Nur der Teil vor einem Trennzeichen | `13:30` mit `:` → `13` |
@@ -129,7 +129,7 @@ Passt das Muster nicht, steht im Fenster „kein Treffer“ und der Platzhalter 
 
 **Die Zugnummer in Großbuchstaben:** Platzhalter **Zug 1 › Nummer**, Filter **Großbuchstaben**.
 
-**Verspätung als „+10“:** Platzhalter **Zug 1 › Verspätung**, Filter **voranstellen** mit `+`. Damit „+0“ nicht erscheint, wenn der Zug pünktlich ist, setzt du die Ebene in eine [Bedingung](bedingungen.md): **Zug 1 › Verspätung** **ist größer als** `0`.
+**Verspätung als „+5“:** Platzhalter **Zug 1 › Verspätung**, Filter **voranstellen** mit `+`. Damit „+0“ nicht erscheint, wenn der Zug pünktlich ist, setzt du die Ebene in eine [Bedingung](bedingungen.md): **Zug 1 › Verspätung** **ist größer als** `0`.
 
 **Hinweis ohne Sternchen:** Manche Hinweise beginnen mit `*`. Filter **Zeichen am Anfang entfernen** mit `*`.
 

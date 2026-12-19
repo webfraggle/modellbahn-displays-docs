@@ -27,7 +27,7 @@ Hier stehen die häufigsten Stolperstellen mit dem ZZA Template Generator auf ei
 | Der Mac sagt, die App könne nicht geöffnet werden | Starte sie beim ersten Mal mit der rechten Maustaste und **Öffnen**, siehe [Einstieg](einstieg.md#der-erste-start-am-mac) |
 | Windows zeigt „Der Computer wurde durch Windows geschützt“ | Klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen** |
 | Ein heruntergeladenes Template fehlt in der Galerie | Der Ordner muss direkt in `templates` liegen, so heißen wie das Template (nur Kleinbuchstaben, Ziffern und Bindestriche) und die Datei `template.yaml` direkt enthalten. Ordnernamen wie `sbb-105-v1 (1)` oder ein Ordner im Ordner werden übergangen |
-| Die Galerie zeigt statt **ZZA Standard hell 1.05"** nur ein **Neues Template** | Neben der App lag kein Ordner `templates` mit Templates. Lege den mitgelieferten Ordner `templates` direkt neben die App |
+| Die Galerie zeigt statt **ZZA Standard hell 1.05"** nur ein Template namens **default** | Neben der App lag kein Ordner `templates` mit Templates. Die App hat deshalb eine Kopie des Beispiels im Ordner `default` angelegt. Lege den mitgelieferten Ordner `templates` direkt neben die App |
 | Der Editor lässt sich nicht finden | Klicke in der Galerie auf das Template und klappe auf der Vorschauseite unten rechts **Für Entwickler** auf. Dort steht **Im Editor öffnen** |
 
 ---
@@ -38,7 +38,7 @@ Hier stehen die häufigsten Stolperstellen mit dem ZZA Template Generator auf ei
 |---|---|
 | Die Schrift ist hochgeladen, steht aber nicht in der Liste **Schrift** | Hochladen allein genügt nicht, die Schrift muss auch hinzugefügt werden. Wähle in der Liste **Schrift** den letzten Eintrag **+ Schrift hinzufügen …**, wähle bei **Datei** deine Schriftdatei und klicke auf **Hinzufügen**. Siehe [Texte und Schriften](texte-und-schriften.md#schriften-ins-template-holen) |
 | **+ Ebene** → **Text** legt keinen Text an | Das Template hat noch keine Schrift. Füge rechts unter **Schriften** eine hinzu und versuch es noch einmal |
-| Ein Text ist nicht zu sehen | Er liegt hinter einem Bild oder einer Fläche. Ziehe seine Zeile in der Liste weiter nach oben |
+| Ein Text ist nicht zu sehen | Er liegt hinter einem Bild oder einer Fläche. Ziehe seine Zeile in der Liste weiter nach oben. Oder er hat dieselbe Farbe wie der Untergrund: Ein neuer Text übernimmt die Farbe des zuletzt gewählten Textes. Stell rechts bei **Farbe** eine andere ein |
 | Ein Text ragt über sein Feld | Kleinere Schrift, **Stauchen**, eine Textbox für zwei Zeilen, Laufschrift oder ein Abdeck-Rechteck, siehe [Wenn ein Text zu lang ist](texte-und-schriften.md#wenn-ein-text-zu-lang-ist) |
 | **mittig** oder **unten** bei **Text sitzt** wirken nicht | Die Textbox braucht eine Höhe (**H**) |
 

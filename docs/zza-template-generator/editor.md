@@ -22,10 +22,21 @@ Diese Seite erklärt alle Bereiche des Editors und die Handgriffe, die überall 
 
 ## Den Editor öffnen
 
-- **Neues Template:** In der Galerie auf **+ Neues Template** klicken, einen Namen eingeben und **Anlegen** klicken. Der Editor öffnet sich sofort
+- **Neues Template:** In der Galerie auf **+ Neues Template** klicken, einen Namen eingeben, unter **Beginnen mit** wählen und **Anlegen** klicken. Der Editor öffnet sich sofort, siehe [Ein neues Template anlegen](#ein-neues-template-anlegen)
 - **Vorhandenes Template:** In der Galerie auf das Template klicken. Auf der Vorschauseite unten rechts den Abschnitt **Für Entwickler** aufklappen und **Im Editor öffnen** klicken
 
 Zurück zur Vorschauseite kommst du oben links über **← Vorschau**.
+
+---
+
+## Ein neues Template anlegen
+
+Im Fenster von **+ Neues Template** gibst du den Namen ein: Kleinbuchstaben, Ziffern und Bindestriche, höchstens 24 Zeichen. Unter dem Feld zählt die App mit. Darunter wählst du bei **Beginnen mit**, womit das Template anfängt:
+
+- **Beispiel** (vorausgewählt): eine Kopie des mitgelieferten Templates **ZZA Standard hell 1.05"** mit allen Ebenen, den beiden Roboto-Schriften und dem Warnzeichen. Als Titel steht der Name des neuen Templates darin. Das ist der schnellste Weg, wenn du ein fertiges Layout abwandeln möchtest
+- **Leer**: keine Ebenen und keine Schriften, nur Testdaten mit drei Zügen ab Fulda. Damit baust du von Grund auf, wie in [Dein erstes Template](erstes-template.md)
+
+![Das Fenster Name des neuen Templates mit dem Namen mein-anzeiger, darunter Beginnen mit und den Möglichkeiten Beispiel und Leer, jeweils mit einer kurzen Erklärung; Leer ist ausgewählt](erstes-template-neues-template.png){: style="max-width: 60%;" }
 
 ---
 
@@ -78,7 +89,7 @@ Dein Bild besteht aus Ebenen, die übereinanderliegen wie Folien. Jede Ebene ist
 
 ![Das geöffnete Menü von + Ebene mit den Einträgen Text, Bild, Rechteck, Bedingung, Wiederholung und Spiegeln / Kopieren, jeweils mit einer kurzen Erklärung](editor-plus-ebene.png){: style="max-width: 50%;" }
 
-Die neue Ebene landet in der Liste über der Ebene, die gerade ausgewählt ist. Ist eine Ebene in einer Bedingung ausgewählt, kommt die neue mit in dieselbe Bedingung.
+Die neue Ebene landet in der Liste über der Ebene, die gerade ausgewählt ist. Ist eine Ebene in einer Bedingung ausgewählt, kommt die neue mit in dieselbe Bedingung. Ist gar nichts ausgewählt (Klick auf die graue Fläche neben dem Bild), kommt sie ganz nach oben.
 
 ---
 
@@ -135,7 +146,7 @@ Klicke über der Liste auf **Template** oder auf die graue Fläche neben dem Bil
 
 ## Testdaten
 
-Die Leinwand zeichnet dein Template mit Beispielzügen. Diese stehen rechts im Reiter **Testdaten**. Dort kannst du sie ändern, um auszuprobieren, wie das Template mit anderen Zügen aussieht, zum Beispiel mit einem sehr langen Ziel oder ohne Hinweis. Wie das geht, zeigt [Dein erstes Template](erstes-template.md#mit-anderen-zugdaten-ausprobieren).
+Die Leinwand zeichnet dein Template mit Beispielzügen. Diese stehen rechts im Reiter **Testdaten**. Ein neues Template bringt sie mit: mit **Leer** drei Züge ab Fulda, mit **Beispiel** die Züge des mitgelieferten Templates. Dort kannst du sie ändern, um auszuprobieren, wie das Template mit anderen Zügen aussieht, zum Beispiel mit einem sehr langen Ziel oder ohne Hinweis. Wie das geht, zeigt [Dein erstes Template](erstes-template.md#ausprobieren).
 
 Die Testdaten sind in **JSON** geschrieben, einer Schreibweise für Daten: Jede Zeile hat einen Namen in Anführungszeichen, einen Doppelpunkt und den Wert. Ändere nur, was **zwischen** den Anführungszeichen des Wertes steht.
 

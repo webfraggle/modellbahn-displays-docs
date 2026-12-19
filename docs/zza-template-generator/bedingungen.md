@@ -49,7 +49,7 @@ Eine neue Bedingung hat zuerst die Regel „Zug 1 › Hinweis ist nicht leer“.
 
 Klicke in der Liste auf die Kopfzeile des Falls, also auf die Zeile mit **Wenn**. Rechts stehen dann die Regeln:
 
-![Rechts die Regeln eines Falls: Wenn alle Regeln zutreffen, die erste Regel Zug 1 › Nr beginnt mit IC mit dem Vermerk ist gerade IC23, darunter die zweite Regel Zug 1 › Hinweis ist nicht leer, dann + Regel, Trifft mit den Testdaten zu und darunter die Bedingung als Ausdruck](bedingungen-regel.png){: style="max-width: 50%;" }
+![Rechts die Regeln eines Falls: Wenn alle Regeln zutreffen, die erste Regel Zug 1 › Verspätung ist größer als 0 mit dem Vermerk ist gerade 5, darunter die zweite Regel Zug 1 › Hinweis ist nicht leer, dann + Regel, Trifft mit den Testdaten zu und darunter die Bedingung als Ausdruck](bedingungen-regel.png){: style="max-width: 50%;" }
 
 Eine Regel hat drei Teile:
 
@@ -74,7 +74,7 @@ Diese Vergleiche gibt es:
 
 ### Mehrere Regeln
 
-Mit **+ Regel** kommt eine weitere Regel dazu, zunächst wieder „Zug 1 › Hinweis ist nicht leer“. Oben stellst du ein, ob **alle** Regeln zutreffen müssen oder ob **mindestens eine** genügt. Beispiel: ein Logo nur, wenn die Zugnummer mit „IC“ beginnt **und** ein Hinweis da ist. Das **×** neben einer Regel entfernt sie.
+Mit **+ Regel** kommt eine weitere Regel dazu, zunächst wieder „Zug 1 › Hinweis ist nicht leer“. Oben stellst du ein, ob **alle** Regeln zutreffen müssen oder ob **mindestens eine** genügt. Beispiel: die Verspätung nur, wenn sie größer als 0 ist **und** ein Hinweis da ist. Das **×** neben einer Regel entfernt sie.
 
 ### Für Fortgeschrittene: die Bedingung als Ausdruck
 
@@ -91,7 +91,7 @@ Oft gibt es für einen Platz mehrere Möglichkeiten. Beispiel: ein ICE-Logo bei 
 3. Stell dessen Regel auf **Zug 1 › Nr** **beginnt mit** `IC` und zieh das IC-Logo hinein
 4. Klicke noch einmal mit der rechten Maustaste auf eine Kopfzeile und wähle **„Sonst“ hinzufügen**. Zieh den Text mit der Zugnummer in den Fall **Sonst**
 
-> **Wichtig:** Die Reihenfolge zählt. „ICE 591“ beginnt auch mit „IC“. Steht der IC-Fall oben, gewinnt er, und das ICE-Logo erscheint nie. Setze deshalb den genaueren Fall nach oben. Fälle verschiebst du mit **Fall nach oben** und **Fall nach unten** im Menü der rechten Maustaste.
+> **Wichtig:** Die Reihenfolge zählt. „ICE 583“ beginnt auch mit „IC“. Steht der IC-Fall oben, gewinnt er, und das ICE-Logo erscheint nie. Setze deshalb den genaueren Fall nach oben. Fälle verschiebst du mit **Fall nach oben** und **Fall nach unten** im Menü der rechten Maustaste.
 
 Im selben Menü stehen außerdem **Fall duplizieren**, **Fall löschen** (mit seinen Ebenen), **Bedingung auflösen** (die Ebenen bleiben, die Bedingung fällt weg), **Ganze Bedingung duplizieren** und **Ganze Bedingung löschen**. Ist eine Klammer ausgewählt, steht an ihrem Fuß zusätzlich der Link **+ Fall**.
 
@@ -103,7 +103,7 @@ Eine einzelne Ebene holst du mit der rechten Maustaste und **Aus Bedingung löse
 
 Wählst du einen Fall oder eine Ebene darin aus, der mit den Testdaten gerade nicht gezeichnet würde, zeigt die Leinwand ihn trotzdem, damit du ihn bearbeiten kannst. Über der Leinwand steht dann ein Hinweis mit dem Knopf **Echte Ansicht**. Ein Klick darauf oder **Esc** zeigt wieder, was die Testdaten wirklich ergeben.
 
-Zum Prüfen änderst du die [Testdaten](editor.md#testdaten), zum Beispiel die Zugnummer von `IC23` auf `ICE 591` oder `S1`. In der Liste siehst du sofort, welcher Fall den Haken trägt. Wie das Schritt für Schritt geht, zeigt [Dein erstes Template](erstes-template.md#mit-anderen-zugdaten-ausprobieren).
+Zum Prüfen änderst du die [Testdaten](editor.md#testdaten), zum Beispiel die Zugnummer von `ICE 583` auf `IC 2024` oder `RE 50`. In der Liste siehst du sofort, welcher Fall den Haken trägt. Wie das Schritt für Schritt geht, zeigt [Dein erstes Template](erstes-template.md#ausprobieren).
 
 ---
 
@@ -116,7 +116,7 @@ Manchmal soll sich nur eine Eigenschaft ändern, nicht die ganze Ebene. Beispiel
 3. Klicke auf die Bedingung und stell die Regel ein, hier **Zug 1 › Verspätung** **ist größer als** `0`
 4. Stell rechts neben dem Pfeil die Farbe Rot ein
 
-![Rechts bei Farbe die Liste je nach Bedingung: Wenn Zug 1 › Hinweis ist nicht leer, Pfeil und ein Farbfeld mit #FFFFFF, darunter Sonst mit #FFFFFF und der Link + Fall](bedingungen-gabel.png){: style="max-width: 50%;" }
+![Rechts bei Farbe die Liste je nach Bedingung: Wenn Zug 1 › Hinweis ist nicht leer, Pfeil und ein Farbfeld mit #1e1e1e, darunter Sonst mit #1e1e1e und der Link + Fall](bedingungen-gabel.png){: style="max-width: 50%;" }
 
 Mit **+ Fall** kommen weitere Fälle dazu, zum Beispiel Gelb ab 5 Minuten und Rot ab 15 Minuten. Auch hier gewinnt der erste Fall, der zutrifft. Ein zweiter Klick auf das Gabel-Symbol macht wieder einen festen Wert daraus. Der Wert unter **Sonst** bleibt dabei.
 
