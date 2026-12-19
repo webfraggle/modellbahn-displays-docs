@@ -1,20 +1,18 @@
 ---
-title: Eigene Templates bauen (Ebenen-Editor)
+title: Dein erstes Template
 layout: anleitung
-parent: Zugzielanzeiger
-nav_order: 8
+parent: ZZA Template Generator
+nav_order: 2
 ---
 
-# Eigene Templates bauen (Ebenen-Editor)
+# Dein erstes Template
 
-Mit dem Ebenen-Editor baust du dein eigenes Template für den Zugzielanzeiger, ganz ohne Programmieren. Du legst Bilder und Texte mit der Maus auf eine Vorschau und bestimmst, wann welches Teil erscheint. Ein Template ist ein Layout für die beiden Displays eines Gleises. Fertige Templates findest du unter [Templates – Anzeigen im Stil anderer Bahnen](templates.md). Diese Seite führt dich Schritt für Schritt durch ein erstes Template: ein Gleis-Schild, das Ziel des Zuges, ein Logo nur für IC-Züge und ein Hinweis mit Warnzeichen.
+Mit dem Editor des ZZA Template Generators baust du dein eigenes Template für den Zugzielanzeiger, ganz ohne Programmieren. Du legst Bilder und Texte mit der Maus auf eine Vorschau und bestimmst, wann welches Teil erscheint. Ein Template ist ein Layout für die beiden Displays eines Gleises. Fertige Templates findest du unter [Templates – Anzeigen im Stil anderer Bahnen](../zugzielanzeiger/templates.md). Diese Seite führt dich Schritt für Schritt durch ein erstes Template: ein Gleis-Schild, das Ziel des Zuges, ein Logo nur für IC-Züge und ein Hinweis mit Warnzeichen.
 
 ![Das fertige Beispiel: oben und unten je eine blaue Anzeige mit Gleis-Schild 6, rotem IC-Logo, dem Ziel Sennhof-Kyburg und darunter einem gelben Warnzeichen mit dem Hinweis Abweichende Wagenreihung](ebenen-editor-ergebnis.png){: style="max-width: 40%;" }
 
-> **Vorabversion:** Der Ebenen-Editor ist Teil der Desktop-App **Zugzielanzeiger Desktop** und noch nicht in einer veröffentlichten Version enthalten. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
 {: .warnung }
-
-{% comment %} OFFEN-38: Woher bekommen Anwender die Desktop-App (Download-Adresse, ab welcher Version mit Ebenen-Editor)? Bis das feststeht, fehlt hier ein Abschnitt „Die App herunterladen und starten“. {% endcomment %}
 
 ## Inhalt
 {: .no_toc .text-delta }
@@ -26,8 +24,8 @@ Mit dem Ebenen-Editor baust du dein eigenes Template für den Zugzielanzeiger, g
 
 ## Was du brauchst
 
-- einen Zugzielanzeiger mit **1,05"-Displays** und Firmware ab **3.3.x**. Mehr dazu unter [Templates – Anzeigen im Stil anderer Bahnen](templates.md)
-- die Desktop-App **Zugzielanzeiger Desktop** auf deinem Computer
+- einen Zugzielanzeiger mit **1,05"-Displays** und Firmware ab **3.3.x**. Mehr dazu unter [Templates – Anzeigen im Stil anderer Bahnen](../zugzielanzeiger/templates.md)
+- die App **ZZA Template Generator** auf deinem Computer. Wo es sie gibt und wie du sie startest, steht unter [Einstieg: die App herunterladen und starten](einstieg.md)
 - deine **Bilder** als PNG- oder JPG-Datei, zum Beispiel ein Logo
 - eine **Schriftdatei** mit der Endung `.ttf` oder `.otf`. Ohne Schrift kann der Editor keinen Text zeichnen
 
@@ -41,12 +39,12 @@ Mit dem Ebenen-Editor baust du dein eigenes Template für den Zugzielanzeiger, g
 
 1. Starte die App. Sie zeigt die Galerie mit allen vorhandenen Templates
 2. Klicke oben rechts auf **+ Neues Template**
-3. Gib einen Namen ein, zum Beispiel `mein-anzeiger`. Erlaubt sind Kleinbuchstaben, Ziffern und Bindestriche, höchstens 24 Zeichen. Unter diesem Namen erscheint das Template später auf dem Anzeiger
+3. Gib einen Namen ein, zum Beispiel `mein-anzeiger`. Erlaubt sind Kleinbuchstaben, Ziffern und Bindestriche, höchstens 24 Zeichen. Unter dem Feld zählt die App mit. Unter diesem Namen erscheint das Template später auf dem Anzeiger
 4. Klicke auf **Anlegen**
 
 ![Die Galerie mit dem Fenster Name des neuen Templates: im Eingabefeld steht mein-anzeiger, darunter die Knöpfe Anlegen und Abbrechen](ebenen-editor-neues-template.png){: style="max-width: 80%;" }
 
-Der Editor öffnet sich mit einem Grundgerüst: ein blauer Hintergrund und links ein weißes Feld für das Gleis.
+Der Editor öffnet sich mit einem Grundgerüst: ein blauer Hintergrund und links ein weißes Feld für das Gleis. Den Ordner `mein-anzeiger` dafür legt die App im Ordner `templates` an.
 
 ---
 
@@ -60,7 +58,7 @@ Der Editor hat drei Bereiche:
 - **In der Mitte** liegt die **Leinwand**. Sie zeigt dein Bild so, wie es später auf dem Anzeiger aussieht. Mit **1×** bis **4×** darüber stellst du die Vergrößerung ein
 - **Rechts** stehen die **Eigenschaften** der Ebene, die du gerade ausgewählt hast, zum Beispiel Größe und Farbe. Ist keine Ebene ausgewählt, stehen dort die Einstellungen des ganzen Templates, wie im Bild
 
-Den Schalter **YAML** und den Reiter **Dateien** brauchst du für diese Anleitung nicht.
+Den Schalter **YAML** und den Reiter **Dateien** brauchst du für diese Anleitung nicht. Was es damit auf sich hat, steht unter [Der Editor im Detail](editor.md).
 
 Du baust nur die **obere Hälfte**. Die untere Hälfte ist das zweite Display. Der Editor kopiert alles von oben dorthin und setzt das Gleis-Feld dabei auf die andere Seite. Das erledigen die beiden obersten Ebenen in der Liste. Lass sie so, wie sie sind.
 
@@ -71,7 +69,7 @@ Du baust nur die **obere Hälfte**. Die untere Hälfte ist das zweite Display. D
 ## Ein Bild einfügen
 
 1. Klicke links auf **+ Ebene** und dann auf **Bild**
-2. Es öffnet sich das kleine Fenster **Bild wählen**. Klicke darin auf **Hochladen …** und wähle dein Bild aus, im Beispiel ein blaues Schild für die Gleisnummer. Bilder, die du schon hochgeladen hast, stehen dort später zur Auswahl
+2. Es öffnet sich das kleine Fenster **Bild wählen**. Klicke darin auf **Hochladen …** und wähle dein Bild aus, im Beispiel ein blaues Schild für die Gleisnummer. Bilder, die du schon hochgeladen hast, stehen dort später zur Auswahl. Die App legt eine Kopie des Bildes im Ordner des Templates ab
 3. Das Bild erscheint oben links auf der Leinwand und steht als neue Ebene in der Liste
 4. Ziehe das Bild mit gedrückter Maustaste an seinen Platz, hier in das weiße Gleis-Feld
 
@@ -85,14 +83,16 @@ Du baust nur die **obere Hälfte**. Die untere Hälfte ist das zweite Display. D
 
 ### Zuerst eine Schrift hinzufügen
 
-Beim ersten Text fehlt dem neuen Template noch die Schrift. Klickst du auf **+ Ebene** und dann auf **Text**, zeigt der Editor deshalb rechts den Abschnitt **Schriften**:
+Beim ersten Text fehlt dem neuen Template noch die Schrift. Klickst du auf **+ Ebene** und dann auf **Text**, legt der Editor deshalb noch keinen Text an. Er meldet unten „Ein Text braucht eine Schrift“ und zeigt rechts den Abschnitt **Schriften**:
 
-1. Klicke auf **Hochladen …** und wähle deine Schriftdatei aus
+1. Klicke neben **Datei** auf **Hochladen …** und wähle deine Schriftdatei aus. Danach steht sie im Feld **Datei**, und im Feld **Name** schlägt der Editor einen kurzen Namen vor, hier `roboto_bold`
 2. Klicke auf **Hinzufügen**
 
-![Der Editor weist darauf hin, dass ein Text eine Schrift braucht; rechts der Abschnitt Schriften mit dem Feld Datei, dem Link Hochladen und dem Knopf Hinzufügen](ebenen-editor-schrift.png)
+![Der Editor meldet unten, dass ein Text eine Schrift braucht; rechts der Abschnitt Schriften mit dem Feld Datei, dem Link Hochladen, dem Feld Name und dem Knopf Hinzufügen](ebenen-editor-schrift.png)
 
-Das brauchst du nur einmal. Die Schrift steht danach für alle Texte dieses Templates bereit.
+Das brauchst du nur einmal. Die Schrift steht danach unter ihrem Namen für alle Texte dieses Templates bereit.
+
+> **Tipp:** Eine weitere Schrift fügst du später genauso hinzu: Wähle bei einem Text in der Auswahlliste **Schrift** den letzten Eintrag **+ Schrift hinzufügen …**. Mehr dazu unter [Texte und Schriften](texte-und-schriften.md).
 
 ### Den Text anlegen
 
@@ -104,7 +104,7 @@ Ein **Platzhalter** steht für eine Angabe deines Zuges. Auf dem Anzeiger setzt 
 
 ![Die geöffnete Liste der Platzhalter mit den Reitern Zug 1, Zug 2 und Zug 3 und den Einträgen Zeit, Ziel, Nummer, Via, Verspätung, Hinweis und Reihung, daneben jeweils der Beispielwert](ebenen-editor-platzhalter.png)
 
-Du kannst im Feld **Inhalt** auch festen Text eintippen oder beides mischen.
+Du kannst im Feld **Inhalt** auch festen Text eintippen oder beides mischen. Alles über Platzhalter steht unter [Platzhalter und Textumformungen](platzhalter.md).
 
 ### Platz, Größe und Farbe
 
@@ -147,7 +147,7 @@ Das IC-Logo soll nur erscheinen, wenn die Zugnummer mit „IC“ beginnt.
 
 ![Rechts die Regel der Bedingung: Feld Zug 1 Nr, Vergleich beginnt mit, Wert IC, darunter in Grün Trifft mit den Testdaten zu; in der Liste links umschließt die Klammer Wenn Zug 1 Nr beginnt mit IC die Ebene ic.png](ebenen-editor-bedingung.png)
 
-Unter der Regel steht **Trifft mit den Testdaten zu**, denn der Beispielzug hat die Nummer IC23. Das Logo bleibt also sichtbar.
+Unter der Regel steht **Trifft mit den Testdaten zu**, denn der Beispielzug hat die Nummer IC23. Das Logo bleibt also sichtbar. Weitere Möglichkeiten stehen unter [Bedingungen](bedingungen.md).
 
 ---
 
@@ -189,9 +189,9 @@ Probiere es aus wie oben: Lösche in den **Testdaten** in der Zeile `"hinweis"` 
 
 ## Speichern und auf den Anzeiger bringen
 
-Klicke oben rechts auf **Speichern**. Ein Punkt am Knopf zeigt, dass es ungespeicherte Änderungen gibt.
+Klicke oben rechts auf **Speichern**. Ein Punkt am Knopf zeigt, dass es ungespeicherte Änderungen gibt. Nach dem Speichern verschwindet er, und neben dem Knopf steht kurz **Gespeichert ✓**.
 
-Für den Anzeiger klickst du danach auf **Für ZZA exportieren**. Die App fragt, wo sie die Datei speichern soll. Wähle einen Ordner, zum Beispiel **Downloads**, und merke dir, wo die Datei liegt. Sie heißt im Beispiel `mein-anzeiger-zza.zip`. Wie du sie auf den Controller spielst und einem Gleis zuweist, steht unter [Templates – Anzeigen im Stil anderer Bahnen](templates.md#das-template-auf-den-anzeiger-spielen).
+Für den Anzeiger klickst du danach auf **Für ZZA exportieren**. Die App fragt, wo sie die Datei speichern soll. Wähle einen Ordner, zum Beispiel **Downloads**, und merke dir, wo die Datei liegt. Sie heißt im Beispiel `mein-anzeiger-zza.zip`. Wie du sie auf den Controller spielst und einem Gleis zuweist, steht unter [Templates – Anzeigen im Stil anderer Bahnen](../zugzielanzeiger/templates.md#das-template-auf-den-anzeiger-spielen). Mehr zum Export steht unter [Exportieren und auf den Anzeiger bringen](exportieren.md).
 
 > **Hinweis:** Exportiert wird der **gespeicherte** Stand. Speichere also zuerst.
 
@@ -206,9 +206,10 @@ Für den Anzeiger klickst du danach auf **Für ZZA exportieren**. Die App fragt,
 | Problem | Lösung |
 |---|---|
 | **+ Ebene** → **Text** legt keinen Text an | Dem Template fehlt noch eine Schrift. Füge rechts unter **Schriften** eine Schriftdatei hinzu und klicke dann noch einmal auf **+ Ebene** und **Text** |
+| Die Schrift ist hochgeladen, steht aber nicht in der Liste **Schrift** | Hochladen allein genügt nicht, die Schrift muss auch hinzugefügt werden. Wähle in der Liste **Schrift** den Eintrag **+ Schrift hinzufügen …**, wähle bei **Datei** deine Schriftdatei und klicke auf **Hinzufügen** |
 | Ein Text ist nicht zu sehen | Er liegt hinter einem Bild oder einer Fläche. Ziehe seine Zeile in der Liste weiter nach oben |
 | Ein Text ragt über den Rand | Stelle rechts in der Zeile **Schrift** eine kleinere Größe ein |
 | Die untere Hälfte lässt sich nicht bearbeiten | Sie ist eine Kopie der oberen Hälfte. Ändere die Ebenen oben, die untere Hälfte folgt von selbst |
 | Das Logo bleibt sichtbar, obwohl die Bedingung nicht zutrifft | Die Klammer oder eine Ebene darin ist noch ausgewählt. Klicke auf **Echte Ansicht** über der Leinwand oder neben die Leinwand |
-| Unter den **Testdaten** steht „Das JSON ist gerade nicht lesbar“ und die Leinwand zeigt keine Zugdaten mehr | JSON heißt die Schreibweise der Testdaten. Vermutlich fehlt ein Anführungszeichen oder ein Komma. Nimm die Änderung mit **Strg+Z** (am Mac **⌘Z**) zurück. Hilft das nicht, klicke oben links auf **← Vorschau** und dort auf **Im Editor öffnen** |
+| Unter den **Testdaten** steht „Das JSON ist gerade nicht lesbar“ und die Leinwand zeigt keine Zugdaten mehr | JSON heißt die Schreibweise der Testdaten. Vermutlich fehlt ein Anführungszeichen oder ein Komma. Nimm die Änderung mit **Strg+Z** (am Mac **⌘Z**) zurück. Hilft das nicht, klicke oben links auf **← Vorschau**, klappe dort unten rechts **Für Entwickler** auf und klicke auf **Im Editor öffnen** |
 | Eine Ebene ist verrutscht oder gelöscht | **Strg+Z** (am Mac **⌘Z**) nimmt den letzten Schritt zurück |
