@@ -82,11 +82,11 @@ Nach dem Start öffnet sich das Fenster **ZZA Template Generator** mit der **Gal
 
 ![Die Galerie der App: oben links der Schriftzug ZZA Template Generator, rechts die Knöpfe Galerie und + Neues Template, darunter zwei Kacheln mit Vorschaubild, Titel und Beschreibung: SBB 1.05" und ZZA Standard hell 1.05"](einstieg-galerie.png)
 
-Ein Klick auf eine Kachel öffnet die **Vorschauseite** des Templates. Rechts kannst du Abfahrt, Ziel und Hinweis eintragen und siehst links sofort, wie das Template damit aussieht. Unter der Vorschau stehen die Knöpfe **Bearbeiten**, **PNG herunterladen**, **Source herunterladen** und **Für ZZA exportieren**. **Bearbeiten** öffnet das Template im Editor.
+Ein Klick auf eine Kachel öffnet die **Vorschauseite** des Templates. Rechts kannst du Abfahrt, Ziel und Hinweis eintragen und siehst links sofort, wie das Template damit aussieht. Unter der Vorschau stehen die Knöpfe **PNG herunterladen**, **Source herunterladen**, **Für ZZA exportieren** und **Bearbeiten**. **Bearbeiten** öffnet das Template im Editor.
 
 Ganz unten rechts steht der aufklappbare Abschnitt **Für Entwickler**. Darin findest du unter anderem den Knopf **Umbenennen**.
 
-![Die Vorschauseite des Templates ZZA Standard hell 1.05": links die beiden Displays mit dem ICE nach Stuttgart Hbf, darunter die Knöpfe Bearbeiten, PNG herunterladen, Source herunterladen und Für ZZA exportieren; rechts die Felder für Gleis, Zug 1 und Zug 2](einstieg-vorschau.png)
+![Die Vorschauseite des Templates ZZA Standard hell 1.05": links die beiden Displays mit dem ICE nach Stuttgart Hbf, darunter die Knöpfe PNG herunterladen, Source herunterladen, Für ZZA exportieren und Bearbeiten; rechts die Felder für Gleis, Zug 1 und Zug 2](einstieg-vorschau.png)
 
 > **Tipp:** Über **Vorschau** oberhalb des Bildes schaltest du zwischen **PNG/GIF** und **ZZA** um. **ZZA** zeigt das Bild so, wie es der Anzeiger selbst zeichnet. Mehr dazu unter [Exportieren und auf den Anzeiger bringen](exportieren.md).
 
