@@ -2,7 +2,7 @@
 title: Über die Modellbahnzentrale steuern (DCC)
 layout: anleitung
 parent: Zugzielanzeiger
-nav_order: 8
+nav_order: 9
 ---
 
 # Über die Modellbahnzentrale steuern (DCC)

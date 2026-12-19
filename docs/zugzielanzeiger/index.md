@@ -28,4 +28,6 @@ Am besten der Reihe nach von oben nach unten:
 
 > **Gilt für:** Diese Anleitung beschreibt die Zugzielanzeiger mit **1,05"-Displays** ab Firmware 3.x — die Ausführung für einen Außenbahnsteig ebenso wie die für einen Mittelbahnsteig. Für die älteren Anzeiger mit 0,96"-Displays gelten weiterhin die Anleitungen auf [modellbahn-displays.de](https://www.modellbahn-displays.de/anleitungen/).
 
+> **Eigene Templates bauen:** Mit dem ZZA Template Generator klickst du dir ein eigenes Layout zusammen. Er hat einen eigenen Bereich: [ZZA Template Generator](../zza-template-generator/) (Vorabversion).
+
 > **Neu hier?** Die Schritte, die bei allen Displays gleich sind — WLAN einrichten, Flachbandkabel anschließen, Displays montieren und den Controller aktualisieren — stehen gesammelt unter [Allgemein](../allgemein/).

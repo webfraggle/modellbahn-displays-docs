@@ -45,6 +45,8 @@ Die Angaben, die du rechts in die Felder eingetragen hast, wandern nicht mit in 
 
 Die beiden anderen Knöpfe brauchst du hier nicht: **PNG herunterladen** speichert nur das Vorschaubild, **Template-Source herunterladen** liefert die Bausteine des Templates für alle, die es verändern möchten. Beide Dateien lassen sich nicht als Template installieren.
 
+> **Tipp:** Ein eigenes Template baust du mit dem **ZZA Template Generator**. Wie das geht, steht im Bereich [ZZA Template Generator](../zza-template-generator/).
+
 ## Das Template auf den Anzeiger spielen
 
 1. Öffne die Weboberfläche deines Zugzielanzeigers

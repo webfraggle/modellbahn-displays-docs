@@ -2,7 +2,7 @@
 title: Fernsteuerung über MQTT
 layout: anleitung
 parent: Zugzielanzeiger
-nav_order: 10
+nav_order: 11
 ---
 
 # Fernsteuerung über MQTT
