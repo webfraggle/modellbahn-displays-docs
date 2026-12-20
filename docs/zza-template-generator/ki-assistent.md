@@ -188,11 +188,13 @@ In der ChatGPT-App heißen solche Verbindungen **MCPs** und stehen bei den **Plu
 
 ![Das Formular des MCP-Servers zza in der ChatGPT-App: bei Befehl zum Starten steht der Pfad zur zza.exe im entpackten Download-Ordner, bei Argumente steht mcp, die Felder Umgebungsvariablen, Durchreichen von Umgebungsvariablen und Arbeitsverzeichnis sind leer, unten rechts der Knopf Speichern](ki-chatgpt-mcp-server.png)
 
-Auf der Seite **Plugins** steht der Server danach in der Liste, die Zahl hinter **MCPs** ist um eins gestiegen. Klicke oben links auf **Zurück zur App** und starte einen **Neuen Chat**.
+Auf der Seite **Plugins** steht der Server danach in der Liste, die Zahl hinter **MCPs** ist um eins gestiegen. Klicke oben links auf **Zurück zur App**. Schalte oben links auf den Bereich **Codex** um und starte dort einen **Neuen Chat**.
+
+> **Hinweis:** Codex ist ein Teil der ChatGPT-App, gedacht für Arbeiten, bei denen ChatGPT Programme auf deinem Computer benutzt. Im normalen Chat-Bereich stehen die Werkzeuge des ZZA Template Generators nach Berichten anderer Nutzer nicht zuverlässig zur Verfügung. Bleib deshalb für Templates im Bereich **Codex**.
 
 > **Tipp:** Ob die Verbindung steht, siehst du am schnellsten mit der Frage „Welche Templates liegen in meinem ZZA Template Generator?“. Zählt ChatGPT die Templates aus deinem Ordner `templates` auf, kann es losgehen.
 
-{% comment %} OFFEN-50: (1) Wie öffnet man die Einstellungen der ChatGPT-App (Menü, Tastenkürzel)? (2) Wie sieht das Formular beim ersten Anlegen aus: Feld für den Namen, Auswahl der Server-Art (STDIO)? Der Screenshot zeigt nur das Formular zum Ändern („Zza MCP aktualisieren“). (3) Am Mac prüfen. (4) Lassen sich die Werte am Anzeiger so eingeben (negative Verspätung -6 für die Weltzeituhr)? (5) Fragt ChatGPT vor dem Benutzen der Werkzeuge nach einer Erlaubnis (Feld „Für mich genehmigen“ im Eingabefeld)? (6) Die Beispiel-Chats liefen im Bereich „Codex“ (Auswahl oben links in der App). Funktioniert es auch im normalen Chat, oder muss man dafür auf Codex umschalten? {% endcomment %}
+{% comment %} OFFEN-50: (1) Wie öffnet man die Einstellungen der ChatGPT-App (Menü, Tastenkürzel)? (2) Wie sieht das Formular beim ersten Anlegen aus: Feld für den Namen, Auswahl der Server-Art (STDIO)? Der Screenshot zeigt nur das Formular zum Ändern („Zza MCP aktualisieren“). (3) Am Mac prüfen. (4) Lassen sich die Werte am Anzeiger so eingeben (negative Verspätung -6 für die Weltzeituhr)? (5) Fragt ChatGPT vor dem Benutzen der Werkzeuge nach einer Erlaubnis (Feld „Für mich genehmigen“ im Eingabefeld)? (6) Die Beispiel-Chats liefen im Bereich „Codex“ (oben links in der App, seit Juli 2026 Teil der ChatGPT-App). Wie genau schaltet man um (Beschriftung)? Funktioniert es auch im normalen Chat (bekanntes Problem: github.com/openai/codex/issues/38162)? {% endcomment %}
 
 ---
 
@@ -211,7 +213,7 @@ Ist dir etwas nicht recht, sag es einfach: „Die Uhr ist zu klein“, „nimm e
 
 ### Beispiel: zwei Designs mit ChatGPT
 
-So sah ein echter Chat mit der ChatGPT-App unter Windows aus. Die Sätze sind so eingetippt, wie man eben tippt, nur die Rechtschreibung ist geglättet. Die Antworten von ChatGPT sind leicht gekürzt.
+So sah ein echter Chat mit der ChatGPT-App unter Windows aus, im Bereich **Codex**. Die Sätze sind so eingetippt, wie man eben tippt, nur die Rechtschreibung ist geglättet. Die Antworten von ChatGPT sind leicht gekürzt.
 
 **Ein schlichtes Design mit drei Zügen**
 
@@ -279,7 +281,7 @@ Die KI kann Schriften verwenden, die schon in einem deiner Templates stecken. Ei
 |---|---|
 | **zza** erscheint in Claude nicht | Beende Claude vollständig und starte es neu. Prüfe in `claude_desktop_config.json` den Pfad, die Anführungszeichen (gerade `"`, keine geschwungenen) und die Kommas. Unter Windows braucht der Pfad doppelte `\\` |
 | Claude meldet, dass der Server **zza** nicht starten konnte | Am Mac: Hebe die Sperre für heruntergeladene Programme auf, siehe [Schritt 2](#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Prüfe, ob der Pfad am Mac auf `/Contents/MacOS/zza` endet. Genauere Hinweise stehen in der Protokolldatei: am Mac `~/Library/Logs/Claude/mcp-server-zza.log`, unter Windows `%APPDATA%\Claude\logs\mcp-server-zza.log` |
-| ChatGPT weiß nichts vom ZZA Template Generator | Prüfe in den Einstellungen unter **Plugins**, ob **zza** in der Liste steht und eingeschaltet ist. Öffne den Eintrag und prüfe **Befehl zum Starten** (ohne Anführungszeichen) und **Argumente** (`mcp`). Starte danach einen **Neuen Chat** |
+| ChatGPT weiß nichts vom ZZA Template Generator | Schalte oben links auf den Bereich **Codex** um. Prüfe in den Einstellungen unter **Plugins**, ob **zza** in der Liste steht und eingeschaltet ist. Öffne den Eintrag und prüfe **Befehl zum Starten** (ohne Anführungszeichen) und **Argumente** (`mcp`). Starte danach einen **Neuen Chat** |
 | Du hast es mit ChatGPT im Browser versucht | Dort geht es nicht. Nimm die **ChatGPT-App** für den Computer |
 | Die KI hat ein Template gebaut, die App zeigt es nicht | Die KI arbeitet im Ordner `templates` direkt neben der App. Prüfe, ob die App, die du startest, und der eingetragene Pfad zur selben App gehören. Wechsle in der App zur **Galerie** |
 | Die KI kann ein Foto nicht öffnen | Nenne den Pfad ohne Anführungszeichen und prüfe ihn auf Tippfehler |
