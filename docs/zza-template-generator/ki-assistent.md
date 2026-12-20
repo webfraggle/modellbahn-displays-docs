@@ -74,9 +74,8 @@ Das Ergebnis sieht so aus, nur mit deinem Benutzernamen und Ordner:
 ### Unter Windows
 
 1. Öffne im Explorer den Ordner, in dem `zza.exe` liegt
-2. Halte die **Umschalttaste** gedrückt und klicke mit der rechten Maustaste auf `zza.exe`
-3. Wähle **Als Pfad kopieren**
-4. Füge den Pfad in ein leeres Dokument im **Editor** (Notepad) ein
+2. Klicke mit der rechten Maustaste auf `zza.exe` und wähle **Als Pfad kopieren**
+3. Öffne den **Editor** (Notepad) mit einem leeren Dokument und füge den Pfad dort ein
 
 Das Ergebnis sieht so aus:
 
@@ -84,13 +83,25 @@ Das Ergebnis sieht so aus:
 "C:\Users\deinname\Documents\zza\zza.exe"
 ```
 
-Für ChatGPT nimmst du ihn ohne die Anführungszeichen. Für Claude brauchst du ihn in einer etwas anderen Schreibweise: ohne die Anführungszeichen und mit **doppelten** umgekehrten Schrägstrichen:
+Windows setzt den Pfad dabei in Anführungszeichen. **Lösche diese beiden Anführungszeichen**, am Anfang und am Ende. Für ChatGPT ist der Pfad damit fertig:
+
+```
+C:\Users\deinname\Documents\zza\zza.exe
+```
+
+Für Claude brauchst du ihn zusätzlich mit **doppelten** umgekehrten Schrägstrichen. Das erledigt der Editor für dich:
+
+1. Drücke **Strg + H**. Es öffnet sich das Fenster zum Suchen und Ersetzen
+2. Trage bei **Suchen** einen umgekehrten Schrägstrich `\` ein und bei **Ersetzen** zwei: `\\`
+3. Klicke auf **Alle ersetzen**
+
+Jetzt sieht der Pfad so aus:
 
 ```
 C:\\Users\\deinname\\Documents\\zza\\zza.exe
 ```
 
-> **Hinweis:** Die doppelten Schrägstriche sind kein Tippfehler. In der Einstellungsdatei von Claude bedeutet ein einzelner `\` etwas anderes; erst `\\` steht für einen normalen Schrägstrich im Pfad.
+> **Hinweis:** Die doppelten Schrägstriche sind kein Tippfehler. In der Einstellungsdatei von Claude bedeutet ein einzelner `\` etwas anderes; erst `\\` steht dort für einen Schrägstrich im Pfad. Mach das Ersetzen nur in diesem leeren Dokument, nicht später in der Einstellungsdatei von Claude.
 
 ---
 
@@ -114,38 +125,63 @@ Das musst du nach jedem Herunterladen einer neuen Version wiederholen.
 
 ## Einrichten in Claude
 
+Claude bekommt den ZZA Template Generator über eine Einstellungsdatei namens `claude_desktop_config.json`. In ihr steht schon einiges, was Claude selbst hineingeschrieben hat. Du fügst am Ende einen Abschnitt hinzu.
+
 ### Die Einstellungsdatei öffnen
 
-1. Öffne **Claude Desktop**
-2. Öffne die **Einstellungen** (am Mac im Menü **Claude**, unter Windows über das Menü oben links)
-3. Wähle links **Entwickler**
-4. Klicke auf **Konfiguration bearbeiten**
+1. Öffne **Claude** und klicke unten links auf deinen Namen, dann auf **Einstellungen**
+2. Wähle links ganz unten **Desktop-App**
+3. Scrolle rechts ganz nach unten bis **Erweiterungen** und klicke dort auf **Verwalten**
 
-Es öffnet sich ein Ordner mit der Datei `claude_desktop_config.json`. Öffne sie mit **TextEdit** (Mac) oder dem **Editor** (Windows).
+![Die Einstellungen von Claude: links ist Desktop-App ausgewählt, rechts ganz unten der Eintrag Erweiterungen mit dem Knopf Verwalten](ki-claude-einstellungen.png)
 
-{% comment %} OFFEN-48: Beschriftungen in Claude Desktop mit deutscher Oberfläche prüfen (Einstellungen → Entwickler → Konfiguration bearbeiten; englisch: Settings → Developer → Edit Config). {% endcomment %}
+4. Klicke unter **Lokale MCP-Server** auf **Konfiguration bearbeiten**
+
+![Die Seite Erweiterungen: oben Keine Erweiterungen installiert, darunter der Abschnitt Lokale MCP-Server mit Keine Server hinzugefügt und dem Knopf Konfiguration bearbeiten](ki-claude-erweiterungen.png)
+
+Es öffnet sich ein Ordner, in dem die Datei `claude_desktop_config.json` schon ausgewählt ist.
+
+5. **Windows:** Klicke mit der rechten Maustaste auf die Datei und wähle **Im Editor bearbeiten**. **Mac:** Klicke mit der rechten Maustaste auf die Datei und wähle **Öffnen mit** → **TextEdit**
+
+![Der Explorer mit dem Ordner von Claude, die Datei claude_desktop_config.json ist ausgewählt, im Kontextmenü der Eintrag Im Editor bearbeiten](ki-claude-config-datei.png)
+
+{% comment %} OFFEN-48: Am Mac prüfen: gleicher Weg (Name unten links → Einstellungen → Desktop-App → Erweiterungen → Verwalten → Konfiguration bearbeiten)? Öffnet sich dort der Finder mit der Datei? {% endcomment %}
 
 ### Den ZZA Template Generator eintragen
 
-Ist die Datei leer oder steht darin nur `{}`, ersetze den ganzen Inhalt durch den folgenden Text. Setze an der Stelle von `PFAD` deinen Pfad aus Schritt 1 ein, die Anführungszeichen drumherum bleiben stehen.
+Die Datei ist in **JSON** geschrieben, einer Schreibweise für Einstellungen. Ein paar Regeln musst du dafür kennen:
 
-**Am Mac:**
+- Jeder Eintrag hat einen Namen und einen Wert, zum Beispiel `"sidebarMode": "epitaxy"`
+- Einträge stehen in geschweiften Klammern `{ }` und sind durch **Kommas** getrennt. Hinter dem **letzten** Eintrag in einer Klammer steht **kein** Komma
+- Die Datei beginnt mit `{` und endet mit `}`. Alles dazwischen gehört zu dieser äußersten Klammer
+
+Du fügst deinen Abschnitt als letzten Eintrag in diese äußerste Klammer ein:
+
+1. Geh ganz ans Ende der Datei. Die letzte Zeile ist eine einzelne `}`
+2. Schau dir die Zeile **darüber** an. Das ist der bisher letzte Eintrag, zum Beispiel `"coworkUserFilesPath": "C:\\Users\\deinname\\Claude"` oder nur eine schließende `}`
+3. Setze ans Ende dieser Zeile ein **Komma**
+4. Drücke die **Eingabetaste** und füge in die neue Zeile diesen Abschnitt ein:
+
+   ```json
+   "mcpServers": {
+     "zza": {
+       "command": "PFAD",
+       "args": ["mcp"]
+     }
+   }
+   ```
+
+5. Ersetze `PFAD` durch deinen Pfad aus [Schritt 1](#schritt-1-den-pfad-zur-app-kopieren). Die Anführungszeichen um `PFAD` bleiben stehen
+6. Speichere die Datei mit **Strg + S** (Mac: **⌘ + S**)
+
+So sieht das Ende der Datei danach aus, markiert ist alles, was dazugekommen ist, auch das Komma:
+
+![Das Ende der Datei claude_desktop_config.json im Editor: hinter der Zeile coworkUserFilesPath ist ein Komma markiert, darunter der markierte Abschnitt mcpServers mit zza, command und dem Pfad zur zza.exe sowie args mit mcp, ganz unten die schließende Klammer der Datei](ki-claude-config-editor.png)
+
+Als Text, mit einem Pfad unter Windows:
 
 ```json
-{
-  "mcpServers": {
-    "zza": {
-      "command": "/Users/deinname/Documents/zza/zza.app/Contents/MacOS/zza",
-      "args": ["mcp"]
-    }
-  }
-}
-```
-
-**Unter Windows:**
-
-```json
-{
+  "coworkUserFilesPath": "C:\\Users\\deinname\\Claude",
   "mcpServers": {
     "zza": {
       "command": "C:\\Users\\deinname\\Documents\\zza\\zza.exe",
@@ -155,21 +191,34 @@ Ist die Datei leer oder steht darin nur `{}`, ersetze den ganzen Inhalt durch de
 }
 ```
 
-Speichere die Datei.
+Am Mac sieht die Zeile mit dem Pfad so aus:
 
-> **Tipp:** Steht in der Datei schon etwas anderes, zum Beispiel weil du bereits andere Werkzeuge eingerichtet hast, ersetze nicht alles. Füge nur den Block ab `"zza":` bis zur passenden schließenden Klammer `}` innerhalb von `"mcpServers"` ein und trenne ihn mit einem Komma vom Eintrag davor. Gibt es noch keinen Abschnitt `"mcpServers"`, füge ihn mit einem Komma hinter dem letzten Eintrag der obersten Ebene ein.
+```json
+      "command": "/Users/deinname/Documents/zza/zza.app/Contents/MacOS/zza",
+```
 
-> **Hinweis:** In TextEdit am Mac stört die Funktion für „schöne“ Anführungszeichen: Aus `"` wird dann `“`, und Claude kann die Datei nicht mehr lesen. Schalte sie vorher unter **Bearbeiten** → **Ersetzungen** → **Intelligente Anführungszeichen** aus, oder stelle mit **Format** → **In reinen Text umwandeln** auf reinen Text um.
+> **Wichtig:** Schau dir die Zeile mit `"command"` noch einmal genau an. Zwischen den beiden Anführungszeichen steht nur der Pfad. Hast du den Pfad direkt mit **Als Pfad kopieren** eingefügt, stehen dort doppelte Anführungszeichen wie `""C:\...""`, und Claude kann die Datei nicht lesen. Unter Windows braucht der Pfad außerdem überall `\\` statt `\`.
+
+> **Tipp:** Gibt es in der Datei schon einen Eintrag `"mcpServers"`, weil du schon andere Werkzeuge eingerichtet hast, lege keinen zweiten an. Füge dann nur den Teil von `"zza": {` bis zur passenden `}` innerhalb von `"mcpServers"` ein und trenne ihn mit einem Komma vom Eintrag davor.
+
+> **Hinweis:** In TextEdit am Mac stört die Funktion für „schöne“ Anführungszeichen: Aus `"` wird dann `“`, und Claude kann die Datei nicht mehr lesen. Schalte sie vorher unter **Bearbeiten** → **Ersetzungen** → **Intelligente Anführungszeichen** aus.
 
 ### Claude neu starten und prüfen
 
-1. Beende Claude **vollständig**: am Mac mit **Claude** → **Claude beenden** (oder ⌘Q), unter Windows über das Claude-Symbol unten rechts in der Taskleiste und **Beenden**. Nur das Fenster zu schließen reicht nicht
-2. Starte Claude wieder
-3. Klicke unten im Eingabefeld auf das Symbol für Werkzeuge und Verbindungen. Dort muss **zza** stehen
+1. Starte Claude neu. Unter Windows klickst du dafür unten rechts in der Taskleiste auf das Claude-Symbol (eventuell erst auf den kleinen Pfeil `^`) und wählst **Claude neu starten**. Am Mac beendest du Claude mit **⌘ + Q** und startest es wieder. Nur das Fenster zu schließen reicht nicht
+2. Öffne wieder **Einstellungen** → **Desktop-App** → **Erweiterungen** → **Verwalten**
 
-Steht dort **zza**, ist alles bereit. Weiter geht es unter [Mit der KI arbeiten](#mit-der-ki-arbeiten).
+Unter **Lokale MCP-Server** steht jetzt **zza** mit dem grünen Hinweis **Läuft**:
 
-{% comment %} OFFEN-49: Unter Windows mit Claude Desktop prüfen (mit der ChatGPT-App läuft zza.exe als MCP-Server, am 2026-12-20 getestet). Außerdem: Wo genau zeigt Claude Desktop die verbundenen Werkzeuge (Symbol und Beschriftung im Eingabefeld)? {% endcomment %}
+![Die Seite Erweiterungen nach dem Neustart: unter Lokale MCP-Server steht zza mit dem grünen Hinweis Läuft, darunter Befehl mit dem Pfad zur zza.exe, Argumente mit mcp und der Knopf Protokolle anzeigen](ki-claude-zza-laeuft.png)
+
+Zum Ausprobieren fragst du in einem neuen Chat: „Welche Templates gibt es im ZZA Template Generator?“ Claude zeigt dann kurz **Tools geladen, zza verwendet** an und zählt die Templates aus deinem Ordner `templates` auf:
+
+![Ein Chat in Claude: auf die Frage Welche Templates gibt es im zza generator antwortet Claude nach dem Hinweis Tools geladen, zza verwendet mit einer Tabelle der drei Templates schlicht-105-v1, weltzeit-105-v1 und zza-default-105-v1 mit Titel und Beschreibung](ki-claude-test.png)
+
+Weiter geht es unter [Mit der KI arbeiten](#mit-der-ki-arbeiten).
+
+{% comment %} OFFEN-49: Am Mac prüfen: Taskleisten-Weg entfällt, ⌘Q und neu starten genügt? {% endcomment %}
 
 ---
 
@@ -281,8 +330,8 @@ Die KI kann Schriften verwenden, die schon in einem deiner Templates stecken. Ei
 
 | Problem | Lösung |
 |---|---|
-| **zza** erscheint in Claude nicht | Beende Claude vollständig und starte es neu. Prüfe in `claude_desktop_config.json` den Pfad, die Anführungszeichen (gerade `"`, keine geschwungenen) und die Kommas. Unter Windows braucht der Pfad doppelte `\\` |
-| Claude meldet, dass der Server **zza** nicht starten konnte | Am Mac: Hebe die Sperre für heruntergeladene Programme auf, siehe [Schritt 2](#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Prüfe, ob der Pfad am Mac auf `/Contents/MacOS/zza` endet. Genauere Hinweise stehen in der Protokolldatei: am Mac `~/Library/Logs/Claude/mcp-server-zza.log`, unter Windows `%APPDATA%\Claude\logs\mcp-server-zza.log` |
+| **zza** steht nicht unter **Lokale MCP-Server** | Meist enthält die Datei `claude_desktop_config.json` einen Schreibfehler, und Claude kann sie nicht lesen. Prüfe: Komma hinter dem bisher letzten Eintrag? Keine doppelten Anführungszeichen `""` um den Pfad? Unter Windows `\\` statt `\` im Pfad? Nur gerade Anführungszeichen `"`, keine geschwungenen? Speichern nicht vergessen und Claude danach neu starten. Vergleiche das Ende der Datei mit dem Bild unter [Den ZZA Template Generator eintragen](#den-zza-template-generator-eintragen) |
+| **zza** steht da, aber nicht mit **Läuft** | Klicke bei **zza** auf **Protokolle anzeigen**. Häufigste Ursachen: Der Pfad stimmt nicht (Tippfehler, App inzwischen verschoben) oder am Mac fehlt [Schritt 2](#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Am Mac muss der Pfad auf `/Contents/MacOS/zza` enden |
 | ChatGPT weiß nichts vom ZZA Template Generator | Schalte oben links auf den Bereich **Codex** um. Prüfe in den Einstellungen unter **Plugins**, ob **zza** in der Liste steht und eingeschaltet ist. Öffne den Eintrag und prüfe **Befehl zum Starten** (ohne Anführungszeichen) und **Argumente** (`mcp`). Starte danach einen **Neuen Chat** |
 | Du hast es mit ChatGPT im Browser versucht | Dort geht es nicht. Nimm die **ChatGPT-App** für den Computer |
 | Die KI hat ein Template gebaut, die App zeigt es nicht | Die KI arbeitet im Ordner `templates` direkt neben der App. Prüfe, ob die App, die du startest, und der eingetragene Pfad zur selben App gehören. Wechsle in der App zur **Galerie** |
