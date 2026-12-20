@@ -54,6 +54,8 @@ Was die KI baut, ist ein ganz normales Template. Du siehst es in der Galerie der
 
 Das KI-Programm muss wissen, wo die App liegt. Dafür brauchst du den **Pfad**, also die genaue Adresse der Programmdatei auf deinem Computer.
 
+> **Tipp:** Der entpackte Ordner heißt zum Beispiel `zza-windows-x64-v1.0.45-beta`, die Versionsnummer steckt also im Pfad. Leg die App deshalb vorher in einen eigenen Ordner **ohne** Versionsnummer, zum Beispiel `Dokumente\zza`, und den Ordner `templates` direkt daneben. Bei einer neuen Version ersetzt du dann nur `zza.exe` (am Mac `zza.app`) in diesem Ordner. Der Pfad bleibt gleich, und du musst in Claude oder ChatGPT nichts ändern.
+
 ### Am Mac
 
 Am Mac steckt das eigentliche Programm **in** `zza.app`, im Unterordner `Contents/MacOS`.
@@ -286,4 +288,4 @@ Die KI kann Schriften verwenden, die schon in einem deiner Templates stecken. Ei
 | Die KI hat ein Template gebaut, die App zeigt es nicht | Die KI arbeitet im Ordner `templates` direkt neben der App. Prüfe, ob die App, die du startest, und der eingetragene Pfad zur selben App gehören. Wechsle in der App zur **Galerie** |
 | Die KI kann ein Foto nicht öffnen | Nenne den Pfad ohne Anführungszeichen und prüfe ihn auf Tippfehler |
 | Die KI schreibt, ein Zeichen sei nicht erlaubt | Der Anzeiger kennt nur Zeichen aus westeuropäischen Sprachen (Latin-1). Ersetze das Zeichen, zum Beispiel einen langen Gedankenstrich durch einen normalen Bindestrich |
-| Nach einer neuen Version der App startet **zza** nicht mehr | Am Mac die Sperre noch einmal aufheben, siehe [Schritt 2](#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Liegt die neue Version an einem anderen Ort, trage den neuen Pfad ein |
+| Nach einer neuen Version der App startet **zza** nicht mehr | Am Mac die Sperre noch einmal aufheben, siehe [Schritt 2](#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Liegt die neue Version an einem anderen Ort, trage den neuen Pfad ein, oder ersetze nur die App im bisherigen Ordner, siehe Tipp unter [Schritt 1](#schritt-1-den-pfad-zur-app-kopieren) |
