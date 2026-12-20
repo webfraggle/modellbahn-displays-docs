@@ -9,7 +9,7 @@ nav_order: 11
 
 Hier stehen die häufigsten Stolperstellen mit dem ZZA Template Generator auf einen Blick, sortiert nach Themen. Ausführlichere Erklärungen findest du in den verlinkten Kapiteln.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt

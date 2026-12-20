@@ -9,7 +9,7 @@ nav_order: 1
 
 Der ZZA Template Generator ist ein Programm für deinen Computer, mit dem du Templates für den Zugzielanzeiger baust und änderst. Diese Seite zeigt, wo du das Programm bekommst, wie du es zum ersten Mal startest und wo deine Templates liegen.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt

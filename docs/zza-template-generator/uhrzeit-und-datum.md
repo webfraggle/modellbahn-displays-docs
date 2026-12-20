@@ -9,7 +9,7 @@ nav_order: 7
 
 Viele echte Zugzielanzeiger zeigen eine Uhr. Mit den Platzhaltern der Gruppe **Uhr/Datum** bringst du die aktuelle Uhrzeit, das Datum oder den Wochentag auf dein Template, als Ziffern oder als Zeiger einer Bahnhofsuhr.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt

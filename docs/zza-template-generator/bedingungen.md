@@ -9,7 +9,7 @@ nav_order: 6
 
 Mit einer **Bedingung** erscheinen Ebenen nur, wenn etwas zutrifft: das IC-Logo nur bei IC-Zügen, das Warnzeichen nur bei einem Hinweis, die Uhrzeit nur, wenn kein Hinweis da ist. Diese Seite zeigt Bedingungen mit mehreren Regeln, mehrere Fälle hintereinander und Werte, die sich je nach Bedingung ändern, zum Beispiel eine rote Schrift bei Verspätung.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt

@@ -9,7 +9,7 @@ nav_order: 4
 
 Texte sind das Wichtigste auf einem Zugzielanzeiger: Uhrzeit, Ziel, Zugnummer, Hinweis. Diese Seite zeigt, wie du Schriften ins Template holst und alle Einstellungen einer Text-Ebene nutzt, bis hin zu langen Zielen, die nicht in eine Zeile passen.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt

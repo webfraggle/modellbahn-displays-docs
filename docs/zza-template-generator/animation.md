@@ -9,7 +9,7 @@ nav_order: 9
 
 Ein Template muss kein Standbild sein. Es kann blinken, zwischen zwei Seiten wechseln, einen langen Hinweis als Laufschrift zeigen oder eine Uhr mit laufendem Sekundenzeiger. Diese Seite zeigt, wie Animationen im ZZA Template Generator funktionieren und wie du die häufigsten baust.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt

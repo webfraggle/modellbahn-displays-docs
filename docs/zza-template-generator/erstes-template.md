@@ -11,7 +11,7 @@ Auf dieser Seite erstellst du dein erstes Template neu, von einer leeren Leinwan
 
 ![Das fertige Template: oben und unten je ein Display mit der Gleisnummer 6 im dunkelgrauen Feld, daneben auf Weiß das Warnzeichen mit Ohne Bordrestaurant, die Zugnummer ICE 583, die Zeit 10:46 mit +5 in Rot, das Ziel München Hbf, die Unterwegshalte Würzburg Hbf - Nürnberg Hbf und darunter die Folgezüge 10:58 Hamburg-Altona und 11:04 Frankfurt(M) Hbf](erstes-template-ergebnis.png){: style="max-width: 40%;" }
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt

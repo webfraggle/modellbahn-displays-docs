@@ -9,7 +9,7 @@ nav_order: 3
 
 Diese Seite erklärt alle Bereiche des Editors und die Handgriffe, die überall gleich sind: Ebenen auswählen, verschieben und ordnen, die Einstellungen des Templates, Speichern und Rückgängig. Wenn du [dein erstes Template](erstes-template.md) gebaut hast, kennst du das Wichtigste schon. Hier steht der Rest zum Nachschlagen.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt

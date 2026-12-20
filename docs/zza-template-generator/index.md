@@ -11,7 +11,7 @@ permalink: /docs/zza-template-generator/
 
 Mit dem **ZZA Template Generator** baust du eigene Templates für deinen Zugzielanzeiger. Ein Template ist ein Layout für die beiden Displays eines Gleises: welche Farben, Bilder und Schriften die Anzeige hat und wo Uhrzeit, Ziel und Hinweis stehen. Du klickst es mit der Maus zusammen, ganz ohne Programmieren, und spielst es danach auf den Anzeiger.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 > **Gilt für:** Templates laufen auf Zugzielanzeigern mit **1,05"-Displays** ab Firmware **3.3.x**. Fertige Templates zum Herunterladen stehen unter [Templates – Anzeigen im Stil anderer Bahnen](../zugzielanzeiger/templates.md).

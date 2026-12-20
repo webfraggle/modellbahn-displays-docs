@@ -9,7 +9,7 @@ nav_order: 10
 
 Dein Template ist fertig. Damit es auf dem Zugzielanzeiger erscheint, exportierst du es als Paket und spielst dieses über die Weboberfläche auf den Controller. Diese Seite zeigt, wie du vorher prüfst, ob der Anzeiger das Template zeichnen kann, und was zu tun ist, wenn der Export „nicht ZZA-kompatibel“ meldet.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt

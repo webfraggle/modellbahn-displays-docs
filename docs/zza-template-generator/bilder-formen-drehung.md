@@ -9,7 +9,7 @@ nav_order: 8
 
 Neben Texten besteht ein Template aus Bildern und Farbflächen. Diese Seite zeigt, wie du Bilder einsetzt und in der Größe änderst, Flächen und Linien zeichnest, Bilder drehst und Uhrzeiger baust. Zum Schluss geht es um die Kopie, die aus der oberen Hälfte das zweite Display macht.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt

@@ -9,7 +9,7 @@ nav_order: 5
 
 Ein Template zeigt keine festen Züge, sondern das, was dein Anzeiger gerade schickt. Dafür setzt du **Platzhalter** in deine Texte, zum Beispiel für das Ziel oder die Abfahrtszeit. Mit **Filtern** formst du die Angaben um: in Großbuchstaben, ohne ein Sternchen am Anfang oder mit einem Pluszeichen vor der Verspätung.
 
-> **Vorabversion:** Der ZZA Template Generator ist noch nicht veröffentlicht. Beschriftungen und Abläufe können sich bis dahin noch ändern.
+> **Vorabversion:** Der ZZA Template Generator ist in der Beta-Phase. Beschriftungen und Abläufe können sich noch ändern.
 {: .warnung }
 
 ## Inhalt
