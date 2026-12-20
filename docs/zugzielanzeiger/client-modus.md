@@ -2,7 +2,7 @@
 title: Zwei Anzeiger gleich schalten (Client-Modus)
 layout: anleitung
 parent: Zugzielanzeiger
-nav_order: 12
+nav_order: 13
 ---
 
 # Zwei Anzeiger gleich schalten (Client-Modus)

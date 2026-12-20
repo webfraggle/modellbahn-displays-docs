@@ -35,7 +35,7 @@ Klicke auf das Template, das dir gefällt. Es öffnet sich die Seite des Templat
 
 Auf der Seite des Templates siehst du links eine Vorschau und rechts Felder für Abfahrt, Ziel und Hinweis. Trägst du dort etwas ein, zeigt die Vorschau, wie das Template mit diesen Angaben aussieht.
 
-![Die Seite des Templates SBB 1.05": links die Vorschau mit zwei blauen Anzeigen, darunter die drei Knöpfe PNG herunterladen, Template-Source herunterladen und Für ZZA exportieren, rechts die Felder Abfahrt, Verspätung, Zug / Linie, Ziel, Über und Hinweis für Zug 1](templates-detail.png){: style="max-width: 80%;" }
+![Die Seite des Templates SBB 1.05": links die Vorschau mit zwei blauen Anzeigen, darunter die drei Knöpfe PNG herunterladen, Source herunterladen und Für ZZA exportieren, rechts die Felder Abfahrt, Verspätung, Zug / Linie, Ziel, Über und Hinweis für Zug 1](templates-detail.png){: style="max-width: 80%;" }
 
 Klicke auf **Für ZZA exportieren**. Dein Browser lädt eine Datei herunter, zum Beispiel `sbb-105-v1-zza.zip`. Merke dir, wo sie liegt, meist im Ordner **Downloads**.
 
@@ -43,7 +43,9 @@ Klicke auf **Für ZZA exportieren**. Dein Browser lädt eine Datei herunter, zum
 
 Die Angaben, die du rechts in die Felder eingetragen hast, wandern nicht mit in die Datei. Auf dem Anzeiger zeigt das Template deine eigenen Züge.
 
-Die beiden anderen Knöpfe brauchst du hier nicht: **PNG herunterladen** speichert nur das Vorschaubild, **Template-Source herunterladen** liefert die Bausteine des Templates für alle, die es verändern möchten. Beide Dateien lassen sich nicht als Template installieren.
+Die beiden anderen Knöpfe brauchst du hier nicht: **PNG herunterladen** speichert nur das Vorschaubild, **Source herunterladen** liefert die Bausteine des Templates für alle, die es verändern möchten. Beide Dateien lassen sich nicht als Template installieren.
+
+> **Tipp:** Ein eigenes Template baust du mit dem **ZZA Template Generator**. Wie das geht, steht im Bereich [ZZA Template Generator](../zza-template-generator/).
 
 ## Das Template auf den Anzeiger spielen
 

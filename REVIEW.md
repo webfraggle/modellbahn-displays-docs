@@ -102,8 +102,12 @@ Zum Abhaken beim Gegenlesen, in der Reihenfolge der Navigation.
       · **2026-12-08 neu** (ab Firmware 3.3.x, Stand 3.3.21-beta): Download über gen.yuv.de, Installieren, Gleis zuweisen · Status offen · nav_order 7 (hinter „Bilder statt Züge anzeigen“), die folgenden Seiten rücken auf 8–12
       · Schritte am Anzeiger aus dem Quelltext der Weboberfläche abgeleitet, noch nicht am Gerät gegengeprüft
       · **2026-12-09** vier Screenshots vom Anzeiger ergänzt (QUAD .82, Firmware 3.3.21-beta): Prüfung, Installiert, Gleis-Einstellungen, Kachel · im Bild heißt die Datei `sbb-105-v1.zip` (per `zza export`), der Download von gen.yuv.de heißt `sbb-105-v1-zza.zip`
+- [ ] **Eigene Templates bauen (Ebenen-Editor)** — `ebenen-editor.md`
+      · **2026-12-18 neu** (Desktop-App, Branch `feature/layer-editor` des Generators, unveröffentlicht): Schritt-für-Schritt-Beispiel wie im Tutorial-Video · Status offen · nav_order 8 (hinter „Templates“), die folgenden Seiten rücken auf 9–13
+      · Schritte und Beschriftungen aus dem laufenden Editor im Browser-Modus abgeleitet (Aufnahme-Skript des Videos), nicht im App-Fenster gegengeprüft · Warnkarte „Vorabversion“ oben auf der Seite
+      · offen 38 (Bezugsquelle der App), 39 (Export am Gerät prüfen)
 
-**Stand: 11 von 13 gegengelesen — offen: `anzeigearten.md` (Tabelle um Client-Arten ergänzt, 2026-10-25), `templates.md` (neu, 2026-12-08).**
+**Stand: 11 von 14 gegengelesen — offen: `anzeigearten.md` (Tabelle um Client-Arten ergänzt, 2026-10-25), `templates.md` (neu, 2026-12-08), `ebenen-editor.md` (neu, 2026-12-18).**
 
 > Die nummerierten Fragen stehen in `ZZA-RECHERCHE/50-offene-fragen.md`.
 > Im Text sind sie als `{% raw %}{% comment %} OFFEN-NN: … {% endcomment %}{% endraw %}` markiert
