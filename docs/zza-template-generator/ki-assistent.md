@@ -256,7 +256,8 @@ Lass die App des ZZA Template Generators am besten nebenher laufen. Was die KI �
 Beschreibe der KI in normalen Worten, was du möchtest. Sie liest zuerst die Beschreibung des Template-Formats, schaut sich ähnliche Templates an und zeigt dir nach jeder Änderung ein Vorschaubild. Ein paar Beispiele:
 
 - „Bau mir ein Template mit dunkelblauem Hintergrund, weißer Schrift und dem Gleis groß in der rechten oberen Ecke.“
-- „Hier ist ein Foto von einem echten Anzeiger: `C:\Users\deinname\Bilder\anzeiger.jpg`. Bau daraus ein Template.“
+- Foto eines echten Anzeigers in den Chat einfügen: „Bau mir ein Template, das so aussieht.“
+- „Nimm das Logo `C:\Users\deinname\Bilder\logo.png` und setz es oben links ins Template.“
 - „Mach in `mein-bahnhof-105-v1` die Zielzeile größer und teste mit einem sehr langen Zielnamen.“
 - „Zeig bei Verspätung oben einen gelben Hinweisbalken.“
 
@@ -312,7 +313,7 @@ Das zweite Beispiel zeigt, wie man sich Schritt für Schritt an ein Design heran
 
 > **Tipp:** Die KI darf die Felder deiner Züge für ganz andere Zwecke benutzen. Hier wird aus der Verspätung die Zeitverschiebung in Stunden und aus dem Ziel der Name der Stadt. Die Beschriftung in der Vorschau heißt trotzdem weiter **Verspätung (Min.)**.
 
-> **Wichtig:** Gib Fotos und Bilder **als Pfad** an, so wie in Schritt 1 beschrieben, und hänge sie nicht an die Nachricht an. Ein angehängtes Bild kann die KI zwar sehen, aber nicht zuverlässig in dein Template übernehmen. Den Pfad holt sie sich direkt von deinem Computer.
+> **Tipp:** Als Vorlage kannst du Fotos, Screenshots oder Skizzen einfach in den Chat einfügen oder an die Nachricht anhängen. Die KI sieht sich das Bild an und baut das Design danach nach. Soll ein Bild dagegen unverändert ins Template, etwa ein Logo oder ein Hintergrund, gib es **als Pfad** an, so wie in Schritt 1 beschrieben. Ein angehängtes Bild kann die KI nur ansehen, die Datei selbst holt sie sich über den Pfad von deinem Computer.
 
 ### Namen der Templates
 
@@ -335,6 +336,6 @@ Die KI kann Schriften verwenden, die schon in einem deiner Templates stecken. Ei
 | ChatGPT weiß nichts vom ZZA Template Generator | Schalte oben links auf den Bereich **Codex** um. Prüfe in den Einstellungen unter **Plugins**, ob **zza** in der Liste steht und eingeschaltet ist. Öffne den Eintrag und prüfe **Befehl zum Starten** (ohne Anführungszeichen) und **Argumente** (`mcp`). Starte danach einen **Neuen Chat** |
 | Du hast es mit ChatGPT im Browser versucht | Dort geht es nicht. Nimm die **ChatGPT-App** für den Computer |
 | Die KI hat ein Template gebaut, die App zeigt es nicht | Die KI arbeitet im Ordner `templates` direkt neben der App. Prüfe, ob die App, die du startest, und der eingetragene Pfad zur selben App gehören. Wechsle in der App zur **Galerie** |
-| Die KI kann ein Foto nicht öffnen | Nenne den Pfad ohne Anführungszeichen und prüfe ihn auf Tippfehler |
+| Die KI kann ein Bild über den Pfad nicht öffnen | Nenne den Pfad ohne Anführungszeichen und prüfe ihn auf Tippfehler |
 | Die KI schreibt, ein Zeichen sei nicht erlaubt | Der Anzeiger kennt nur Zeichen aus westeuropäischen Sprachen (Latin-1). Ersetze das Zeichen, zum Beispiel einen langen Gedankenstrich durch einen normalen Bindestrich |
 | Nach einer neuen Version der App startet **zza** nicht mehr | Am Mac die Sperre noch einmal aufheben, siehe [Schritt 2](#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Liegt die neue Version an einem anderen Ort, trage den neuen Pfad ein, oder ersetze nur die App im bisherigen Ordner, siehe Tipp unter [Schritt 1](#schritt-1-den-pfad-zur-app-kopieren) |
