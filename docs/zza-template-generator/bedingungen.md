@@ -68,7 +68,7 @@ Diese Vergleiche gibt es:
 | **beginnt mit** / **beginnt nicht mit** | der Wert so anfängt (oder nicht) |
 | **endet mit** / **endet nicht mit** | der Wert so aufhört (oder nicht) |
 | **enthält** / **enthält nicht** | der Text irgendwo darin vorkommt (oder nicht) |
-| **ist größer als** / **ist höchstens** | der Wert als Zahl größer ist (oder höchstens so groß) |
+| **ist größer als** / **ist höchstens** | der Wert als Zahl größer ist (oder höchstens so groß). **ist höchstens** trifft auch zu, wenn das Feld leer ist oder keine Zahl enthält |
 
 > **Hinweis:** Groß- und Kleinschreibung zählen: „IC“ ist nicht „ic“. Soll beides passen, setze im Feld den Filter **Großbuchstaben** und vergleiche mit `IC`.
 

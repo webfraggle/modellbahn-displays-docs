@@ -47,7 +47,7 @@ Die Datei heißt wie das Template mit `-zza.zip` am Ende, zum Beispiel `mein-anz
 
 > **Hinweis:** Das Paket enthält das Template in einer Form, die nur der Anzeiger lesen kann. Zum Weitergeben an andere, die es bearbeiten möchten, nimmst du auf der Vorschauseite **Source herunterladen**.
 
-{% comment %} OFFEN-39 (Fortsetzung): Im App-Fenster das Speichern-Fenster beim Export prüfen (Beschriftungen) und ein exportiertes Template am Gerät installieren. {% endcomment %}
+{% comment %} OFFEN-39 (Fortsetzung): Ein exportiertes Template am Gerät installieren. Das Speichern-Fenster im App-Fenster ist laut Code der Dialog „Speichern unter“ mit dem Vorschlag <name>-zza.zip. {% endcomment %}
 
 ---
 
@@ -74,14 +74,14 @@ Die Meldung ist technisch. Sie nennt die Ebene mit einer Nummer, zum Beispiel `l
 | Die Meldung enthält … | Bedeutung | Abhilfe |
 |---|---|---|
 | „liegt außerhalb von Latin-1“ | Ein fester Text enthält ein Zeichen, das der Anzeiger nicht kennt, zum Beispiel €, „ “, – oder … | Ersetze das Zeichen, zum Beispiel `"` statt „ “ und `-` statt – |
-| Name des Templates zu lang | Der Name hat mehr als 24 Zeichen | Benenne das Template um, siehe [Der Editor im Detail](editor.md#das-template-umbenennen) |
-| Größe des Bildes nicht 240 × 240 | Das Template ist nicht für den 1,05"-Anzeiger gebaut | Nur Templates mit 240 × 240 Bildpunkten laufen auf dem Anzeiger |
-| Paket zu groß | Das Paket ist größer als 3 MB | Verkleinere Bilder, lösche unbenutzte Dateien, verwende weniger Schriften und Schriftgrößen |
+| „Template-Name … hat … Zeichen, das Gerät erlaubt höchstens 24 Zeichen“ | Der Name hat mehr als 24 Zeichen | Benenne das Template um, siehe [Der Editor im Detail](editor.md#das-template-umbenennen) |
+| „Canvas ist … × …, das Gerät unterstützt nur 240 × 240“ | Das Template ist nicht für den 1,05"-Anzeiger gebaut | Nur Templates mit 240 × 240 Bildpunkten laufen auf dem Anzeiger |
+| „Paket ist … Bytes groß, das Gerät fasst höchstens 3145728 Bytes“ | Das Paket ist größer als 3 MB | Verkleinere Bilder, lösche unbenutzte Dateien, verwende weniger Schriften und Schriftgrößen |
+| „Bild … ist zu groß für das Gerät“ | Ein Bild hat zu viele Bildpunkte | Verkleinere das Bild in einem Bildprogramm, zum Beispiel auf 240 × 240, und lade es neu hoch |
+| „Schrift … ist im Template nicht definiert“ | Ein Text verwendet eine Schrift, die nicht unter **Schriften** eingetragen ist, oft nach dem Löschen einer Schrift | Wähle beim Text eine eingetragene Schrift oder trage die Schrift wieder ein, siehe [Texte und Schriften](texte-und-schriften.md#schriften-ins-template-holen) |
 | Muster (Regex) | Ein Muster im Filter **Muster (Regex)** ist zu groß oder ungültig | Vereinfache das Muster oder nimm eine der Vorgaben |
 
 Hat das Template mehrere Probleme, stehen sie untereinander, jedes in einer eigenen Zeile mit „-“ davor.
-
-{% comment %} OFFEN-46: Genaue Wortlaute der Meldungen „Name zu lang“, „Canvas nicht 240 × 240“ und „Paket zu groß“ (nur „liegt außerhalb von Latin-1“ ist in der App geprüft). {% endcomment %}
 
 > **Hinweis:** Zeichen, die erst mit den Zugdaten kommen, zum Beispiel ein Ziel mit einem Sonderzeichen, stören den Export nicht. Der Anzeiger zeichnet sie als Fragezeichen.
 

@@ -59,7 +59,16 @@ Im Ordner liegen:
 
 ### Der erste Start am Mac
 
-Der Mac kennt die App noch nicht und warnt beim ersten Start. So öffnest du sie trotzdem:
+Die App ist nicht bei Apple registriert. Deshalb blockiert der Mac den ersten Start. Wie du sie trotzdem öffnest, hängt von der Version von macOS ab.
+
+**macOS 15 (Sequoia) und neuer:**
+
+1. Doppelklicke auf `zza.app`. Der Mac meldet, dass die App nicht geöffnet wurde. Klicke auf **Fertig**
+2. Öffne die **Systemeinstellungen** und dort **Datenschutz & Sicherheit**
+3. Scrolle nach unten zum Abschnitt **Sicherheit**. Dort steht ein Hinweis zu `zza.app` mit dem Knopf **Dennoch öffnen**. Klicke darauf
+4. Bestätige die Rückfrage mit **Dennoch öffnen** und gib dein Passwort ein
+
+**Ältere Versionen von macOS:**
 
 1. Klicke mit der **rechten Maustaste** auf `zza.app`
 2. Wähle **Öffnen**
@@ -67,7 +76,9 @@ Der Mac kennt die App noch nicht und warnt beim ersten Start. So öffnest du sie
 
 Ab dem zweiten Start genügt ein Doppelklick.
 
-{% comment %} OFFEN-40: Am Mac mit der heruntergeladenen ZIP-Datei prüfen. (1) Seit macOS 15 (Sequoia) öffnet Rechtsklick → Öffnen nicht signierte Apps nicht mehr; der Weg führt dann über Systemeinstellungen → Datenschutz & Sicherheit → „Dennoch öffnen“. Welcher Weg gilt für die ausgelieferte App, mit welchen Beschriftungen? (2) Findet die App ihren Ordner „templates“, wenn sie direkt im entpackten Download-Ordner gestartet wird (macOS startet Apps aus dem Quarantäne-Zustand unter Umständen von einem anderen Ort)? {% endcomment %}
+> **Tipp:** Zuverlässiger geht es mit dem Programm **Terminal**, und zwar bei jeder Version von macOS. Damit hebst du die Sperre für heruntergeladene Programme ganz auf. Die App startet danach wie jedes andere Programm und findet sicher ihren Ordner `templates`. Die Schritte stehen unter [Templates mit KI bauen, Schritt 2](ki-assistent.md#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Du brauchst dafür keine KI.
+
+{% comment %} OFFEN-40: Am Mac mit der heruntergeladenen ZIP-Datei prüfen. (1) Beschriftungen unter macOS 15/26 bestätigen („Fertig“, Abschnitt „Sicherheit“, „Dennoch öffnen“); die Download-Seite schreibt „Trotzdem öffnen“, die README.txt im ZIP noch Rechtsklick → Öffnen. (2) Findet die App ihren Ordner „templates“, wenn sie mit Sperre direkt im entpackten Download-Ordner gestartet wird? desktop.ResolveTemplatesDir behandelt App Translocation nicht gesondert. {% endcomment %}
 
 ### Der erste Start unter Windows
 
@@ -82,7 +93,7 @@ Nach dem Start öffnet sich das Fenster **ZZA Template Generator** mit der **Gal
 
 ![Die Galerie der App: oben links der Schriftzug ZZA Template Generator, rechts die Knöpfe Galerie und + Neues Template, darunter zwei Kacheln mit Vorschaubild, Titel und Beschreibung: SBB 1.05" und ZZA Standard hell 1.05"](einstieg-galerie.png)
 
-Ein Klick auf eine Kachel öffnet die **Vorschauseite** des Templates. Rechts kannst du Abfahrt, Ziel und Hinweis eintragen und siehst links sofort, wie das Template damit aussieht. Unter der Vorschau stehen die Knöpfe **PNG herunterladen**, **Source herunterladen**, **Für ZZA exportieren** und **Bearbeiten**. **Bearbeiten** öffnet das Template im Editor.
+Ein Klick auf eine Kachel öffnet die **Vorschauseite** des Templates. Rechts kannst du Abfahrt, Ziel und Hinweis eintragen und siehst links sofort, wie das Template damit aussieht. Unter der Vorschau stehen die Knöpfe **PNG herunterladen**, **Source herunterladen**, **Für ZZA exportieren** und **Bearbeiten**, bei animierten Templates zusätzlich **GIF herunterladen**. **Bearbeiten** öffnet das Template im Editor.
 
 Ganz unten rechts steht der aufklappbare Abschnitt **Für Entwickler**. Darin findest du unter anderem den Knopf **Umbenennen**.
 
@@ -137,7 +148,8 @@ Am besten baust du als Nächstes [dein erstes Template](erstes-template.md). Die
 
 | Problem | Lösung |
 |---|---|
-| Der Mac sagt, die App könne nicht geöffnet werden | Starte sie beim ersten Mal mit der rechten Maustaste und **Öffnen**, wie unter [Der erste Start am Mac](#der-erste-start-am-mac) beschrieben |
+| Der Mac sagt, die App könne nicht geöffnet werden | Ab macOS 15 gibst du sie unter **Systemeinstellungen** → **Datenschutz & Sicherheit** mit **Dennoch öffnen** frei, bei älteren Versionen startest du sie mit der rechten Maustaste und **Öffnen**. Siehe [Der erste Start am Mac](#der-erste-start-am-mac) |
 | Windows zeigt „Der Computer wurde durch Windows geschützt“ | Klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen** |
-| Ein heruntergeladenes Template fehlt in der Galerie | Prüfe den Ordner: Er muss direkt in `templates` liegen, so heißen wie das Template (nur Kleinbuchstaben, Ziffern und Bindestriche) und die Datei `template.yaml` direkt enthalten |
-| Die Galerie zeigt statt **ZZA Standard hell 1.05"** nur ein Template namens **default** | Die App hat neben sich keinen Ordner `templates` mit Templates gefunden. Sie hat deshalb einen neuen angelegt, mit einer Kopie des Beispiel-Templates im Ordner `default`. Lege den mitgelieferten Ordner `templates` direkt neben die App |
+| Ein heruntergeladenes Template fehlt in der Galerie | Prüfe den Ordner: Er muss direkt in `templates` liegen, so heißen wie das Template (nur Kleinbuchstaben, Ziffern und Bindestriche, ein Großbuchstabe genügt schon, damit er übergangen wird) und die Datei `template.yaml` direkt enthalten |
+| Statt des Fensters der App öffnet sich der Browser | Unter Windows fehlt die Komponente **WebView2**, mit der die App ihr Fenster zeichnet. Die App läuft dann im Browser und funktioniert dort genauso. Für das eigene Fenster installiere **Microsoft Edge WebView2** von der Seite von Microsoft |
+| Die Galerie zeigt statt **ZZA Standard hell 1.05"** nur ein Template namens **default** | Die App hat neben sich keinen Ordner `templates` mit Templates gefunden. Sie hat deshalb einen neuen angelegt, mit einer Kopie des Beispiel-Templates im Ordner `default`. Lege den mitgelieferten Ordner `templates` direkt neben die App. Am Mac kann das auch passieren, wenn die Sperre für heruntergeladene Programme noch aktiv ist. Heb sie dann auf, siehe Tipp unter [Der erste Start am Mac](#der-erste-start-am-mac) |

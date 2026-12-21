@@ -34,7 +34,7 @@ Zurück zur Vorschauseite kommst du oben links über **← Vorschau**.
 Im Fenster von **+ Neues Template** gibst du den Namen ein: Kleinbuchstaben, Ziffern und Bindestriche, höchstens 24 Zeichen. Unter dem Feld zählt die App mit. Darunter wählst du bei **Beginnen mit**, womit das Template anfängt:
 
 - **Beispiel** (vorausgewählt): eine Kopie des mitgelieferten Templates **ZZA Standard hell 1.05"** mit allen Ebenen, den beiden Roboto-Schriften und dem Warnzeichen. Als Titel steht der Name des neuen Templates darin. Das ist der schnellste Weg, wenn du ein fertiges Layout abwandeln möchtest
-- **Leer**: keine Ebenen und keine Schriften, nur Testdaten mit drei Zügen ab Fulda. Damit baust du von Grund auf, wie in [Dein erstes Template](erstes-template.md)
+- **Leer**: keine Ebenen und keine Schriften, nur Testdaten mit drei Zügen. Damit baust du von Grund auf, wie in [Dein erstes Template](erstes-template.md)
 
 ![Das Fenster Name des neuen Templates mit dem Namen mein-anzeiger, darunter Beginnen mit und den Möglichkeiten Beispiel und Leer, jeweils mit einer kurzen Erklärung; Leer ist ausgewählt](erstes-template-neues-template.png){: style="max-width: 60%;" }
 
@@ -109,7 +109,7 @@ Die neue Ebene landet in der Liste über der Ebene, die gerade ausgewählt ist. 
 Klicke mit der **rechten Maustaste** auf eine Ebene in der Liste. Das Menü bietet:
 
 - **In Bedingung setzen** und **Aus Bedingung lösen**, siehe [Bedingungen](bedingungen.md)
-- **Umbenennen**: gibt der Ebene einen Namen, der in der Liste steht. Das geht auch mit einem Doppelklick auf die Zeile oder mit **F2**
+- **Umbenennen**: gibt der Ebene einen Namen, der in der Liste steht. Das geht auch mit einem Doppelklick auf die Zeile oder mit **F2**, wenn die Zeile in der Liste ausgewählt ist (am Mac je nach Tastatur **fn+F2**)
 - **Duplizieren**: legt eine Kopie an
 - **Löschen**
 
@@ -221,7 +221,7 @@ Für fast alles brauchst du diesen Reiter nicht. Er ist für Fortgeschrittene, d
 | **Strg+Y** (Mac **⌘⇧Z**) | Wiederherstellen |
 | **Strg+D** (Mac **⌘D**) | Ausgewählte Ebene duplizieren |
 | **Entf** oder **Rücktaste** (Mac: Löschtaste) | Ausgewählte Ebene löschen |
-| **F2** | Ausgewählte Ebene umbenennen |
+| **F2** (Mac je nach Tastatur **fn+F2**) | Ebene umbenennen, wenn ihre Zeile in der Liste ausgewählt ist |
 | **Pfeiltasten** | Ausgewählte Ebene um einen Bildpunkt verschieben |
 | **Umschalttaste + Pfeiltasten** | Um zehn Bildpunkte verschieben |
 | **Esc** | Auswahl aufheben |

@@ -31,7 +31,7 @@ Die KI läuft im Internet, deine Templates liegen auf deinem Computer. Damit die
 
 Diese Verbindung heißt in den KI-Programmen **MCP-Server** (MCP steht für „Model Context Protocol“). Den Begriff brauchst du nur, um die richtige Stelle in den Einstellungen zu finden.
 
-> **Hinweis:** Die KI sieht alles, was du ihr gibst: deine Beschreibung, die Dateien deiner Templates und die Bilder, die du ihr nennst. Ändern kann sie über diese Verbindung nur Dateien im Ordner `templates`. Außerhalb davon liest sie nur Bilder (PNG oder JPG), deren Pfad sie kennt, normalerweise weil du ihn ihr genannt hast.
+> **Hinweis:** Die KI sieht alles, was du ihr gibst: deine Beschreibung, die Dateien deiner Templates und die Bilder, die du ihr nennst. Ändern kann sie über diese Verbindung nur Dateien im Ordner `templates`. Außerhalb davon liest sie nur Bilder (PNG oder JPG), deren Pfad sie kennt, normalerweise weil du ihn ihr genannt hast, und Schriften aus dem Ordner `fonts` neben dem Ordner `templates`.
 
 Was die KI baut, ist ein ganz normales Template. Du siehst es in der Galerie der App, kannst es im Editor weiter bearbeiten und wie gewohnt [exportieren](exportieren.md).
 
@@ -251,7 +251,7 @@ Auf der Seite **Plugins** steht der Server danach in der Liste, die Zahl hinter 
 
 ## Mit der KI arbeiten
 
-Lass die App des ZZA Template Generators am besten nebenher laufen. Was die KI ändert, erscheint dort von selbst: neue Templates in der Galerie, Änderungen in der Vorschau.
+Lass die App des ZZA Template Generators am besten nebenher laufen. Änderungen an einem Template erscheinen in der Vorschau und im Editor von selbst. Ein neues Template siehst du, sobald du in der App auf **Galerie** klickst.
 
 Beschreibe der KI in normalen Worten, was du möchtest. Sie liest zuerst die Beschreibung des Template-Formats, schaut sich ähnliche Templates an und zeigt dir nach jeder Änderung ein Vorschaubild. Ein paar Beispiele:
 
@@ -317,7 +317,7 @@ Das zweite Beispiel zeigt, wie man sich Schritt für Schritt an ein Design heran
 
 ### Namen der Templates
 
-Der Name eines Templates muss auf `-105-v1` enden und darf höchstens 24 Zeichen lang sein, sonst kann der Anzeiger es nicht installieren. Fehlt die Endung, ergänzt die KI sie oder fragt nach. Einen zu langen Namen kürzt du später in der App mit **Umbenennen** oder lässt es die KI machen.
+Templates, die die KI anlegt oder umbenennt, bekommen einen Namen, der auf `-105-v1` endet, zum Beispiel `weltzeituhr-105-v1`. Das verlangt die Verbindung zur KI. Einen Namen ohne diese Endung lehnt sie ab, die KI ergänzt sie dann oder fragt nach. Für den Anzeiger selbst zählt nur, dass der Name höchstens 24 Zeichen lang ist. Templates, die du in der App anlegst, brauchen die Endung nicht.
 
 ### Schriften
 
