@@ -122,6 +122,20 @@ Die `1` direkt hinter der Klammer gehört dazu und darf nicht verändert werden.
 
 ---
 
+## Wagenreihung in Templates
+
+Zeigt ein Gleis ein [Template](templates.md) statt der eingebauten Zugtafel, bestimmt das Template, ob die Wagenreihung zu sehen ist. Zurzeit zeichnet sie nur das Template **DB V4 5X2** (`db-v4-5x2-105-v1`) von [gen.yuv.de](https://gen.yuv.de). Es zeigt die Reihung des nächsten Zugs. Du trägst sie wie oben beschrieben mit dem Wagenstand-Editor oder im Feld **Hinweis** ein.
+
+> **Wichtig:** **DB V4 5X2** braucht die Firmware **3.3.23-beta** oder neuer. Ältere Firmware zeigt dieses Template falsch an. Aktualisiere den Controller, bevor du das Template installierst, siehe [Controller aktualisieren](../allgemein/controller-aktualisieren-wlan.md).
+
+> **Hinweis:** Hast du **DB V4 5X2** schon früher installiert, lade das Paket noch einmal herunter und installiere es neu. Die alte Fassung kennt die Wagenreihung nicht.
+
+> **Hinweis:** Das Template **JR East 1.05"** nutzt die Angabe anders: Es zeigt damit nur die Anzahl der Wagen. Für 10 Wagen schreibst du dort `{110}` in den **Hinweis**, die erste `1` gehört wie immer zur Klammer. Das geht ab Firmware **3.3.21-beta**.
+
+Möchtest du die Wagenreihung in ein eigenes Template einbauen, hilft das Kapitel [Wiederholung](../zza-template-generator/wiederholung.md#zeichenweise-jedes-zeichen-einzeln) beim ZZA Template Generator.
+
+---
+
 ## Wo die Wagenreihung nicht erscheint
 
 > **Wichtig:** Im Betrieb mit echten Fahrplandaten (Anzeigeart **Live**) wird **keine** Wagenreihung angezeigt. Die Fahrplanquelle liefert diese Angabe nicht mit. Die Wagenreihung funktioniert also nur bei Zügen, die du selbst angelegt hast.
@@ -134,6 +148,8 @@ Die `1` direkt hinter der Klammer gehört dazu und darf nicht verändert werden.
 |---|---|
 | Neben **Hinweis** gibt es keinen **☰**-Knopf | Du bist im Fenster *Zug hinzufügen*. Speichere den Zug zuerst und öffne ihn dann mit dem Stift **✎** |
 | Die Wagenreihung erscheint nicht auf dem Display | Prüfe, ob die Anzeigeart auf **Live** steht — dort gibt es keine Wagenreihung |
+| Das Gleis zeigt ein Template, aber keine Wagenreihung | Die meisten Templates zeigen keine, siehe [Wagenreihung in Templates](#wagenreihung-in-templates). Nimm **DB V4 5X2** in der neuesten Fassung oder die eingebaute Zugtafel |
+| **DB V4 5X2** sieht auf dem Display falsch aus | Die Firmware ist älter als **3.3.23-beta**. Aktualisiere den Controller |
 | Der Hinweistext ist nach dem Übernehmen verschwunden | **Übernehmen** lässt den normalen Text stehen. Prüfe im Feld **Hinweis**, ob der Text vor der `{`-Klammer noch da ist |
 | **Kopieren** legt nichts in die Zwischenablage | Markiere den Text im Feld **Ergebnis** mit der Maus und kopiere ihn mit **Strg + C** (am Mac **Cmd + C**) |
 | **Laden** tut nichts, das Feld blinkt rot | Der eingefügte Text passt nicht ins Muster. Er muss mit `{1` beginnen und mit `}` enden |

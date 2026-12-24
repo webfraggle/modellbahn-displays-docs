@@ -32,7 +32,7 @@ Der Anzeiger schickt dem Template für jedes Gleis die Angaben von bis zu drei Z
 | **Via** | Unterwegshalte | `Würzburg Hbf - Nürnberg Hbf` |
 | **Verspätung** | Verspätung in Minuten | `5` |
 | **Hinweis** | Hinweistext | `Ohne Bordrestaurant` |
-| **Reihung** | Wagenreihung, meist leer | |
+| **Reihung** | Wagenreihung, meist leer, siehe [Wiederholung](wiederholung.md#zeichenweise-jedes-zeichen-einzeln) | |
 | **Gleis** | Gleisnummer, einmal je Gleis | `6` |
 
 Dazu kommen die Gruppen **Uhr/Datum** (siehe [Uhrzeit und Datum](uhrzeit-und-datum.md)) und **Animation** (siehe [Animation](animation.md)).
@@ -59,7 +59,7 @@ Ganz unten in der Liste stehen:
 - **Aus den Testdaten**: weitere Angaben, die in den [Testdaten](editor.md#testdaten) vorkommen, zum Beispiel `abschnitt`
 - **Anderes Feld**: hier tippst du den Namen einer Angabe selbst ein
 
-> **Tipp:** Über **Rohtext** rechts über dem Feld siehst du den Inhalt so, wie er im Bauplan des Templates steht, zum Beispiel `{{zug1.vonnach}}`. Die doppelten geschweiften Klammern markieren einen Platzhalter. Ein zweiter Klick schaltet zurück.
+> **Tipp:** Über **Rohtext** rechts über dem Feld siehst du den Inhalt so, wie er im Bauplan des Templates steht, zum Beispiel <code>&#123;&#123;zug1.vonnach&#125;&#125;</code>. Die doppelten geschweiften Klammern markieren einen Platzhalter. Ein zweiter Klick schaltet zurück.
 
 ---
 
@@ -98,6 +98,12 @@ Die Liste der Filter ist in vier Gruppen geteilt.
 | **Bereich entfernen** | Entfernt alles zwischen zwei Zeichen, die Zeichen mit | `Halt {110}` mit `{` und `}` → `Halt ` |
 | **voranstellen** | Setzt einen Text davor | `5` mit `+` → `+5` |
 | **anhängen** | Hängt einen Text an | `5` mit ` min` → `5 min` |
+| **Zeichen an Stelle** | Nur ein einzelnes Zeichen. Gezählt wird ab 0, das erste Zeichen hat also die Stelle 0 | `ICE 583` mit `4` → `5` |
+| **Anzahl Zeichen** | Zählt die Zeichen, Leerzeichen mit | `ICE 583` → `7` |
+
+> **Hinweis:** **Zeichen an Stelle** und **Anzahl Zeichen** gibt es ab Version **v1.0.47-beta** der App. Auf dem Anzeiger brauchen sie die Firmware **3.3.23-beta** oder neuer.
+
+Hat der Text an der gewählten Stelle kein Zeichen mehr, bleibt der Platzhalter leer. In einer [Wiederholung](wiederholung.md) kannst du als Stelle auch den Zähler `i` eintragen.
 
 **Muster**
 
