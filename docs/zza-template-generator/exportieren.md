@@ -67,7 +67,7 @@ Nicht alles, was die Vorschau zeichnen kann, kann auch der Anzeiger. Dann export
 - In der **ZZA-Ansicht** steht die Meldung rot unter dem Bild
 - Auf der Vorschauseite ist der Knopf **Für ZZA exportieren** grau. Fährst du mit der Maus darüber, zeigt er die Gründe
 
-![Unter der ZZA-Ansicht steht rot: nicht ZZA-kompatibel: layers[4] (value): Zeichen U+20AC '€' in "€ {{zug1.abw | trim | round}}" liegt außerhalb von Latin-1](export-fehler.png)
+![Unter der ZZA-Ansicht steht rot: nicht ZZA-kompatibel: layers[4] (value): Zeichen U+20AC '€' in "€ &#123;&#123;zug1.abw \| trim \| round&#125;&#125;" liegt außerhalb von Latin-1](export-fehler.png)
 
 Die Meldung ist technisch. Sie nennt die Ebene mit einer Nummer, zum Beispiel `layers[4]`, und die Eigenschaft in Klammern, hier `value`, also den Inhalt eines Textes. Häufige Gründe:
 

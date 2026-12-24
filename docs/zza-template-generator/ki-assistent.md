@@ -263,7 +263,7 @@ Beschreibe der KI in normalen Worten, was du möchtest. Sie liest zuerst die Bes
 - „Zeig die Halte aus Via untereinander, höchstens fünf, jeden in einer eigenen Zeile.“
 - „Zeichne unter dem Ziel die Wagenreihung des nächsten Zugs, Wagen für Wagen mit Abschnitten und Wagennummern, so wie im Template DB V4 5X2.“
 
-> **Hinweis:** Die Wagenreihung kann die KI erst mit der App ab Version **APP-VERSION-NEU** zeichnen, und der Anzeiger braucht dafür die Firmware **3.3.23-beta** oder neuer. Listen wie die Halte gehen schon mit v1.0.45-beta. Damit die KI bei **DB V4 5X2** nachschauen kann, muss das Template in deinem Ordner `templates` liegen, siehe [Weitere Templates von gen.yuv.de holen](einstieg.md#weitere-templates-von-genyuvde-holen). Wie beides funktioniert, steht unter [Wiederholung](wiederholung.md).
+> **Hinweis:** Die Wagenreihung kann die KI erst mit der App ab Version **v1.0.47-beta** zeichnen, und der Anzeiger braucht dafür die Firmware **3.3.23-beta** oder neuer. Listen wie die Halte gehen schon mit v1.0.45-beta. Damit die KI bei **DB V4 5X2** nachschauen kann, muss das Template in deinem Ordner `templates` liegen, siehe [Weitere Templates von gen.yuv.de holen](einstieg.md#weitere-templates-von-genyuvde-holen). Wie beides funktioniert, steht unter [Wiederholung](wiederholung.md).
 
 Ist dir etwas nicht recht, sag es einfach: „Die Uhr ist zu klein“, „nimm eine schmalere Schrift“. Am Ende kannst du das Template in der App im Editor weiter verfeinern.
 

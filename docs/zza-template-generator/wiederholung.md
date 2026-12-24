@@ -48,9 +48,9 @@ Am Ende stehen die Unterwegshalte des nächsten Zugs untereinander, auf beiden D
 
 > **Wichtig:** Die Leerzeichen um den Bindestrich sind kein Schmuck. Mit einem Bindestrich allein zerfällt auch „Kassel-Wilhelmshöhe“ in zwei Zeilen. Mit den Leerzeichen musst du die Halte im Feld **Via** deiner Züge auch so eintragen: `Kassel-Wilhelmshöhe - Göttingen`.
 
-Die Zeile **Zerlegen** gibt es ab Version **APP-VERSION-NEU** der App. Lass sie hier auf **Trennzeichen** stehen. Was **Zeichenweise** bedeutet, steht [weiter unten](#zeichenweise-jedes-zeichen-einzeln).
+Die Zeile **Zerlegen** gibt es ab Version **v1.0.47-beta** der App. Lass sie hier auf **Trennzeichen** stehen. Was **Zeichenweise** bedeutet, steht [weiter unten](#zeichenweise-jedes-zeichen-einzeln).
 
-{% comment %} SCREENSHOT wiederholung-eigenschaften.png (rechte Spalte: Liste Zug 1 › Via, Zerlegen, Trennzeichen, Variable halt, Erweitert mit Höchstzahl 5) {% endcomment %}
+![Die Eigenschaften der Wiederholung: Liste mit dem Kästchen Zug 1 › Via, Zerlegen auf Trennzeichen, Trennzeichen Leerzeichen Bindestrich Leerzeichen, Variable halt und unter Erweitert die Höchstzahl 5](wiederholung-eigenschaften.png){: style="max-width: 50%;" }
 
 ### Der Text für einen Halt
 
@@ -81,7 +81,7 @@ Die Halte stehen jetzt untereinander. Die Rechnung bedeutet: Der erste Halt sitz
 2. Klicke auf **+ Ebene** und dann auf **Spiegeln / Kopieren**. Die Halte erscheinen auch in der unteren Hälfte
 3. Klicke auf **Speichern**
 
-{% comment %} SCREENSHOT wiederholung-halte.png (ganzer Editor, fertiges Beispiel mit drei Halten auf beiden Displays, Text halt ausgewählt) {% endcomment %}
+![Der Editor mit dem fertigen Beispiel: Kassel-Wilhelmshöhe, Göttingen und Hannover Hbf stehen untereinander auf beiden Displays, links liegt der Text halt in der Klammer der Wiederholung](wiederholung-halte.png)
 
 ### Ausprobieren
 
@@ -96,7 +96,7 @@ Die Halte stehen jetzt untereinander. Die Rechnung bedeutet: Der erste Halt sitz
 | Einstellung | Bedeutung |
 |---|---|
 | **Liste** | Der Text, der zerlegt wird, meistens ein Platzhalter wie **Zug 1 › Via** |
-| **Zerlegen** | **Trennzeichen**: an jedem Trennzeichen schneiden. **Zeichenweise**: jedes Zeichen einzeln. Ab Version **APP-VERSION-NEU** der App |
+| **Zerlegen** | **Trennzeichen**: an jedem Trennzeichen schneiden. **Zeichenweise**: jedes Zeichen einzeln. Ab Version **v1.0.47-beta** der App |
 | **Trennzeichen** | Das Zeichen oder die Zeichen zwischen zwei Einträgen |
 | **Variable** | Der Name des Platzhalters für den einzelnen Eintrag. Erlaubt sind Buchstaben, Ziffern und der Unterstrich `_` |
 | **Höchstzahl** (unter **Erweitert**) | So viele Einträge werden höchstens gezeichnet, der Rest entfällt. Ohne Angabe sind es 20 |
@@ -105,7 +105,7 @@ In einer Wiederholung können mehrere Ebenen liegen, zum Beispiel vor jedem Halt
 
 ### Den Zähler i auch im Text verwenden
 
-Ab Version **APP-VERSION-NEU** der App gilt **i** nicht nur in Positionen, sondern auch in Texten, Farben und Bedingungen. So nummerierst du die Halte durch:
+Ab Version **v1.0.47-beta** der App gilt **i** nicht nur in Positionen, sondern auch in Texten, Farben und Bedingungen. So nummerierst du die Halte durch:
 
 1. Wähle den Text in der Wiederholung aus und klicke im Feld **Inhalt** ganz nach vorn
 2. Klicke auf **+ Platzhalter** und wähle unter **Variablen** den Eintrag **i**
@@ -121,7 +121,7 @@ Vor dem ersten Halt steht jetzt eine 1, vor dem zweiten eine 2. Ohne den Filter 
 
 Mit **Zeichenweise** schneidet die Wiederholung den Text nicht an einem Trennzeichen, sondern nimmt jedes Zeichen für sich, auch Leerzeichen. Das brauchst du vor allem für die **Wagenreihung**: Dort steht jeder Buchstabe für einen Wagen.
 
-> **Wichtig:** Für **Zeichenweise** brauchst du die App ab Version **APP-VERSION-NEU** und auf dem Anzeiger die Firmware **3.3.23-beta** oder neuer. Ältere Firmware zeigt solche Templates falsch an.
+> **Wichtig:** Für **Zeichenweise** brauchst du die App ab Version **v1.0.47-beta** und auf dem Anzeiger die Firmware **3.3.23-beta** oder neuer. Ältere Firmware zeigt solche Templates falsch an.
 
 ### Wie die Wagenreihung im Template ankommt
 
@@ -152,7 +152,7 @@ So entsteht eine einfache Wagenreihung, hier mit den drei Wagentypen `a`, `b` un
 
 > **Hinweis:** Rechts bei der Regel prüft der Editor nur das **erste** Zeichen. Dort kann also „Trifft mit den Testdaten nicht zu“ stehen, obwohl weiter hinten passende Wagen gezeichnet werden. Verlass dich hier auf die Leinwand.
 
-{% comment %} SCREENSHOT wiederholung-zeichenweise.png (ganzer Editor: Wiederholung mit den drei Fällen a, b, c ausgeklappt, Wiederholung ausgewählt, rechts Zeichenweise und Variable wagen, Leinwand mit abbbc) {% endcomment %}
+![Der Editor mit der Wagenreihung: links die Wiederholung mit den drei Fällen für die Wagen b, a und c, auf der Leinwand ein Zug aus fünf Wagen, rechts ist Zeichenweise gewählt und als Variable wagen eingetragen](wiederholung-zeichenweise.png)
 
 Für Abschnitte und Wagennummern gibt es den Filter **Zeichen an Stelle**: Mit `i` als Stelle holt er aus einer anderen Zeile genau das Zeichen, das zum gerade gezeichneten Wagen gehört. Siehe [Platzhalter und Textumformungen](platzhalter.md#die-filter-im-überblick).
 
