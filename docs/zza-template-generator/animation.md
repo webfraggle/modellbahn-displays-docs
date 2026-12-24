@@ -71,7 +71,7 @@ Ist eine Ebene ausgewählt, die nur in bestimmten Frames erscheint, markiert die
 Beispiel: Das Warnzeichen soll blinken.
 
 1. Schalte die Animation **Blinken** ein (6 Frames, je 0,5 s)
-2. Setze das Warnzeichen in eine Bedingung: rechte Maustaste auf die Ebene, **In Bedingung setzen**. Liegt es schon in einer, nimm diese
+2. Setze das Warnzeichen in eine eigene Bedingung: rechte Maustaste auf die Ebene, **In Bedingung setzen**. Das geht auch, wenn es schon in einer Bedingung liegt. Dann steckt die neue Bedingung in der alten
 3. Klicke in der Liste auf die Kopfzeile **Wenn** der Bedingung
 4. Klicke rechts auf **+ In Frames**. Es erscheint eine Reihe mit den Kästchen **1** bis **6**
 5. Zuerst ist nur Kästchen **1** blau. Klicke die weiteren Frames an, in denen das Warnzeichen zu sehen sein soll, hier **3** und **5**. Ein blaues Kästchen bedeutet sichtbar, ein zweiter Klick nimmt es wieder heraus. Darunter steht dann „Sichtbar in 3 von 6 Frames“
@@ -79,6 +79,8 @@ Beispiel: Das Warnzeichen soll blinken.
 ![Rechts die Regeln einer Bedingung: die Regel Zug 1 › Hinweis ist nicht leer und darunter die Regel In Frames mit sechs Kästchen, von denen 1, 3 und 5 blau sind, darunter Sichtbar in 3 von 6 Frames](animation-in-frames.png){: style="max-width: 50%;" }
 
 Oben steht jetzt **Wenn alle Regeln zutreffen**: Das Warnzeichen erscheint nur noch, wenn ein Hinweis da ist **und** einer der gewählten Frames läuft: eine halbe Sekunde an, eine halbe Sekunde aus. Mit **Abspielen** in der Zeitleiste siehst du es blinken.
+
+> **Wichtig:** Nimm für das Blinken keine Bedingung, die einen Fall **Sonst** hat, so wie die Bedingung für den Hinweis in [Dein erstes Template](erstes-template.md). In den Frames, in denen der Fall **Wenn** nicht gilt, wird dann der Fall **Sonst** gezeichnet. Statt zu blinken, wechseln Warnzeichen und Hinweis dann mit dem ab, was unter **Sonst** steht, zum Beispiel mit der Uhrzeit. Eine eigene Bedingung nur für das Warnzeichen hat keinen Fall **Sonst**.
 
 > **Hinweis:** **+ In Frames** gibt es nur, wenn das Template eine Animation mit höchstens 24 Frames hat. Bei der Laufschrift (125 Frames) fehlt es.
 
@@ -134,8 +136,6 @@ Uhrzeit und Uhrzeiger laufen in einer Animation von selbst mit: In jedem Frame i
 Ein Template hat nur einen Takt. Soll etwas schnell laufen (Laufschrift) und etwas anderes langsam wechseln (Seitenwechsel), wählst du den schnellen Takt. Das langsame Wechseln geht dann nicht mehr mit **+ In Frames**, sondern nur mit einer Formel. Das ist etwas für Fortgeschrittene: Der Bauplan zählt die Frames im Platzhalter **Frame-Nummer (ab 0)** der Gruppe **Animation**, und eine Bedingung wie „Frame-Nummer geteilt durch 6, gerundet, Rest 2 ist gleich 0“ schaltet etwa alle halbe Sekunde um.
 
 > **Tipp:** Die Templates **Demo Laufschrift DB** und **Weihnachts-Countdown 1.05"** auf [gen.yuv.de](https://gen.yuv.de) zeigen, wie schnelle und langsame Bewegungen zusammengehen.
-
-{% comment %} OFFEN-45: Sind „Demo Laufschrift DB“ (scroll-db-105-v1) und „Weihnachts-Countdown 1.05"“ (xmas-countdown-105-v1) auf gen.yuv.de veröffentlicht? (Nur im Generator-Repo geprüft.) {% endcomment %}
 
 ---
 

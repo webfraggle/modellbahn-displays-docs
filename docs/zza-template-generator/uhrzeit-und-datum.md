@@ -90,11 +90,11 @@ Uhrzeit und Datum rechnet der ZZA Template Generator in der **Zeitzone** aus den
 
 ## Die Uhr auf dem Anzeiger
 
-Auf dem Anzeiger zeigt jedes Bild die Uhrzeit des Anzeigers in dem Moment, in dem er es zeichnet. Benutzt dein Template die Uhrzeit, zeichnet der Anzeiger das Bild von selbst neu, sobald sich die Minute ändert. Kommen Sekunden vor, zum Beispiel mit **Uhrzeit HH:mm:ss**, zeichnet er es jede Sekunde neu.
+Auf dem Anzeiger zeigt jedes Bild die Uhrzeit des Anzeigers in dem Moment, in dem er es zeichnet. Benutzt dein Template die Uhrzeit, zeichnet der Anzeiger das Bild von selbst neu, sobald sich die Minute ändert. Kommen Sekunden vor, zum Beispiel mit **Uhrzeit HH:mm:ss** oder einem Uhrzeiger, der sich mit den Sekunden dreht, zeichnet er es jede Sekunde neu.
 
-Das Datum stimmt, sobald der Anzeiger die Uhrzeit aus dem Internet hat.
+Das Datum stimmt, sobald der Anzeiger die Uhrzeit aus dem Internet hat. Ohne Internetzeit zeigt ein Anzeiger mit älterer Firmware als Datum den 1.1.2026.
 
-{% comment %} OFFEN-43: Die Uhr auf dem Gerät mit einem exportierten Template prüfen: (1) Welche Uhr gilt, wenn am Anzeiger eine Modellbahnuhr eingestellt ist, die Modellbahnzeit oder die echte Zeit? (2) Was zeigt das Datum ohne Internetzeit (laut Generator-Spezifikation bei älterer Firmware der 1.1.2026)? (3) Laut Spezifikation zeichnet das Gerät ein Standbild mit Sekunden jede Sekunde neu; der Editor sagt bei Uhrzeigern dagegen „Ohne Animation steht der Zeiger still, bis die Anzeige neue Daten bekommt“. Was stimmt auf dem Gerät? {% endcomment %}
+{% comment %} OFFEN-43: Die Uhr auf dem Gerät mit einem exportierten Template prüfen: (1) Welche Uhr gilt, wenn am Anzeiger eine Modellbahnuhr eingestellt ist, die Modellbahnzeit oder die echte Zeit? (2) Datum ohne Internetzeit (1.1.2026 laut Spezifikation) und (3) Neuzeichnen jede Sekunde auch bei Zeigern mit now.second (laut Code: ClockGranularity berücksichtigt rotate) am Gerät bestätigen. Der Editor-Hinweis „Ohne Animation steht der Zeiger still, bis die Anzeige neue Daten bekommt“ (le-props.js) ist fürs Gerät vermutlich veraltet. {% endcomment %}
 
 ---
 

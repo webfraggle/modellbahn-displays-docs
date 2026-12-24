@@ -2,7 +2,7 @@
 title: Problembehebung
 layout: anleitung
 parent: ZZA Template Generator
-nav_order: 11
+nav_order: 12
 ---
 
 # Problembehebung
@@ -24,10 +24,11 @@ Hier stehen die häufigsten Stolperstellen mit dem ZZA Template Generator auf ei
 
 | Problem | Lösung |
 |---|---|
-| Der Mac sagt, die App könne nicht geöffnet werden | Starte sie beim ersten Mal mit der rechten Maustaste und **Öffnen**, siehe [Einstieg](einstieg.md#der-erste-start-am-mac) |
+| Der Mac sagt, die App könne nicht geöffnet werden | Ab macOS 15 gibst du sie unter **Systemeinstellungen** → **Datenschutz & Sicherheit** mit **Dennoch öffnen** frei, bei älteren Versionen startest du sie mit der rechten Maustaste und **Öffnen**. Siehe [Einstieg](einstieg.md#der-erste-start-am-mac) |
+| Statt des Fensters der App öffnet sich der Browser | Unter Windows fehlt die Komponente **WebView2**. Die App läuft dann im Browser und funktioniert dort genauso. Für das eigene Fenster installiere **Microsoft Edge WebView2** von der Seite von Microsoft |
 | Windows zeigt „Der Computer wurde durch Windows geschützt“ | Klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen** |
-| Ein heruntergeladenes Template fehlt in der Galerie | Der Ordner muss direkt in `templates` liegen, so heißen wie das Template (nur Kleinbuchstaben, Ziffern und Bindestriche) und die Datei `template.yaml` direkt enthalten. Ordnernamen wie `sbb-105-v1 (1)` oder ein Ordner im Ordner werden übergangen |
-| Die Galerie zeigt statt **ZZA Standard hell 1.05"** nur ein Template namens **default** | Neben der App lag kein Ordner `templates` mit Templates. Die App hat deshalb eine Kopie des Beispiels im Ordner `default` angelegt. Lege den mitgelieferten Ordner `templates` direkt neben die App |
+| Ein heruntergeladenes Template fehlt in der Galerie | Der Ordner muss direkt in `templates` liegen, so heißen wie das Template (nur Kleinbuchstaben, Ziffern und Bindestriche) und die Datei `template.yaml` direkt enthalten. Ordnernamen mit Großbuchstaben oder wie `sbb-105-v1 (1)` und ein Ordner im Ordner werden stillschweigend übergangen |
+| Die Galerie zeigt statt **ZZA Standard hell 1.05"** nur ein Template namens **default** | Neben der App lag kein Ordner `templates` mit Templates. Die App hat deshalb eine Kopie des Beispiels im Ordner `default` angelegt. Lege den mitgelieferten Ordner `templates` direkt neben die App. Am Mac kann auch die noch aktive Sperre für heruntergeladene Programme der Grund sein, siehe [Einstieg](einstieg.md#der-erste-start-am-mac) |
 | Der Editor lässt sich nicht finden | Klicke in der Galerie auf das Template und auf der Vorschauseite unter dem Bild auf **Bearbeiten** |
 
 ---
@@ -66,6 +67,8 @@ Hier stehen die häufigsten Stolperstellen mit dem ZZA Template Generator auf ei
 | Eine Ebene bleibt sichtbar, obwohl die Bedingung nicht zutrifft | Die Klammer oder eine Ebene darin ist ausgewählt. Klicke auf **Echte Ansicht** über der Leinwand oder drücke **Esc** |
 | Der falsche Fall wird gezeichnet | Ein Fall weiter oben trifft auch zu. Setze den genaueren Fall nach oben |
 | Die Regel trifft nie zu | Groß- und Kleinschreibung und Leerzeichen im Vergleichswert prüfen |
+| Eine Regel mit **ist höchstens** trifft zu, obwohl das Feld leer ist | So ist es gedacht: Ein leeres Feld oder ein Text ohne Zahl gilt nicht als größer. Ergänze die Regel „ist nicht leer“ |
+| Ein Warnzeichen blinkt nicht, sondern wechselt mit etwas anderem ab | Seine Bedingung hat einen Fall **Sonst**. Setze das Warnzeichen in eine eigene Bedingung, siehe [Blinken](animation.md#blinken) |
 | **+ In Frames** fehlt | Das Template hat keine Animation oder mehr als 24 Frames |
 | Die Laufschrift steht still | Der Text passt in die Textbox, die Textbox hat keine Breite, oder dem Template fehlt die Animation |
 | Ein Uhrzeiger bewegt sich in der Vorschau nicht | Schalte unter **Template** die Animation **Uhr** ein |

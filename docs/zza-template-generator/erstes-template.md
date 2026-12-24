@@ -65,7 +65,7 @@ Der Editor hat drei Bereiche:
 - **In der Mitte** liegt die **Leinwand**. Sie zeigt dein Bild so, wie es später auf dem Anzeiger aussieht. Mit **1×** bis **4×** darüber stellst du die Vergrößerung ein
 - **Rechts** stehen die **Eigenschaften** der Ebene, die du gerade ausgewählt hast, zum Beispiel Farbe, Position und Größe. Ist keine Ebene ausgewählt, stehen dort die Einstellungen des ganzen Templates, wie im Bild
 
-Die Leinwand zeichnet dein Template mit Beispielzügen, den **Testdaten**. Das neue Template bringt drei Züge ab Fulda mit: ICE 583 nach München Hbf um 10:46 mit 5 Minuten Verspätung und dem Hinweis „Ohne Bordrestaurant“, danach ICE 578 nach Hamburg-Altona und RE 50 nach Frankfurt(M) Hbf.
+Die Leinwand zeichnet dein Template mit Beispielzügen, den **Testdaten**. Das neue Template bringt drei Züge mit: ICE 583 nach München Hbf um 10:46 mit 5 Minuten Verspätung und dem Hinweis „Ohne Bordrestaurant“, danach ICE 578 nach Hamburg-Altona und RE 50 nach Frankfurt(M) Hbf.
 
 > **Tipp:** Geht etwas daneben, nimmt **Strg+Z** (am Mac **⌘Z**) den letzten Schritt zurück. Eine Ebene löschst du, indem du sie in der Liste anklickst und **Entf** drückst (am Mac die Löschtaste).
 
@@ -101,6 +101,8 @@ Ohne Schrift kann der Editor keinen Text zeichnen. Eine Schrift kommt in zwei Sc
 2. Klicke auf **Hochladen …** und wähle `Roboto-Bold.ttf` aus dem Ordner `templates/zza-default-105-v1`
 3. Klicke noch einmal auf **Hochladen …** und wähle `RobotoCondensed-Regular.ttf`
 4. Klicke auf den Reiter **Ebenen**, um zur Liste zurückzukehren
+
+> **Tipp:** Später geht es auch ohne den Umweg über den Reiter **Dateien**: Im Abschnitt **Schriften** steht neben **Datei** der Link **Hochladen …**.
 
 **Eintragen:**
 
@@ -314,7 +316,7 @@ Für den Anzeiger klickst du auf **Für ZZA exportieren**. Die App fragt, wo sie
 
 > **Hinweis:** Lass die Datei so, wie sie ist. Du brauchst sie **nicht zu entpacken**.
 
-{% comment %} OFFEN-39: Export und Installation des Templates sind am Gerät noch nicht gegengeprüft (nur der Export selbst). Auch prüfen: wie das Speichern-Fenster im App-Fenster aussieht. {% endcomment %}
+{% comment %} OFFEN-39: Installation des exportierten Templates am Gerät noch nicht gegengeprüft (nur der Export selbst). Im App-Fenster öffnet der Export den Dialog „Speichern unter“ mit dem Vorschlag <name>-zza.zip (laut Code, internal/desktop/save.go). {% endcomment %}
 
 ---
 
