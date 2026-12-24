@@ -32,7 +32,7 @@ Der Anzeiger schickt dem Template für jedes Gleis die Angaben von bis zu drei Z
 | **Via** | Unterwegshalte | `Würzburg Hbf - Nürnberg Hbf` |
 | **Verspätung** | Verspätung in Minuten | `5` |
 | **Hinweis** | Hinweistext | `Ohne Bordrestaurant` |
-| **Reihung** | Wagenreihung, meist leer | |
+| **Reihung** | Wagenreihung, meist leer, siehe [Wiederholung](wiederholung.md#zeichenweise-jedes-zeichen-einzeln) | |
 | **Gleis** | Gleisnummer, einmal je Gleis | `6` |
 
 Dazu kommen die Gruppen **Uhr/Datum** (siehe [Uhrzeit und Datum](uhrzeit-und-datum.md)) und **Animation** (siehe [Animation](animation.md)).
@@ -98,6 +98,12 @@ Die Liste der Filter ist in vier Gruppen geteilt.
 | **Bereich entfernen** | Entfernt alles zwischen zwei Zeichen, die Zeichen mit | `Halt {110}` mit `{` und `}` → `Halt ` |
 | **voranstellen** | Setzt einen Text davor | `5` mit `+` → `+5` |
 | **anhängen** | Hängt einen Text an | `5` mit ` min` → `5 min` |
+| **Zeichen an Stelle** | Nur ein einzelnes Zeichen. Gezählt wird ab 0, das erste Zeichen hat also die Stelle 0 | `ICE 583` mit `4` → `5` |
+| **Anzahl Zeichen** | Zählt die Zeichen, Leerzeichen mit | `ICE 583` → `7` |
+
+> **Hinweis:** **Zeichen an Stelle** und **Anzahl Zeichen** gibt es ab Version **APP-VERSION-NEU** der App. Auf dem Anzeiger brauchen sie die Firmware **3.3.23-beta** oder neuer.
+
+Hat der Text an der gewählten Stelle kein Zeichen mehr, bleibt der Platzhalter leer. In einer [Wiederholung](wiederholung.md) kannst du als Stelle auch den Zähler `i` eintragen.
 
 **Muster**
 

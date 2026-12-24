@@ -2,7 +2,7 @@
 title: Exportieren und auf den Anzeiger bringen
 layout: anleitung
 parent: ZZA Template Generator
-nav_order: 10
+nav_order: 11
 ---
 
 # Exportieren und auf den Anzeiger bringen
