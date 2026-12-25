@@ -54,22 +54,37 @@ Was die KI baut, ist ein ganz normales Template. Du siehst es in der Galerie der
 
 Das KI-Programm muss wissen, wo die App liegt. Dafür brauchst du den **Pfad**, also die genaue Adresse der Programmdatei auf deinem Computer.
 
-> **Tipp:** Der entpackte Ordner heißt zum Beispiel `zza-windows-x64-v1.0.45-beta`, die Versionsnummer steckt also im Pfad. Leg die App deshalb vorher in einen eigenen Ordner **ohne** Versionsnummer, zum Beispiel `Dokumente\zza`, und den Ordner `templates` direkt daneben. Bei einer neuen Version ersetzt du dann nur `zza.exe` (am Mac `zza.app`) in diesem Ordner. Der Pfad bleibt gleich, und du musst in Claude oder ChatGPT nichts ändern.
+### Zuerst: ein fester Ordner für die App
+
+Der entpackte Ordner trägt die Versionsnummer im Namen, zum Beispiel `zza-windows-x64-v1.0.45-beta`. Damit würde sich der Pfad mit jeder neuen Version ändern. Gib der App deshalb einen eigenen Ordner **ohne** Versionsnummer:
+
+1. Lege in **Dokumente** einen Ordner `zza` an
+2. Verschiebe die App (`zza.app` am Mac, `zza.exe` unter Windows) in diesen Ordner
+3. Verschiebe den Ordner `templates` direkt daneben
+
+Bei einer neuen Version beendest du Claude oder ChatGPT, ersetzt nur die App in diesem Ordner und startest das KI-Programm wieder. Deine Templates bleiben liegen, und der Pfad bleibt gleich.
 
 ### Am Mac
 
-Am Mac steckt das eigentliche Programm **in** `zza.app`, im Unterordner `Contents/MacOS`.
+`zza.app` sieht aus wie eine Datei, ist am Mac aber ein Ordner. Das eigentliche Programm liegt darin. Der Pfad braucht deshalb noch einen Zusatz am Ende.
 
 1. Öffne im Finder den Ordner, in dem `zza.app` liegt
 2. Halte die **Wahltaste** (⌥) gedrückt und klicke mit der rechten Maustaste auf `zza.app`
 3. Wähle **„zza.app“ als Pfadname kopieren**
-4. Füge den Pfad in ein leeres Dokument von **TextEdit** ein und hänge hinten `/Contents/MacOS/zza` an
+4. Füge den Pfad in ein leeres Dokument von **TextEdit** ein
+5. Hänge **direkt dahinter**, ohne Leerzeichen, diesen Zusatz an:
+
+   ```
+   /Contents/MacOS/zza
+   ```
 
 Das Ergebnis sieht so aus, nur mit deinem Benutzernamen und Ordner:
 
 ```
 /Users/deinname/Documents/zza/zza.app/Contents/MacOS/zza
 ```
+
+> **Wichtig:** Der Pfad endet auf `/zza`, nicht auf `zza.app`. Fehlt der Zusatz, meldet Claude **Fehlgeschlagen** und „No executable file at …/zza.app“.
 
 ### Unter Windows
 
@@ -337,9 +352,10 @@ Die KI kann Schriften verwenden, die schon in einem deiner Templates stecken. Ei
 |---|---|
 | **zza** steht nicht unter **Lokale MCP-Server** | Meist enthält die Datei `claude_desktop_config.json` einen Schreibfehler, und Claude kann sie nicht lesen. Prüfe: Komma hinter dem bisher letzten Eintrag? Keine doppelten Anführungszeichen `""` um den Pfad? Unter Windows `\\` statt `\` im Pfad? Nur gerade Anführungszeichen `"`, keine geschwungenen? Speichern nicht vergessen und Claude danach neu starten. Vergleiche das Ende der Datei mit dem Bild unter [Den ZZA Template Generator eintragen](#den-zza-template-generator-eintragen) |
 | **zza** steht da, aber nicht mit **Läuft** | Klicke bei **zza** auf **Protokolle anzeigen**. Häufigste Ursachen: Der Pfad stimmt nicht (Tippfehler, App inzwischen verschoben) oder am Mac fehlt [Schritt 2](#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Am Mac muss der Pfad auf `/Contents/MacOS/zza` enden |
+| Claude meldet „No executable file at …/zza.app“ | Dem Pfad fehlt das Ende. Hänge in der Datei `claude_desktop_config.json` hinter `zza.app` noch `/Contents/MacOS/zza` an, speichere und starte Claude neu, siehe [Schritt 1](#am-mac) |
 | ChatGPT weiß nichts vom ZZA Template Generator | Schalte oben links auf den Bereich **Codex** um. Prüfe in den Einstellungen unter **Plugins**, ob **zza** in der Liste steht und eingeschaltet ist. Öffne den Eintrag und prüfe **Befehl zum Starten** (ohne Anführungszeichen) und **Argumente** (`mcp`). Starte danach einen **Neuen Chat** |
 | Du hast es mit ChatGPT im Browser versucht | Dort geht es nicht. Nimm die **ChatGPT-App** für den Computer |
 | Die KI hat ein Template gebaut, die App zeigt es nicht | Die KI arbeitet im Ordner `templates` direkt neben der App. Prüfe, ob die App, die du startest, und der eingetragene Pfad zur selben App gehören. Wechsle in der App zur **Galerie** |
 | Die KI kann ein Bild über den Pfad nicht öffnen | Nenne den Pfad ohne Anführungszeichen und prüfe ihn auf Tippfehler |
 | Die KI schreibt, ein Zeichen sei nicht erlaubt | Der Anzeiger kennt nur Zeichen aus westeuropäischen Sprachen (Latin-1). Ersetze das Zeichen, zum Beispiel einen langen Gedankenstrich durch einen normalen Bindestrich |
-| Nach einer neuen Version der App startet **zza** nicht mehr | Am Mac die Sperre noch einmal aufheben, siehe [Schritt 2](#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Liegt die neue Version an einem anderen Ort, trage den neuen Pfad ein, oder ersetze nur die App im bisherigen Ordner, siehe Tipp unter [Schritt 1](#schritt-1-den-pfad-zur-app-kopieren) |
+| Nach einer neuen Version der App startet **zza** nicht mehr | Am Mac die Sperre noch einmal aufheben, siehe [Schritt 2](#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Liegt die neue Version an einem anderen Ort, trage den neuen Pfad ein, oder ersetze nur die App im bisherigen Ordner, siehe [Schritt 1](#zuerst-ein-fester-ordner-für-die-app) |
