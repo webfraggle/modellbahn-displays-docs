@@ -101,7 +101,7 @@ Die Liste der Filter ist in vier Gruppen geteilt.
 | **Zeichen an Stelle** | Nur ein einzelnes Zeichen. Gezählt wird ab 0, das erste Zeichen hat also die Stelle 0 | `ICE 583` mit `4` → `5` |
 | **Anzahl Zeichen** | Zählt die Zeichen, Leerzeichen mit | `ICE 583` → `7` |
 
-> **Hinweis:** **Zeichen an Stelle** und **Anzahl Zeichen** gibt es ab Version **v1.0.47-beta** der App. Auf dem Anzeiger brauchen sie die Firmware **3.3.23-beta** oder neuer.
+> **Hinweis:** **Zeichen an Stelle** und **Anzahl Zeichen** gibt es ab Version **v1.0.48-beta** der App. Auf dem Anzeiger brauchen sie die Firmware **3.3.23-beta** oder neuer.
 
 Hat der Text an der gewählten Stelle kein Zeichen mehr, bleibt der Platzhalter leer. In einer [Wiederholung](wiederholung.md) kannst du als Stelle auch den Zähler `i` eintragen.
 
