@@ -11,7 +11,7 @@ Ein Template ist ein fertiges Layout für deinen Zugzielanzeiger: Deine Züge er
 
 ![Übersicht aller 28 Templates in vier Reihen, jedes Bild zeigt die beiden Displays eines Gleises übereinander: unter anderem Anzeigen im Stil von Deutscher Bahn, SBB, ÖBB, Rhätischer Bahn, Londoner und New Yorker U-Bahn, Pariser Metro, eine Bahnhofsuhr, eine Faltblatt-Anzeige und zwei Weihnachtsmotive; unter jedem Bild steht der Name des Templates](templates-mosaik.png)
 
-> **Gilt für:** Templates gibt es ab Firmware **3.3.x** auf Controllern mit **1,05"-Displays**. Welche Version dein Controller hat und wie du sie aktualisierst, steht unter [Controller aktualisieren](../allgemein/controller-aktualisieren-wlan.md).
+> **Gilt für:** Templates gibt es ab Firmware **3.3.x** auf Controllern mit **1,05"-Displays**. Welche Version dein Controller hat und wie du sie aktualisierst, steht unter [Controller aktualisieren](../allgemein/controller-aktualisieren-wlan.md). Einzelne Templates brauchen eine neuere Version, siehe [Welche Firmware ein Template braucht](#welche-firmware-ein-template-braucht).
 
 ## Inhalt
 {: .no_toc .text-delta }
@@ -84,6 +84,19 @@ Das Template gilt in den Anzeigearten, die Züge zeigen. Es tritt dort an die St
 
 Möchtest du die eingebaute Zugtafel zurück, wähle im Feld **Template** den Eintrag **— keins —** und speichere.
 
+## Welche Firmware ein Template braucht
+
+Die meisten Templates laufen ab Firmware 3.3.x. Zwei Funktionen brauchen eine neuere Version:
+
+| Funktion | Firmware | Mit älterer Firmware |
+|---|---|---|
+| **Laufschrift**, zum Beispiel lange Hinweise | ab **3.3.21-beta** | Der Text steht still |
+| **Wagenreihung**, zurzeit nur im Template **DB V4 5X2** | ab **3.3.23-beta** | Das Template wird falsch angezeigt |
+
+Die Wagenreihung trägst du beim Zug im Feld **Hinweis** ein, am einfachsten mit dem Wagenstand-Editor. Das ist unter [Wagenreihung darstellen](wagenreihung.md) beschrieben.
+
+> **Tipp:** Wechselt ein Template mit langer Laufschrift nur zögernd zum nächsten Zug, hilft ebenfalls die Firmware **3.3.23-beta** oder neuer. Damit erscheint das neue Bild sofort, vorher blieb das alte bis zu 25 Sekunden stehen.
+
 ## Templates und das Komplett-Backup
 
 Installierte Templates sind im **Komplett-Backup** enthalten. Sicherst du vor einem Update alles in eine Datei, kommen die Templates beim Wiederherstellen mit zurück. Mehr dazu unter [Sichern und wiederherstellen](backup.md).
@@ -98,4 +111,6 @@ Installierte Templates sind im **Komplett-Backup** enthalten. Sicherst du vor ei
 | In den Einstellungen des Gleises fehlt das Feld **Template** | Die Firmware unterstützt keine Templates, oder der Controller war gerade beschäftigt. Schließe das Fenster und öffne es noch einmal |
 | Im Feld **Template** steht hinter dem Namen **(nicht installiert)** | Das Template wurde vom Controller gelöscht. Installiere es erneut oder wähle ein anderes |
 | Das Display zeigt die eingebaute Zugtafel statt des Templates | Der Anzeiger konnte das Template gerade nicht laden oder zeichnen. Er versucht es nach 60 Sekunden von selbst noch einmal |
+| **DB V4 5X2** wird falsch angezeigt | Es braucht die Firmware **3.3.23-beta** oder neuer. Aktualisiere den Controller |
+| Im Template fehlt die Wagenreihung | Nur **DB V4 5X2** zeichnet sie. Hast du es schon länger installiert, lade das Paket neu herunter und installiere es noch einmal |
 | Eine Animation läuft langsamer als in der Vorschau auf gen.yuv.de | Zeigen beide Gleise gleichzeitig eine Animation, spielt der Anzeiger sie langsamer ab |

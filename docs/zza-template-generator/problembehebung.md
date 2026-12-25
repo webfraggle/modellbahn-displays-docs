@@ -2,7 +2,7 @@
 title: Problembehebung
 layout: anleitung
 parent: ZZA Template Generator
-nav_order: 12
+nav_order: 13
 ---
 
 # Problembehebung
@@ -60,7 +60,7 @@ Hier stehen die häufigsten Stolperstellen mit dem ZZA Template Generator auf ei
 
 ---
 
-## Bedingungen und Animation
+## Bedingungen, Wiederholung und Animation
 
 | Problem | Lösung |
 |---|---|
@@ -69,6 +69,7 @@ Hier stehen die häufigsten Stolperstellen mit dem ZZA Template Generator auf ei
 | Die Regel trifft nie zu | Groß- und Kleinschreibung und Leerzeichen im Vergleichswert prüfen |
 | Eine Regel mit **ist höchstens** trifft zu, obwohl das Feld leer ist | So ist es gedacht: Ein leeres Feld oder ein Text ohne Zahl gilt nicht als größer. Ergänze die Regel „ist nicht leer“ |
 | Ein Warnzeichen blinkt nicht, sondern wechselt mit etwas anderem ab | Seine Bedingung hat einen Fall **Sonst**. Setze das Warnzeichen in eine eigene Bedingung, siehe [Blinken](animation.md#blinken) |
+| Eine Wiederholung zeichnet alle Einträge übereinander | In der Position fehlt der Zähler **i**, siehe [Wiederholung](wiederholung.md#jeden-halt-eine-zeile-tiefer) |
 | **+ In Frames** fehlt | Das Template hat keine Animation oder mehr als 24 Frames |
 | Die Laufschrift steht still | Der Text passt in die Textbox, die Textbox hat keine Breite, oder dem Template fehlt die Animation |
 | Ein Uhrzeiger bewegt sich in der Vorschau nicht | Schalte unter **Template** die Animation **Uhr** ein |

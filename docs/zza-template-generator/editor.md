@@ -84,7 +84,7 @@ Dein Bild besteht aus Ebenen, die übereinanderliegen wie Folien. Jede Ebene ist
 | **Bild** | Ein PNG- oder JPG-Bild aus dem Ordner des Templates, zum Beispiel ein Logo |
 | **Rechteck** | Eine Farbfläche, ein Balken oder eine Linie |
 | **Bedingung** | Eine Klammer für Ebenen, die nur manchmal erscheinen, siehe [Bedingungen](bedingungen.md) |
-| **Wiederholung** | Ebenen, die für jeden Eintrag einer Liste gezeichnet werden. Für Fortgeschrittene |
+| **Wiederholung** | Ebenen, die für jeden Eintrag einer Liste gezeichnet werden, zum Beispiel die Halte untereinander, siehe [Wiederholung](wiederholung.md) |
 | **Spiegeln / Kopieren** | Setzt einen Teil des Bildes an eine andere Stelle, zum Beispiel die obere Hälfte nach unten, siehe [Bilder, Formen und Drehung](bilder-formen-drehung.md) |
 
 ![Das geöffnete Menü von + Ebene mit den Einträgen Text, Bild, Rechteck, Bedingung, Wiederholung und Spiegeln / Kopieren, jeweils mit einer kurzen Erklärung](editor-plus-ebene.png){: style="max-width: 50%;" }
@@ -102,7 +102,7 @@ Die neue Ebene landet in der Liste über der Ebene, die gerade ausgewählt ist. 
 - **Größe ändern:** Ziehe an den kleinen Quadraten am Rahmen. Das geht bei Rechtecken, Bildern und bei Texten mit Textbox
 - **Genaue Werte:** Rechts unter **Eigenschaften** tippst du Zahlen direkt ein, zum Beispiel bei **Position** in die Felder **X** (Abstand von links) und **Y** (Abstand von oben). Mit **Enter** übernimmst du den Wert
 
-> **Hinweis:** Neben manchen Zahlenfeldern steht **fx**. Damit lässt sich ein Wert berechnen statt fest eintragen, zum Beispiel „rechts neben der Zugnummer“. Eine Ebene mit berechneter Position trägt in der Liste ein **fx** und am Rahmen ein Schloss. In dieser Richtung lässt sie sich nicht ziehen. Für den Anfang brauchst du **fx** nicht.
+> **Hinweis:** Neben manchen Zahlenfeldern steht **fx**. Damit lässt sich ein Wert berechnen statt fest eintragen, zum Beispiel „rechts neben der Zugnummer“. Eine Ebene mit berechneter Position trägt in der Liste ein **fx** und am Rahmen ein Schloss. In dieser Richtung lässt sie sich nicht ziehen. Für den Anfang brauchst du **fx** nicht. Wichtig wird es bei einer [Wiederholung](wiederholung.md).
 
 ### Umbenennen, duplizieren, löschen
 

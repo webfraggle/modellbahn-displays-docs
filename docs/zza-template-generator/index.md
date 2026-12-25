@@ -27,6 +27,7 @@ Die Kapitel bauen aufeinander auf. Fang oben an, die weiteren Kapitel kannst du 
 - [Uhrzeit und Datum](uhrzeit-und-datum.md) — eine Uhr, das Datum und der Wochentag auf der Anzeige
 - [Bilder, Formen und Drehung](bilder-formen-drehung.md) — Rechtecke, Bildgröße, Drehung, Uhrzeiger und die Kopie für die zweite Seite
 - [Animation](animation.md) — Blinken, Seitenwechsel, Laufschrift und laufende Uhren
+- [Wiederholung](wiederholung.md) — Listen zeichnen: die Halte untereinander oder die Wagenreihung Wagen für Wagen
 - [Exportieren und auf den Anzeiger bringen](exportieren.md) — die ZZA-Ansicht, das Paket für den Anzeiger und was „nicht ZZA-kompatibel“ bedeutet
 - [Templates mit KI bauen](ki-assistent.md) — Claude oder ChatGPT mit der App verbinden und Templates in normalen Sätzen beschreiben
 - [Problembehebung](problembehebung.md) — die häufigsten Stolperstellen auf einen Blick

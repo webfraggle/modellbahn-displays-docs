@@ -119,9 +119,7 @@ Darunter stellst du ein:
 
 > **Hinweis:** Der Text läuft nur, wenn er breiter ist als die Textbox. Ein kurzer Hinweis, der hineinpasst, steht still. So läuft bei echten Anzeigern auch nur, was zu lang ist.
 
-> **Hinweis:** Die Laufschrift braucht auf dem Anzeiger eine aktuelle Firmware. Ältere Firmware zeigt den Text stehend.
-
-{% comment %} OFFEN-44: Ab welcher Firmware-Version läuft die Laufschrift auf dem Anzeiger? (Generator-Spezifikation: „Firmware mit dem Kern ab November 2026“) {% endcomment %}
+> **Hinweis:** Die Laufschrift braucht auf dem Anzeiger die Firmware **3.3.21-beta** oder neuer. Ältere Firmware zeigt den Text stehend. Wie du den Controller aktualisierst, steht unter [Controller aktualisieren](../allgemein/controller-aktualisieren-wlan.md).
 
 ---
 
@@ -142,6 +140,7 @@ Ein Template hat nur einen Takt. Soll etwas schnell laufen (Laufschrift) und etw
 ## Was du auf dem Anzeiger beachten musst
 
 - Zeigen beide Gleise eines Anzeigers gleichzeitig eine Animation, spielt der Anzeiger sie langsamer ab als die Vorschau
+- Bei einer langen Laufschrift zeigt der Anzeiger beim Zugwechsel mit älterer Firmware bis zu 25 Sekunden lang noch das alte Bild. Ab Firmware **3.3.23-beta** erscheint das neue Bild sofort
 - Faltblatt-Templates, bei denen die Klappen durchblättern, laufen anders: Sie klappen einmal auf das neue Ziel und bleiben stehen. Sie lassen sich im Editor ansehen, die Animation selbst siehst du auf der Vorschauseite als GIF
 
 ---
@@ -153,6 +152,7 @@ Ein Template hat nur einen Takt. Soll etwas schnell laufen (Laufschrift) und etw
 | Unter der Leinwand fehlt die Zeitleiste | Das Template hat keine Animation. Wähle unter **Template** → **Animation** eine Vorgabe |
 | **+ In Frames** fehlt | Das Template hat keine Animation oder mehr als 24 Frames |
 | Die Laufschrift steht still | Der Text ist schmaler als seine Textbox, die Textbox hat keine Breite, oder dem Template fehlt die Animation |
+| Die Laufschrift läuft in der Vorschau, steht aber auf dem Anzeiger still | Die Firmware ist älter als **3.3.21-beta**, oder das Paket ist älter. Aktualisiere den Controller, exportiere das Template neu und installiere es noch einmal |
 | Die Laufschrift ruckelt | Der Takt ist zu langsam. Klicke auf **Takt auf 0,08 s stellen** |
 | Eine Ebene blinkt nicht | Prüfe in der Bedingung, ob nicht alle Kästchen bei **In Frames** blau sind, und ob die übrige Regel mit den Testdaten zutrifft |
 | **Dauer je Frame** meldet „Ein Durchlauf darf höchstens 120 s dauern“ | Verringere **Frames** oder **Dauer je Frame** |
