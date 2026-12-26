@@ -2,7 +2,7 @@
 title: Wiederholung
 layout: anleitung
 parent: ZZA Template Generator
-nav_order: 10
+nav_order: 11
 ---
 
 # Wiederholung: Listen auf der Anzeige

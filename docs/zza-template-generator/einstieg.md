@@ -158,7 +158,10 @@ Die Templates von [gen.yuv.de](https://gen.yuv.de) kannst du in die App holen, u
 
 ## Wie es weitergeht
 
-Am besten baust du als Nächstes [dein erstes Template](erstes-template.md). Die Anleitung führt Schritt für Schritt durch alle Handgriffe, die du immer wieder brauchst.
+Für dein erstes eigenes Template gibt es zwei Wege:
+
+- **Mit KI:** Du beschreibst in normalen Sätzen, wie die Anzeige aussehen soll, und Claude oder ChatGPT baut das Template. Wie du die App damit verbindest, steht unter [Templates mit KI bauen](ki-assistent.md)
+- **Selbst im Editor:** Die Anleitung [Dein erstes Template](erstes-template.md) führt Schritt für Schritt durch alle Handgriffe, die du immer wieder brauchst
 
 ---
 
