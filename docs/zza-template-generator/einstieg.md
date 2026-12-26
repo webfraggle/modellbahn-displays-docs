@@ -49,7 +49,9 @@ Am Ende des Dateinamens steht die Version, zum Beispiel `zza-windows-x64-v1.0.42
 
 1. Lade die passende ZIP-Datei herunter
 2. Entpacke sie. Am Mac genügt ein Doppelklick auf die Datei, unter Windows klickst du mit der rechten Maustaste darauf und wählst **Alle extrahieren …**
-3. Lege den entpackten Ordner an einen Platz, an dem er bleiben darf, zum Beispiel in deinen Ordner **Dokumente**
+3. Lege in deinem Ordner **Dokumente** einen neuen Ordner `zza` an und verschiebe alles aus dem entpackten Ordner dort hinein
+
+> **Tipp:** Der entpackte Ordner trägt die Versionsnummer im Namen, dein eigener Ordner `zza` nicht. So bleibt alles an seinem Platz, wenn du später eine [neue Version einspielst](#eine-neue-version-einspielen).
 
 Im Ordner liegen:
 
@@ -76,9 +78,9 @@ Die App ist nicht bei Apple registriert. Deshalb blockiert der Mac den ersten St
 
 Ab dem zweiten Start genügt ein Doppelklick.
 
-> **Tipp:** Zuverlässiger geht es mit dem Programm **Terminal**, und zwar bei jeder Version von macOS. Damit hebst du die Sperre für heruntergeladene Programme ganz auf. Die App startet danach wie jedes andere Programm und findet sicher ihren Ordner `templates`. Die Schritte stehen unter [Templates mit KI bauen, Schritt 2](ki-assistent.md#schritt-2-nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Du brauchst dafür keine KI.
+> **Tipp:** Klappt das nicht, geht es auch mit dem Programm **Terminal**. Damit hebst du die Sperre für heruntergeladene Programme ganz auf. Die Schritte stehen unter [Templates mit KI bauen](ki-assistent.md#nur-mac-die-sperre-für-heruntergeladene-programme-aufheben). Du brauchst dafür keine KI.
 
-{% comment %} OFFEN-40: Am Mac mit der heruntergeladenen ZIP-Datei prüfen. (1) Beschriftungen unter macOS 15/26 bestätigen („Fertig“, Abschnitt „Sicherheit“, „Dennoch öffnen“); die Download-Seite schreibt „Trotzdem öffnen“, die README.txt im ZIP noch Rechtsklick → Öffnen. (2) Findet die App ihren Ordner „templates“, wenn sie mit Sperre direkt im entpackten Download-Ordner gestartet wird? desktop.ResolveTemplatesDir behandelt App Translocation nicht gesondert. {% endcomment %}
+{% comment %} OFFEN-40: Beschriftungen unter macOS 15/26 bestätigen („Fertig“, Abschnitt „Sicherheit“, „Dennoch öffnen“); die Download-Seite schreibt „Trotzdem öffnen“. Der Ordner „templates“ wird seit v1.0.49-beta auch mit Sperre gefunden. {% endcomment %}
 
 ### Der erste Start unter Windows
 
@@ -86,6 +88,15 @@ Doppelklicke auf `zza.exe`. Windows zeigt beim ersten Start vielleicht einen bla
 
 1. Klicke im Hinweis auf **Weitere Informationen**
 2. Klicke auf **Trotzdem ausführen**
+
+### Eine neue Version einspielen
+
+1. Beende die App, und auch Claude und ChatGPT, falls du sie [mit der App verbunden](ki-assistent.md) hast
+2. Lade die neue ZIP-Datei herunter und entpacke sie
+3. Ersetze in deinem Ordner `zza` **nur die App**: `zza.app` am Mac, `zza.exe` unter Windows
+4. Starte die App. Beim ersten Start fragt dein Computer eventuell noch einmal nach
+
+> **Wichtig:** Ersetze nicht den Ordner `templates`. Darin liegen deine eigenen Templates, im neuen Paket steckt nur das Standard-Template.
 
 ### Das Fenster der App
 
