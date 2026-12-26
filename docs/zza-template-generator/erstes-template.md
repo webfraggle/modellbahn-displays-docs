@@ -2,7 +2,7 @@
 title: Dein erstes Template
 layout: anleitung
 parent: ZZA Template Generator
-nav_order: 2
+nav_order: 3
 ---
 
 # Dein erstes Template

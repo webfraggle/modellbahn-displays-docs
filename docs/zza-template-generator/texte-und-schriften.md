@@ -2,7 +2,7 @@
 title: Texte und Schriften
 layout: anleitung
 parent: ZZA Template Generator
-nav_order: 4
+nav_order: 5
 ---
 
 # Texte und Schriften

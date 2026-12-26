@@ -2,7 +2,7 @@
 title: Der Editor im Detail
 layout: anleitung
 parent: ZZA Template Generator
-nav_order: 3
+nav_order: 4
 ---
 
 # Der Editor im Detail

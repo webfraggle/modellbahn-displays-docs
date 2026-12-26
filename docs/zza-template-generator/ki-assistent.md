@@ -2,7 +2,7 @@
 title: Templates mit KI bauen (Claude und ChatGPT)
 layout: anleitung
 parent: ZZA Template Generator
-nav_order: 12
+nav_order: 2
 ---
 
 # Templates mit KI bauen (Claude und ChatGPT)

@@ -2,7 +2,7 @@
 title: Bedingungen
 layout: anleitung
 parent: ZZA Template Generator
-nav_order: 6
+nav_order: 7
 ---
 
 # Bedingungen

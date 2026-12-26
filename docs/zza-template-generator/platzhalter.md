@@ -2,7 +2,7 @@
 title: Platzhalter und Textumformungen
 layout: anleitung
 parent: ZZA Template Generator
-nav_order: 5
+nav_order: 6
 ---
 
 # Platzhalter und Textumformungen
