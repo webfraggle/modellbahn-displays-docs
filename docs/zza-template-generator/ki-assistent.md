@@ -125,7 +125,7 @@ Beim Verbinden legt die App etwas in ihren eigenen Ordner: für Claude die Datei
 
 ### Verbindung wieder entfernen
 
-**Claude:** Öffne **Einstellungen** → **Desktop-App** → **Erweiterungen** → **Verwalten**. Beim **ZZA Template Generator** findest du die Möglichkeit zum Entfernen über den Knopf mit den drei Punkten.
+**Claude:** Öffne **Einstellungen** → **Desktop-App** → **Erweiterungen** → **Verwalten**. Klicke beim **ZZA Template Generator** auf den Knopf mit den drei Punkten und dann auf **Deinstallieren**.
 
 **ChatGPT:** Das Plugin taucht in den Einstellungen von ChatGPT in der Liste der Plugins nicht auf. Du kommst nur über den ZZA Template Generator dorthin:
 
@@ -138,7 +138,7 @@ Beim Verbinden legt die App etwas in ihren eigenen Ordner: für Claude die Datei
 
 ![Die Einstellungen des Plugins ZZA Template Generator in der ChatGPT-App, oben rechts der rote Knopf Deinstallieren](ki-chatgpt-plugin-deinstallieren.png)
 
-{% comment %} OFFEN-47: Welche Abos brauchen Claude Desktop und die ChatGPT-App dafür? (Getestet unter Windows mit Claude Pro.) OFFEN-51: Beschriftung zum Entfernen hinter den drei Punkten in Claude. {% endcomment %}
+{% comment %} OFFEN-47: Welche Abos brauchen Claude Desktop und die ChatGPT-App dafür? (Getestet unter Windows mit Claude Pro.) {% endcomment %}
 
 ---
 
