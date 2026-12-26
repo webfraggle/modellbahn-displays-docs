@@ -75,14 +75,12 @@ Du brauchst nur eines der beiden Programme. Möchtest du beide benutzen, verbind
 3. Öffne **Claude**, klicke unten links auf deinen Namen und dann auf **Einstellungen**
 4. Wähle links ganz unten **Desktop-App**, scrolle rechts ganz nach unten bis **Erweiterungen** und klicke dort auf **Verwalten**
 
-![Die Einstellungen von Claude: links ist Desktop-App ausgewählt, rechts ganz unten der Eintrag Erweiterungen mit dem Knopf Verwalten](ki-claude-einstellungen.png)
+   ![Die Einstellungen von Claude: links ist Desktop-App ausgewählt, rechts ganz unten der Eintrag Erweiterungen mit dem Knopf Verwalten](ki-claude-einstellungen.png)
 
-{:start="5"}
 5. Ziehe die Datei `zza-template-generator.mcpb` aus dem Explorer in dieses Fenster
 
-![Links der Explorer mit der markierten Datei zza-template-generator.mcpb, rechts die Seite Erweiterungen in Claude; ein Pfeil zeigt von der Datei auf die Stelle Ziehe .MCPB- oder .DXT-Dateien hier her, um sie zu installieren](ki-claude-erweiterung-ziehen.png)
+   ![Links der Explorer mit der markierten Datei zza-template-generator.mcpb, rechts die Seite Erweiterungen in Claude; ein Pfeil zeigt von der Datei auf die Stelle Ziehe .MCPB- oder .DXT-Dateien hier her, um sie zu installieren](ki-claude-erweiterung-ziehen.png)
 
-{:start="6"}
 6. Klicke auf **Installieren** und bestätige die Rückfrage noch einmal mit **Installieren**
 
 ![Das Installationsfenster in Claude: ZZA Template Generator, Templates für den Zugzielanzeiger bauen, rechts der Knopf Installieren, darunter ein Hinweis zum Zugriff und Alle Anforderungen erfüllt](ki-claude-erweiterung-installieren.png)
@@ -104,9 +102,8 @@ Zum Ausprobieren fragst du in einem neuen Chat: „Welche Templates gibt es im Z
 1. Wähle **Extras** → **Mit ChatGPT verbinden …** und bestätige die Rückfrage, unter Windows mit **Ja**, am Mac mit **Verbinden**
 2. Die **ChatGPT-App** öffnet sich und zeigt das Plugin **ZZA Template Generator**. Klicke oben rechts auf **Verbinden**
 
-![Die Seite des Plugins ZZA Template Generator in der ChatGPT-App, oben rechts der Knopf Verbinden](ki-chatgpt-plugin-verbinden.png)
+   ![Die Seite des Plugins ZZA Template Generator in der ChatGPT-App, oben rechts der Knopf Verbinden](ki-chatgpt-plugin-verbinden.png)
 
-{:start="3"}
 3. Achte darauf, dass oben links **Codex** steht, und klicke auf **Neuer Chat**
 
 > **Hinweis:** Codex ist ein Teil der ChatGPT-App, gedacht für Arbeiten, bei denen ChatGPT Programme auf deinem Computer benutzt. Im normalen Chat-Bereich stehen die Werkzeuge des ZZA Template Generators nach Berichten anderer Nutzer nicht zuverlässig zur Verfügung. Bleib deshalb für Templates im Bereich **Codex**.
@@ -135,9 +132,8 @@ Beim Verbinden legt die App etwas in ihren eigenen Ordner: für Claude die Datei
 1. Wähle in der App **Extras** → **Mit ChatGPT verbinden …** und bestätige die Rückfrage
 2. ChatGPT zeigt wieder die Seite des Plugins. Klicke oben rechts auf **Einstellungen**
 
-![Die Seite des verbundenen Plugins in der ChatGPT-App, oben rechts die Knöpfe Einstellungen und Jetzt ausprobieren](ki-chatgpt-plugin-einstellungen.png)
+   ![Die Seite des verbundenen Plugins in der ChatGPT-App, oben rechts die Knöpfe Einstellungen und Jetzt ausprobieren](ki-chatgpt-plugin-einstellungen.png)
 
-{:start="3"}
 3. Klicke auf **Deinstallieren**
 
 ![Die Einstellungen des Plugins ZZA Template Generator in der ChatGPT-App, oben rechts der rote Knopf Deinstallieren](ki-chatgpt-plugin-deinstallieren.png)
@@ -324,11 +320,10 @@ Claude bekommt den ZZA Template Generator über eine Einstellungsdatei namens `c
 3. Scrolle rechts ganz nach unten bis **Erweiterungen** und klicke dort auf **Verwalten**
 4. Klicke unter **Lokale MCP-Server** auf **Konfiguration bearbeiten**
 
-![Die Seite Erweiterungen: oben Keine Erweiterungen installiert, darunter der Abschnitt Lokale MCP-Server mit Keine Server hinzugefügt und dem Knopf Konfiguration bearbeiten](ki-claude-erweiterungen.png)
+   ![Die Seite Erweiterungen: oben Keine Erweiterungen installiert, darunter der Abschnitt Lokale MCP-Server mit Keine Server hinzugefügt und dem Knopf Konfiguration bearbeiten](ki-claude-erweiterungen.png)
 
-Es öffnet sich ein Ordner, in dem die Datei `claude_desktop_config.json` schon ausgewählt ist.
+   Es öffnet sich ein Ordner, in dem die Datei `claude_desktop_config.json` schon ausgewählt ist.
 
-{:start="5"}
 5. **Windows:** Klicke mit der rechten Maustaste auf die Datei und wähle **Im Editor bearbeiten**. **Mac:** Klicke mit der rechten Maustaste auf die Datei und wähle **Öffnen mit** → **TextEdit**
 
 ![Der Explorer mit dem Ordner von Claude, die Datei claude_desktop_config.json ist ausgewählt, im Kontextmenü der Eintrag Im Editor bearbeiten](ki-claude-config-datei.png)
@@ -406,9 +401,8 @@ In der ChatGPT-App heißen solche Verbindungen **MCPs** und stehen bei den **Plu
 2. Wähle links unter **Integrationen** den Eintrag **Plugins**
 3. Klicke oben rechts auf **Hinzufügen** und wähle **MCP-Server hinzufügen**
 
-![Die Einstellungen der ChatGPT-App mit der Seite Plugins: links unter Integrationen ist Plugins ausgewählt, oben rechts ist das Menü Hinzufügen aufgeklappt mit den Einträgen Plugin erstellen, Marketplace hinzufügen und MCP-Server hinzufügen](ki-chatgpt-plugins.png)
+   ![Die Einstellungen der ChatGPT-App mit der Seite Plugins: links unter Integrationen ist Plugins ausgewählt, oben rechts ist das Menü Hinzufügen aufgeklappt mit den Einträgen Plugin erstellen, Marketplace hinzufügen und MCP-Server hinzufügen](ki-chatgpt-plugins.png)
 
-{:start="4"}
 4. Gib als Namen `zza` ein
 5. Trage bei **Befehl zum Starten** den [Pfad der App](#der-pfad-zur-app) ein, **ohne** Anführungszeichen, also zum Beispiel `C:\Users\deinname\Documents\zza\zza.exe` oder am Mac `/Users/deinname/Documents/zza/zza.app/Contents/MacOS/zza`
 6. Trage bei **Argumente** in das erste Feld `mcp` ein
