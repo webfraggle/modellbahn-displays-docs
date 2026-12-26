@@ -116,7 +116,7 @@ Zum Ausprobieren fragst du in einem neuen Chat: „Welche Templates gibt es im Z
 
 Beim Verbinden legt die App etwas in ihren eigenen Ordner: für Claude die Datei `zza-template-generator.mcpb`, für ChatGPT den Ordner `chatgpt-plugin`. Lass beides dort liegen.
 
-**Neue Version der App:** Beende Claude und ChatGPT, ersetze nur die App in deinem Ordner `zza` und starte das KI-Programm wieder. Neu verbinden musst du nicht. Am Mac startest du die neue App vorher einmal selbst, weil der Mac bei jeder neu heruntergeladenen Version wieder nachfragt.
+**Neue Version der App:** Beende Claude und ChatGPT ganz, unter Windows über den Infobereich unten rechts in der Taskleiste (siehe [Claude und ChatGPT ganz beenden](einstieg.md#claude-und-chatgpt-ganz-beenden)). Ersetze dann nur die App in deinem Ordner `zza` und starte das KI-Programm wieder. Neu verbinden musst du nicht. Am Mac startest du die neue App vorher einmal selbst, weil der Mac bei jeder neu heruntergeladenen Version wieder nachfragt.
 
 **App an einen anderen Ort verschoben:** Dann stimmt der gemerkte Ort nicht mehr.
 
@@ -235,6 +235,7 @@ Die KI kann Schriften verwenden, die schon in einem deiner Templates stecken. Ei
 | Claude kennt den ZZA Template Generator nicht | Prüfe unter **Einstellungen** → **Desktop-App** → **Erweiterungen** → **Verwalten**, ob er dort mit **Läuft** steht. Wenn nicht, verbinde die App über **Extras** noch einmal und beginne einen neuen Chat |
 | ChatGPT weiß nichts vom ZZA Template Generator | Schalte oben links auf den Bereich **Codex** um und starte einen **Neuen Chat**. Hilft das nicht, öffne über **Extras** → **Mit ChatGPT verbinden …** die Seite des Plugins und prüfe, ob dort noch **Verbinden** steht |
 | Das Plugin ist in den Einstellungen von ChatGPT nicht zu finden | Öffne es über **Extras** → **Mit ChatGPT verbinden …**, siehe [Verbindung wieder entfernen](#verbindung-wieder-entfernen) |
+| `zza.exe` lässt sich unter Windows nicht ersetzen | Claude oder ChatGPT läuft noch im Hintergrund und benutzt die Datei. Beende das Programm über den Infobereich unten rechts in der Taskleiste, siehe [Claude und ChatGPT ganz beenden](einstieg.md#claude-und-chatgpt-ganz-beenden) |
 | Nach dem Verschieben der App geht nichts mehr | Verbinde neu, bei ChatGPT vorher das Plugin deinstallieren, siehe [Gut zu wissen](#gut-zu-wissen) |
 | Nach einer neuen Version startet die Verbindung am Mac nicht mehr | Starte die neue App einmal selbst und erlaube sie, siehe [Der erste Start am Mac](einstieg.md#der-erste-start-am-mac). Danach das KI-Programm neu starten |
 | ChatGPT zeigt statt der Vorschau nur einen grauen Platzhalter | Das passiert mit älteren Versionen der App. Nimm mindestens **v1.0.53-beta**, starte ChatGPT neu und beginne einen neuen Chat |

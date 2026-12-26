@@ -91,12 +91,19 @@ Doppelklicke auf `zza.exe`. Windows zeigt beim ersten Start vielleicht einen bla
 
 ### Eine neue Version einspielen
 
-1. Beende die App, und auch Claude und ChatGPT, falls du sie [mit der App verbunden](ki-assistent.md) hast
+1. Beende die App. Hast du sie [mit Claude oder ChatGPT verbunden](ki-assistent.md), beende auch diese Programme ganz, siehe [Hinweis unten](#claude-und-chatgpt-ganz-beenden)
 2. Lade die neue ZIP-Datei herunter und entpacke sie
 3. Ersetze in deinem Ordner `zza` **nur die App**: `zza.app` am Mac, `zza.exe` unter Windows
 4. Starte die App. Beim ersten Start fragt dein Computer eventuell noch einmal nach
 
 > **Wichtig:** Ersetze nicht den Ordner `templates`. Darin liegen deine eigenen Templates, im neuen Paket steckt nur das Standard-Template.
+
+#### Claude und ChatGPT ganz beenden
+
+Claude und ChatGPT benutzen die App im Hintergrund. Solange eines von beiden läuft, kannst du `zza.exe` unter Windows nicht ersetzen. Das Fenster zu schließen genügt nicht, die Programme laufen dann unsichtbar weiter.
+
+- **Windows:** Schau unten rechts in der Taskleiste neben der Uhr nach. Dieser Bereich heißt **Infobereich**. Klicke auf den kleinen Pfeil **^**, falls du das Symbol von Claude oder ChatGPT nicht gleich siehst. Klicke mit der **rechten Maustaste** auf das Symbol und beende das Programm über das Menü
+- **Mac:** Wechsle zu Claude oder ChatGPT und drücke **⌘ + Q**
 
 ### Das Fenster der App
 
